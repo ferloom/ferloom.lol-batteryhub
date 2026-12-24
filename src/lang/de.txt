@@ -119,3 +119,4 @@ keyboard = Tastatur
 controller = Controller
 earbuds = In-Ear-Kopfhörer
 shots = Auch die App ist in deine Sprache übersetzt. Alle Aufnahmen auf dieser Seite gibt es nur auf Englisch.
+recharge = 0 %. Klick zum Aufladen.

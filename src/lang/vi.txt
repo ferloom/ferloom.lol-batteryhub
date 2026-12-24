@@ -119,3 +119,4 @@ keyboard = Bàn phím
 controller = Tay cầm
 earbuds = Tai nghe nhét tai
 shots = Ứng dụng cũng đã được dịch sang ngôn ngữ của bạn. Mọi bản ghi trên trang này chỉ được quay bằng tiếng Anh.
+recharge = 0%. Nhấp để sạc.

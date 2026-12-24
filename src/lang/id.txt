@@ -119,3 +119,4 @@ keyboard = Keyboard
 controller = Kontroler
 earbuds = Earbud
 shots = Aplikasinya juga diterjemahkan ke bahasa Anda. Semua rekaman di halaman ini hanya dibuat dalam bahasa Inggris.
+recharge = 0%. Klik untuk mengisi.

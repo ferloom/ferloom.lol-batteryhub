@@ -119,3 +119,4 @@ keyboard = Klávesnice
 controller = Ovladač
 earbuds = Sluchátka do uší
 shots = Aplikace je také přeložená do vašeho jazyka. Všechny záznamy na této stránce vznikly jen v angličtině.
+recharge = 0 %. Klikni a nabiju.

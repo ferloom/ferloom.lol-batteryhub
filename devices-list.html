@@ -16,7 +16,7 @@ let LANG = (() => {
   }
   return 'en';
 })();
-const V = '?v=e3662743';
+const V = '?v=576b7917';
 document.documentElement.lang = LANG;
 document.write(`<script src="lang/en.js${V}"><\/script>`);
 if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file that does not load leaves English
@@ -24,7 +24,7 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
   document.write(`<script src="lang/${LANG}.js${V}" onerror="LANG = document.documentElement.lang = 'en'"><\/script>`);
 }
 </script>
-<link rel="stylesheet" href="style.css?v=e3662743">
+<link rel="stylesheet" href="style.css?v=576b7917">
 
 <title data-t="dtitle">Supported devices: BatteryHub</title>
 <meta name="description" content="Every device BatteryHub can and cannot read, with the reason.">
@@ -56,6 +56,8 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Source code</a><a href="https://github.com/ferloom" data-t="by">Made by ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/donate" data-t="donate">Donate</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
 <p class="dim" data-t="dim">A Rust rewrite of the original <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a>. Product names belong to their owners.</p>
 </footer>
-<script src="app.js?v=e3662743"></script>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="app.js?v=576b7917"></script>
 
 </body></html>

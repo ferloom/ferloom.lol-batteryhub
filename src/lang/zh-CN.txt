@@ -119,3 +119,4 @@ keyboard = 键盘
 controller = 手柄
 earbuds = 入耳式耳机
 shots = 应用本身也有你的语言版本。本页的所有录像均仅以英文录制。
+recharge = 0%。点击充电。

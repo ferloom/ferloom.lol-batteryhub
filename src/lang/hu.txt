@@ -119,3 +119,4 @@ keyboard = Billentyűzet
 controller = Kontroller
 earbuds = Fülhallgató
 shots = Az alkalmazás is le van fordítva a nyelvedre. Az oldalon látható összes felvétel csak angolul készült.
+recharge = 0%. Kattints a töltéshez.

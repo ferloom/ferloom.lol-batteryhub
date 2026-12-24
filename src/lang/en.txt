@@ -119,3 +119,4 @@ keyboard = Keyboard
 controller = Controller
 earbuds = Earbuds
 shots = The app comes in 23 languages. All recordings on this page were made in English only.
+recharge = 0%. Click to recharge.

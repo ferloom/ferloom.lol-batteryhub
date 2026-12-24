@@ -119,3 +119,4 @@ keyboard = Klavye
 controller = Oyun kumandası
 earbuds = Kulak içi kulaklık
 shots = Uygulama da senin diline çevrildi. Bu sayfadaki tüm kayıtlar yalnızca İngilizce yapıldı.
+recharge = %0. Şarj için tıkla.

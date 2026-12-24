@@ -119,3 +119,4 @@ keyboard = Clavier
 controller = Manette
 earbuds = Écouteurs intra-auriculaires
 shots = L’application est aussi traduite dans votre langue. Tous les enregistrements de cette page n’existent qu’en anglais.
+recharge = 0 %. Clique pour recharger.

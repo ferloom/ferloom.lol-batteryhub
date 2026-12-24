@@ -119,3 +119,4 @@ keyboard = Teclado
 controller = Controle
 earbuds = Fones in-ear
 shots = O aplicativo também está traduzido para o seu idioma. Todas as gravações desta página foram feitas só em inglês.
+recharge = 0%. Clique para recarregar.

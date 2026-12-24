@@ -119,3 +119,4 @@ keyboard = Tangentbord
 controller = Handkontroll
 earbuds = Hörlurar (in-ear)
 shots = Appen är också översatt till ditt språk. Alla inspelningar på den här sidan gjordes bara på engelska.
+recharge = 0 %. Klicka för att ladda.

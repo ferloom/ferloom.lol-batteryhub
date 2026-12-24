@@ -119,3 +119,4 @@ keyboard = 키보드
 controller = 컨트롤러
 earbuds = 이어버드
 shots = 앱도 사용자의 언어로 번역되어 있습니다. 이 페이지의 모든 녹화는 영어로만 제작되었습니다.
+recharge = 0%. 클릭하면 충전됩니다.

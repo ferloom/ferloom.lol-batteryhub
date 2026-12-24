@@ -119,3 +119,4 @@ keyboard = Toetsenbord
 controller = Controller
 earbuds = Oordopjes
 shots = De app is ook in jouw taal vertaald. Alle opnamen op deze pagina zijn alleen in het Engels gemaakt.
+recharge = 0%. Klik om op te laden.

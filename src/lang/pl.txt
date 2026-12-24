@@ -119,3 +119,4 @@ keyboard = Klawiatura
 controller = Kontroler
 earbuds = Słuchawki douszne
 shots = Aplikacja też jest przetłumaczona na Twój język. Wszystkie nagrania na tej stronie powstały tylko po angielsku.
+recharge = 0%. Kliknij, naładuję.

@@ -16,7 +16,7 @@ let LANG = (() => {
   }
   return 'en';
 })();
-const V = '?v=e3662743';
+const V = '?v=576b7917';
 document.documentElement.lang = LANG;
 document.write(`<script src="lang/en.js${V}"><\/script>`);
 if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file that does not load leaves English
@@ -24,7 +24,7 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
   document.write(`<script src="lang/${LANG}.js${V}" onerror="LANG = document.documentElement.lang = 'en'"><\/script>`);
 }
 </script>
-<link rel="stylesheet" href="style.css?v=e3662743">
+<link rel="stylesheet" href="style.css?v=576b7917">
 
 <title data-t="title">BatteryHub: wireless battery levels on your Windows taskbar</title>
 <meta name="description" content="Free, tiny, open-source battery monitor for wireless mice, headsets, keyboards and controllers on Windows.">
@@ -46,9 +46,9 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl">Download <span data-stat="version">v3.0</span></a><a class="btn ghost" href="devices-list.html" data-t="issup">Is my device supported?</a></div>
 <p class="fine" data-t="req">Free and open source. Windows 10 and 11, 64-bit. No admin rights needed.</p>
 </div>
-<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp?v=e3662743" src="vid/card-mouse.mp4?v=e3662743" aria-label=""></video></div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp?v=576b7917" src="vid/card-mouse.mp4?v=576b7917" aria-label=""></video></div>
 <div class="warn" id="warn">
-<video id="drain" muted playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp?v=e3662743" data-src="vid/pad-scrub.mp4?v=e3662743" aria-label="DualSense, 11%"></video>
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp?v=576b7917" data-src="vid/pad-scrub.mp4?v=576b7917" aria-label="DualSense, 11%"></video>
 <p data-t="warn">Eleven percent.<br>You saw it coming.</p>
 </div>
 </div>
@@ -60,13 +60,13 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <p class="sub" data-t="barp">Point at a device. That is all there is to learn.</p>
 <div class="stage">
 <div class="cards" id="cards">
-<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp?v=e3662743" src="vid/card-mouse.mp4?v=e3662743" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
-<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp?v=e3662743" src="vid/card-noise.mp4?v=e3662743" aria-label="Sony ULT WEAR, 84%"></video>
-<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-kb.webp?v=e3662743" src="vid/card-kb.mp4?v=e3662743" aria-label="Wave 75, 100%"></video>
-<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp?v=e3662743" src="vid/card-pad.mp4?v=e3662743" aria-label="DualSense, 11%"></video>
-<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="vid/card-buds.webp?v=e3662743" src="vid/card-buds.mp4?v=e3662743" aria-label="Buds Mini: L, R"></video>
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp?v=576b7917" src="vid/card-mouse.mp4?v=576b7917" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp?v=576b7917" src="vid/card-noise.mp4?v=576b7917" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-kb.webp?v=576b7917" src="vid/card-kb.mp4?v=576b7917" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp?v=576b7917" src="vid/card-pad.mp4?v=576b7917" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="vid/card-buds.webp?v=576b7917" src="vid/card-buds.mp4?v=576b7917" aria-label="Buds Mini: L, R"></video>
 </div>
-<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="vid/strip-line.webp?v=e3662743" src="vid/strip-line.mp4?v=e3662743" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="vid/strip-line.webp?v=576b7917" src="vid/strip-line.mp4?v=576b7917" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
 </div>
 <div class="seg" id="styles" role="group" data-ta="aria-label=style" aria-label="Widget style"><button type="button" aria-pressed="true" data-s="line" data-t="line">In line</button><button type="button" aria-pressed="false" data-s="ring" data-t="ring">Rings</button><button type="button" aria-pressed="false" data-s="bar" data-t="bar">Bars</button><button type="button" aria-pressed="false" data-s="stack" data-t="stack">Stacked</button></div>
 <p class="fine" data-t="mock">Not a mock-up: every picture here is drawn by BatteryHub 3.0 itself, with sample readings.</p>
@@ -76,7 +76,7 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <section class="desk wrap">
 <h2 data-t="deskh">Your whole desk,<br>one window</h2>
 <p class="sub" data-t="deskp">Every device side by side, its last day or month, how long a charge really lasts and how fast it goes.</p>
-<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="vid/dashboard.webp?v=e3662743" src="vid/dashboard.mp4?v=e3662743" aria-label="BatteryHub 3.0"></video></div>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="vid/dashboard.webp?v=576b7917" src="vid/dashboard.mp4?v=576b7917" aria-label="BatteryHub 3.0"></video></div>
 </section>
 
 <section class="brands">
@@ -95,8 +95,8 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <section class="music wrap" id="music">
 <h2 data-t="mush">Your music,<br>word by word</h2>
 <p class="sub" data-t="musp">An optional add-on: four looks on your desktop, or the whole screen, with the lyrics sung along.</p>
-<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="vid/music-full.webp?v=e3662743" src="vid/music-full.mp4?v=e3662743" aria-label="BatteryHub Music"></video>
-<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="vid/music-large.webp?v=e3662743" src="vid/music-large.mp4?v=e3662743" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-standard.webp?v=e3662743" src="vid/music-standard.mp4?v=e3662743" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="vid/music-compact.webp?v=e3662743" src="vid/music-compact.mp4?v=e3662743" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-vinyl.webp?v=e3662743" src="vid/music-vinyl.mp4?v=e3662743" aria-label="BatteryHub Music"></video>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="vid/music-full.webp?v=576b7917" src="vid/music-full.mp4?v=576b7917" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="vid/music-large.webp?v=576b7917" src="vid/music-large.mp4?v=576b7917" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-standard.webp?v=576b7917" src="vid/music-standard.mp4?v=576b7917" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="vid/music-compact.webp?v=576b7917" src="vid/music-compact.mp4?v=576b7917" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-vinyl.webp?v=576b7917" src="vid/music-vinyl.mp4?v=576b7917" aria-label="BatteryHub Music"></video>
 <p data-t="more">More add-ons: a microphone switch and PC sensors. Or write your own, the guide is in the app.</p></div></div></div>
 </section>
 
@@ -105,7 +105,7 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <div class="bento">
 <article class="t chart"><div><h3 data-t="foreh">A forecast, not just a number</h3><p data-t="forep">The last 12 hours, the next 12, and the time left. It learns from how you really use each device.</p></div>
 <div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
-<article class="t noise"><h3 data-t="noise">Noise control</h3><p data-t="noisep">Noise cancelling, ambient sound or off, for Sony headphones.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp?v=e3662743" src="vid/card-noise.mp4?v=e3662743" aria-label="Sony ULT WEAR"></video></article>
+<article class="t noise"><h3 data-t="noise">Noise control</h3><p data-t="noisep">Noise cancelling, ambient sound or off, for Sony headphones.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp?v=576b7917" src="vid/card-noise.mp4?v=576b7917" aria-label="Sony ULT WEAR"></video></article>
 <article class="t warnat"><h3 data-t="warnh">Warns at your level</h3><p data-t="warnp">Every device gets its own limit.</p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat">Red at or below <b id="wl">15%</b></span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh" aria-label="Warns at your level"></label></div></article>
 <article class="t dpi"><h3 data-t="dpih">DPI on the card</h3><p data-t="dpip">See it and switch it on Razer and Logitech mice.</p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
 <article class="t lang"><h3 data-t="langh">In your language</h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp">23 of them, or write your own from the menu.</p></article>
@@ -129,11 +129,11 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 </div></section>
 
 <section id="github" class="wrap gh">
-<p class="huge"><span class="odo" data-stat="downloads">204,622</span></p>
+<p class="huge"><span class="odo" data-stat="downloads">210,080</span></p>
 <h2 data-t="dlh">downloads so far</h2>
-<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Downloads per release"><li style="--v:0.0060" data-v="v1.0" data-n="45"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="113"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="58"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,518"></li><li style="--v:0.0094" data-v="v1.5" data-n="586"></li><li style="--v:0.0096" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="440"></li><li style="--v:0.0072" data-v="v1.7" data-n="448"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,582"></li><li style="--v:0.0119" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0380" data-v="v1.7.6" data-n="2,372"></li><li style="--v:0.1690" data-v="v1.8" data-n="10,554"></li><li style="--v:0.0246" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0079" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0676" data-v="v1.9.2" data-n="4,225"></li><li style="--v:0.1086" data-v="v2.0" data-n="6,785"></li><li style="--v:0.0362" data-v="v2.1" data-n="2,260"></li><li style="--v:0.1010" data-v="v2.1.1" data-n="6,309"></li><li style="--v:0.2681" data-v="v2.2" data-n="16,747"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2625" data-v="v2.3.1" data-n="16,397"></li><li style="--v:0.2446" data-v="v2.4" data-n="15,280"></li><li style="--v:0.1795" data-v="v2.5" data-n="11,211"></li><li style="--v:0.1916" data-v="v2.6" data-n="11,969"></li><li style="--v:0.1772" data-v="v2.7" data-n="11,070"></li><li style="--v:0.2513" data-v="v2.8" data-n="15,698"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,467"></li><li style="--v:0.0326" data-v="v3.0" data-n="2,035"></li></ol>
+<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Downloads per release"><li style="--v:0.0060" data-v="v1.0" data-n="47"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="113"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="58"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,518"></li><li style="--v:0.0094" data-v="v1.5" data-n="586"></li><li style="--v:0.0095" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="440"></li><li style="--v:0.0072" data-v="v1.7" data-n="448"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,582"></li><li style="--v:0.0119" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0379" data-v="v1.7.6" data-n="2,372"></li><li style="--v:0.1688" data-v="v1.8" data-n="10,557"></li><li style="--v:0.0246" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0079" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0676" data-v="v1.9.2" data-n="4,225"></li><li style="--v:0.1085" data-v="v2.0" data-n="6,785"></li><li style="--v:0.0361" data-v="v2.1" data-n="2,260"></li><li style="--v:0.1009" data-v="v2.1.1" data-n="6,311"></li><li style="--v:0.2679" data-v="v2.2" data-n="16,748"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2622" data-v="v2.3.1" data-n="16,397"></li><li style="--v:0.2444" data-v="v2.4" data-n="15,280"></li><li style="--v:0.1793" data-v="v2.5" data-n="11,213"></li><li style="--v:0.1915" data-v="v2.6" data-n="11,972"></li><li style="--v:0.1771" data-v="v2.7" data-n="11,071"></li><li style="--v:0.2511" data-v="v2.8" data-n="15,699"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,527"></li><li style="--v:0.1186" data-v="v3.0" data-n="7,418"></li></ol>
 <p class="fine" id="barinfo"></p>
-<dl class="nums"><div><dt data-t="stars">Stars</dt><dd class="odo" data-stat="stars">2,433</dd></div><div><dt data-t="forks">Forks</dt><dd class="odo" data-stat="forks">196</dd></div><div><dt data-t="rel">Releases</dt><dd class="odo" data-stat="releases">41</dd></div><div><dt data-t="latest">Latest</dt><dd data-stat="version">v3.0</dd></div></dl>
+<dl class="nums"><div><dt data-t="stars">Stars</dt><dd class="odo" data-stat="stars">2,446</dd></div><div><dt data-t="forks">Forks</dt><dd class="odo" data-stat="forks">197</dd></div><div><dt data-t="rel">Releases</dt><dd class="odo" data-stat="releases">41</dd></div><div><dt data-t="latest">Latest</dt><dd data-stat="version">v3.0</dd></div></dl>
 <div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
 <p><a class="btn ghost" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="repo">Open the repository</a></p>
 </section>
@@ -157,6 +157,8 @@ if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file t
 <p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Source code</a><a href="https://github.com/ferloom" data-t="by">Made by ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/donate" data-t="donate">Donate</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
 <p class="dim" data-t="dim">A Rust rewrite of the original <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a>. Product names belong to their owners.</p>
 </footer>
-<script src="app.js?v=e3662743"></script>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="app.js?v=576b7917"></script>
 
 </body></html>

@@ -119,3 +119,4 @@ keyboard = Tastiera
 controller = Controller
 earbuds = Auricolari
 shots = Anche l’app è tradotta nella tua lingua. Tutte le registrazioni in questa pagina sono state fatte solo in inglese.
+recharge = 0%. Clicca per ricaricare.

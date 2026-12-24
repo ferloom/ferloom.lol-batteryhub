@@ -37,6 +37,41 @@ function pageBattery() {
   resting = setTimeout(() => { resting = 0; root.style.setProperty('--lvl', color); $$('video.v').forEach(play); }, 140);
 }
 
+// ---- scroll battery ----
+const cell = $('#cell');
+function gauge() {
+  const p = clamp(scrollY / (root.scrollHeight - innerHeight || 1), 0, 1), left = Math.round(100 - p * 100);
+  cell.style.display = root.scrollHeight > innerHeight ? '' : 'none'; // nothing to scroll
+  cell.style.setProperty('--p', p); cell.dataset.l = left > 45 ? 'ok' : left > 12 ? 'mid' : 'low';
+  cell.lastChild.textContent = left > 2 || !T ? left + '%' : T.recharge;
+}
+addEventListener('scroll', gauge, {passive: true}); new ResizeObserver(gauge).observe(document.body);
+const pull = e => { const b = cell.getBoundingClientRect(); scrollTo({top: clamp((e.clientY - b.top) / b.height, 0, 1) * (root.scrollHeight - innerHeight), behavior: 'instant'}); };
+cell.addEventListener('pointerdown', e => {
+  if (T && cell.lastChild.textContent === T.recharge) return flood('#6ccb5f', () => {
+    scrollTo({top: 0, behavior: 'instant'});
+  }, true);
+  cell.setPointerCapture(e.pointerId); pull(e); cell.onpointermove = pull;
+});
+for (const k of ['pointerup', 'pointercancel']) cell.addEventListener(k, () => cell.onpointermove = null);
+
+// ---- a wave that washes over the page while it jumps somewhere else ----
+const juice = $('#juice'), ease = x => x < .5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2;
+function flood(color, jump, charging) {
+  if (calm) return jump();
+  if (!juice.hasAttribute('hidden')) return;
+  const [wave, label] = juice.children, t0 = performance.now(), hold = charging ? 520 : 60; let jumped = false;
+  wave.style.fill = color; juice.removeAttribute('hidden');
+  requestAnimationFrame(function step(now) {
+    const e = now - t0, W = innerWidth, H = innerHeight, a = clamp(e / 650, 0, 1), b = clamp((e - 650 - hold) / 700, 0, 1);
+    const edge = (x, k) => H * (1 - ease(x)) + Math.sin(x * Math.PI) * H * .07 * (Math.sin(k * 7 + e / 130) + .5 * Math.sin(k * 13 - e / 90)), line = x => Array.from({length: 49}, (_, i) => (i * W / 48).toFixed(0) + ' ' + edge(x, i / 48).toFixed(1));
+    wave.setAttribute('d', 'M' + line(a).join('L') + 'L' + (b ? line(b).reverse().join('L') : `${W} ${H}L0 ${H}`) + 'Z');
+    label.textContent = charging ? Math.round(ease(clamp(e / (650 + hold), 0, 1)) * 100) + '%' : ''; label.style.opacity = clamp(a * 3 - 1.4, 0, 1) * (1 - clamp(b * 4, 0, 1));
+    if (a === 1 && !jumped) { jumped = true; jump(); }
+    if (b < 1) requestAnimationFrame(step); else juice.setAttribute('hidden', '');
+  });
+}
+
 // ---- hero: liquid in a battery (WebGL 2, no library) ----
 const hero = $('#hero');
 let level = .82, speed = 0, lastY = scrollY, drawHero = () => {};

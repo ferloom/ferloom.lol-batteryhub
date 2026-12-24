@@ -119,3 +119,4 @@ keyboard = Teclado
 controller = Mando
 earbuds = Auriculares intraurales
 shots = La aplicación también está traducida a tu idioma. Todas las grabaciones de esta página se hicieron solo en inglés.
+recharge = 0 %. Clic para recargar.

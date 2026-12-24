@@ -119,3 +119,4 @@ keyboard = Tastatură
 controller = Controler
 earbuds = Căști intraauriculare
 shots = Și aplicația este tradusă în limba ta. Toate înregistrările de pe această pagină au fost făcute doar în engleză.
+recharge = 0%. Clic pentru încărcare.

@@ -1,0 +1,24 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="img/batteryhub.ico">
+<script>
+// The language: the one picked here before, else the first one the browser asks for that there is a translation of.
+let LANG = (() => {
+  const all = '{{CODES}}'.split(' ');
+  try { const l = localStorage.getItem('lang'); if (all.includes(l)) return l; } catch {}
+  for (const l of navigator.languages) {
+    const c = /^zh/i.test(l) ? (/tw|hk|mo|hant/i.test(l) ? 'zh-TW' : 'zh-CN') : /^pt/i.test(l) ? 'pt-BR' : l.slice(0, 2).toLowerCase();
+    if (all.includes(c)) return c;
+  }
+  return 'en';
+})();
+const V = '?v={{BUILD}}';
+document.documentElement.lang = LANG;
+document.write(`<script src="lang/en.js${V}"><\/script>`);
+if (LANG !== 'en') { // out of sight until app.js has put the texts in; a file that does not load leaves English
+  document.documentElement.classList.add('wait');
+  document.write(`<script src="lang/${LANG}.js${V}" onerror="LANG = document.documentElement.lang = 'en'"><\/script>`);
+}
+</script>
+<link rel="stylesheet" href="style.css?v={{BUILD}}">

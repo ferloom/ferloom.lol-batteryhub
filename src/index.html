@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{head}}
+<title data-t="title"></title>
+<meta name="description" content="Free, tiny, open-source battery monitor for wireless mice, headsets, keyboards and controllers on Windows.">
+</head>
+<body class="home">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a class="wide" href="#features" data-t="feat"></a><a class="wide" href="#music" data-t="music"></a><a class="wide" href="#github" data-t="stats"></a><a href="devices-list.html" data-t="devices"></a><a href="{{GH}}">GitHub</a><a href="{{DC}}">Discord</a><a class="btn small" href="{{DONATE}}" data-t="donate"></a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language"><i class="flag"></i></button></div>
+<div popover id="langs" class="langs">{{LANGS}}</div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="cell">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<output class="pct" id="pct" aria-hidden="true">82%</output>
+<div class="intro" id="intro">
+<h1 data-t="h1"></h1>
+<p class="lead" data-t="lead"></p>
+<div class="actions"><a class="btn" href="{{GH}}/releases/latest" data-t="dl"></a><a class="btn ghost" href="devices-list.html" data-t="issup"></a></div>
+<p class="fine" data-t="req"></p>
+</div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp" src="vid/card-mouse.mp4" aria-label=""></video></div>
+<div class="warn" id="warn">
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp" data-src="vid/pad-scrub.mp4" aria-label="DualSense, 11%"></video>
+<p data-t="warn"></p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="bar-demo" id="taskbar">
+<h2 data-t="barh"></h2>
+<p class="sub" data-t="barp"></p>
+<div class="stage">
+<div class="cards" id="cards">
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="vid/card-mouse.webp" src="vid/card-mouse.mp4" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp" src="vid/card-noise.mp4" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-kb.webp" src="vid/card-kb.mp4" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="vid/card-pad.webp" src="vid/card-pad.mp4" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="vid/card-buds.webp" src="vid/card-buds.mp4" aria-label="Buds Mini: L, R"></video>
+</div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="vid/strip-line.webp" src="vid/strip-line.mp4" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+</div>
+<div class="seg" id="styles" role="group" data-ta="aria-label=style"><button type="button" aria-pressed="true" data-s="line" data-t="line"></button><button type="button" aria-pressed="false" data-s="ring" data-t="ring"></button><button type="button" aria-pressed="false" data-s="bar" data-t="bar"></button><button type="button" aria-pressed="false" data-s="stack" data-t="stack"></button></div>
+<p class="fine" data-t="mock"></p>
+<p class="fine" data-t="shots"></p>
+</section>
+
+<section class="desk wrap">
+<h2 data-t="deskh"></h2>
+<p class="sub" data-t="deskp"></p>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="vid/dashboard.webp" src="vid/dashboard.mp4" aria-label="BatteryHub 3.0"></video></div>
+</section>
+
+<section class="brands">
+<div class="belt"><ul>{{BRANDS_A}}</ul><ul aria-hidden="true">{{BRANDS_A}}</ul></div>
+<div class="belt back"><ul>{{BRANDS_B}}</ul><ul aria-hidden="true">{{BRANDS_B}}</ul></div>
+<p><a class="btn ghost" href="devices-list.html" data-t="all"></a></p>
+</section>
+
+<section class="themes" id="themes">
+<h2><span id="tname">Onyx</span></h2>
+<p class="sub" data-t="themep"></p>
+<div class="wheel" id="wheel"></div>
+<div class="dots28" id="dots28" role="group" data-ta="aria-label=theme"></div>
+</section>
+
+<section class="music wrap" id="music">
+<h2 data-t="mush"></h2>
+<p class="sub" data-t="musp"></p>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="vid/music-full.webp" src="vid/music-full.mp4" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="vid/music-large.webp" src="vid/music-large.mp4" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-standard.webp" src="vid/music-standard.mp4" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="vid/music-compact.webp" src="vid/music-compact.mp4" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="vid/music-vinyl.webp" src="vid/music-vinyl.mp4" aria-label="BatteryHub Music"></video>
+<p data-t="more"></p></div></div></div>
+</section>
+
+<section id="features" class="wrap">
+<h2 data-t="feath"></h2>
+<div class="bento">
+<article class="t chart"><div><h3 data-t="foreh"></h3><p data-t="forep"></p></div>
+<div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
+<article class="t noise"><h3 data-t="noise"></h3><p data-t="noisep"></p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="vid/card-noise.webp" src="vid/card-noise.mp4" aria-label="Sony ULT WEAR"></video></article>
+<article class="t warnat"><h3 data-t="warnh"></h3><p data-t="warnp"></p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat"></span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh"></label></div></article>
+<article class="t dpi"><h3 data-t="dpih"></h3><p data-t="dpip"></p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
+<article class="t lang"><h3 data-t="langh"></h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp"></p></article>
+<article class="t screens"><h3 data-t="monh"></h3><p data-t="monp"></p><div class="mons" aria-hidden="true"><i></i><i></i></div></article>
+<article class="t week"><h3 data-t="histh"></h3><p data-t="histp"></p><div class="days" aria-hidden="true">{{DAYS}}</div></article>
+<article class="t sens"><h3 data-t="pch"></h3><p data-t="pcp"></p><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+<article class="t buds"><h3 data-t="budh"></h3><p data-t="budp"></p><div class="pair" aria-hidden="true"><i style="--l:.83"><b>L</b></i><i style="--l:.74"><b>R</b></i></div></article>
+<article class="t rem"><h3 data-t="rem"></h3><p data-t="remp"></p><div class="night" aria-hidden="true"><i></i><b>20:00</b></div></article>
+<article class="t mine"><h3 data-t="mineh"></h3><p data-t="minep"></p><div class="sw" id="sw"><svg viewBox="0 0 24 32" aria-hidden="true"><rect x="3" y="2" width="18" height="28" rx="9"/><path d="M12 8v6"/></svg><div><button type="button" style="--c:#f4f5f2" data-ta="aria-label=white"></button><button type="button" style="--c:#6ccb5f" data-ta="aria-label=green"></button><button type="button" style="--c:#60cdff" data-ta="aria-label=blue"></button><button type="button" style="--c:#ff8fc7" data-ta="aria-label=pink"></button><button type="button" style="--c:#ffb454" data-ta="aria-label=orange"></button></div></div></article>
+<article class="t priv"><div class="box" id="box" aria-hidden="true"></div><h3 data-t="privh"></h3><p data-t="privp"></p></article>
+</div>
+</section>
+
+<section class="tiny"><div class="wrap">
+<h2 data-t="memh"></h2>
+<p class="sub" data-t="memp"></p>
+<div class="dots"><figure><div class="us">{{DOTS_US}}</div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div>{{DOTS_OLD}}</div><figcaption><strong>2.79 MB</strong data-t="old"></figcaption></figure></div>
+<table><thead><tr><th scope="col" data-t="in2"></th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd"></th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
+<tr><th scope="row" data-t="r1"></th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2"></th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3"></th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4"></th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
+<p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="{{GH}}/blob/main/bench/RESULTS.md" data-t="method"></a></p>
+</div></section>
+
+<section id="github" class="wrap gh">
+<p class="huge"><span class="odo" data-stat="downloads">{{DOWNLOADS}}</span></p>
+<h2 data-t="dlh"></h2>
+<ol class="bars" id="bars" data-ta="aria-label=perrel">{{BARS}}</ol>
+<p class="fine" id="barinfo"></p>
+<dl class="nums"><div><dt data-t="stars"></dt><dd class="odo" data-stat="stars">{{STARS}}</dd></div><div><dt data-t="forks"></dt><dd class="odo" data-stat="forks">{{FORKS}}</dd></div><div><dt data-t="rel"></dt><dd class="odo" data-stat="releases">{{RELEASES}}</dd></div><div><dt data-t="latest"></dt><dd data-stat="version">{{VERSION}}</dd></div></dl>
+<div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
+<p><a class="btn ghost" href="{{GH}}" data-t="repo"></a></p>
+</section>
+
+<section class="wrap start">
+<h2 data-t="starth"></h2>
+<ol><li><h3 data-t="s1h"></h3><p data-t="s1p"></p></li>
+<li><h3 data-t="s2h"></h3><p data-t="signed"></p></li>
+<li><h3 data-t="s3h"></h3><p data-t="s3p"></p></li></ol>
+</section>
+
+<section class="end" id="end">
+<div class="plug" id="plug" aria-hidden="true"><i></i><svg viewBox="0 0 24 32"><path d="M14 1 3 18h8l-2 13 12-18h-8z"/></svg></div>
+<h2 data-t="tiph"></h2>
+<p class="sub" data-t="tipp"></p>
+<div class="actions"><a class="btn" id="donate" href="{{DONATE}}" data-t="plug"></a><a class="btn discord" href="{{DC}}" data-t="disc"></a><a class="btn ghost" href="{{AUTHOR}}" data-t="ongh"></a></div>
+</section>
+</main>
+{{footer}}
+</body></html>

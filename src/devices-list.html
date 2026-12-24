@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{head}}
+<title data-t="dtitle"></title>
+<meta name="description" content="Every device BatteryHub can and cannot read, with the reason.">
+</head>
+<body class="devices">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a href="index.html" data-t="home"></a><a href="devices-list.html" aria-current="page" data-t="devices"></a><a href="{{GH}}">GitHub</a><a href="{{DC}}">Discord</a><a class="btn small" href="{{DONATE}}" data-t="donate"></a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language"><i class="flag"></i></button></div>
+<div popover id="langs" class="langs">{{LANGS}}</div>
+</nav>
+<main class="narrow">
+<header class="dhead"><h1 data-t="dh"></h1>
+<p class="sub" data-t="ds"></p>
+<div class="actions"><a class="btn ghost" href="index.html" data-t="back"></a><a class="btn discord" href="{{DC}}" data-t="wrong"></a></div></header>
+<div class="tools">
+<input type="search" id="q" data-ta="placeholder=ph aria-label=ph" autocomplete="off">
+<div class="seg" id="tabs" role="group" aria-label="List"><button type="button" aria-pressed="true" data-tab="supported"><span data-t="sup"></span> <em>{{SUP}}</em></button><button type="button" aria-pressed="false" data-tab="unsupported"><span data-t="uns"></span> <em>{{UNS}}</em></button></div>
+</div>
+<div class="quick" id="quick">{{CHIPS}}</div>
+<p class="fine" id="hint" data-t="hint"></p>
+<p class="fine" id="entries" data-t="entries" hidden></p>
+<div class="list" id="supported">{{SUPPORTED}}</div>
+<div class="list" id="unsupported" hidden>{{UNSUPPORTED}}</div>
+<p class="none" id="none" hidden><span data-t="none"></span> <button type="button" class="link" id="other"></button> <span data-t="ask"></span></p>
+<section class="report"><h2 data-t="rh"></h2><p class="sub" data-t="rs"></p><div class="actions"><a class="btn discord" href="{{DC}}" data-t="rep"></a><a class="btn ghost" href="index.html" data-t="back"></a></div></section>
+</main>
+{{footer}}
+</body></html>

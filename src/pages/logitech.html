@@ -1,0 +1,18 @@
+Logitech battery level on the Windows taskbar: BatteryHub
+See the battery of a Logitech G PRO, SUPERLIGHT, G435, G522, PRO X 2 or ASTRO headset on the Windows taskbar. Models, connections and known limits.
+<header class="dhead"><h1>Logitech battery on the taskbar</h1>
+<p class="sub">BatteryHub shows the battery of Logitech mice, keyboards and headsets next to the Windows clock. It is free, and it asks the receiver or the cable itself.</p></header>
+<h2>What it reads</h2>
+<p><b>Mice and keyboards.</b> Most wireless Logitech models speak HID++, Logitech's own protocol. BatteryHub reads it over Unifying, Bolt and LIGHTSPEED receivers, Bluetooth and the USB cable. That covers a whole family, so your mouse can work without being named below.</p>
+<p><b>Headsets.</b> Each G and ASTRO headset has its own way of telling its level, so these are supported model by model. Some send only a voltage, which BatteryHub turns into a percentage.</p>
+<h2>Models known by name</h2>
+{{BRAND_Logitech}}
+<h2>Good to know</h2>
+<ul class="facts">
+<li><b>G435:</b> neither of its two dongles says when it is charging. BatteryHub sees the voltage rise and shows that as charging, so it is an estimate.</li>
+<li><b>Older G435 dongle (046D:0ACB):</b> reading it pauses the headset's sound for about 0.6 seconds. BatteryHub therefore reads it only while nothing is playing and the microphone is silent. Until then you see the last level.</li>
+<li><b>G325 LIGHTSPEED and ASTRO A50 X:</b> read the way other open-source apps confirmed it, not yet tried with BatteryHub on the headset itself.</li>
+<li><b>Mouse DPI</b> can be shown next to the battery on the hover card, while the mouse is awake.</li>
+</ul>
+<h2>What does not work</h2>
+{{NO_Logitech}}

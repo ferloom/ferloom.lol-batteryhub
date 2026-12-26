@@ -1,0 +1,322 @@
+mice = Fareler
+kbd = Klavyeler
+head = Kulaklıklar ve hoparlörler
+pads = Oyun kolları
+more = ve diğerleri
+untried = Bunların çoğu henüz cihazın kendisinde denenmedi.
+unc = henüz doğrulanmadı
+flevel = Pil düzeyi düzeltildi
+fcharge = Şarj doğru gösteriliyor
+flink = Algılama ve bağlantı düzeltildi
+@v3.1
+3.0’dan sonra bildirdikleriniz için düzeltmeler, yeni cihazlar ve istedikleriniz. Tüm bildirimler için teşekkürler!
+Eklentiler cihazları destekleyebilir: BatteryHub onları kendi cihazları gibi kart, geçmiş ve uyarılarla gösterir.
+Ping, yeni bir resmî eklenti: görev çubuğunda en fazla sekiz sunucunun ping değeri.
+Components eklentisinde seçtiğin her disk için disk yükü ve disk sıcaklığı.
+Yük ve sıcaklık tek bir widget’ta olabilir, örneğin 6% 44 °C.
+Daha sakin bir görev çubuğu için 2, 5, 10 veya 30 saniyede bir yeni değer.
+Sıcaklık simgeleri işlemci mi, ekran kartı mı, disk mi olduğunu gösterir; aynı simgeler numara alır.
+Eklenti değerleri çubuk ya da sayısız bir simge olarak da gösterilebilir.
+Widget’lar yalnızca gösterdikleri kadar geniştir, yumuşakça büyür ve küçülür.
+Eklentilerin halkaları yumuşakça hareket eder ve renk değiştirir.
+“Bu cihazı okuma” bir cihazı rahat bırakır, örneğin her seferinde uyanan bir klavyeyi.
+Kurulum klasörünü seçebilirsin.
+Grafiklerde ölçüm yapılmayan yerlerde kesik çizgi.
+Müzik eklentisinin büyük kartlarında da daha net kapaklar.
+Her diskin ve diğer her eklenti widget’ının “Görev çubuğum” altında kendi satırı var.
+Eklenti güncelleme denetiminin sonucu listede görünür, eski sürümlerin de kendi sayfası var.
+Bir eklentinin ayarlarında ekleyip çıkarabileceğin bir liste olabilir.
+Kendi eklentine başlaman için bir fareye yazılmış hazır örnek eklenti.
+Her saniye daha az iş: yalnızca değişen widget yeniden çizilir.
+Güncelleyici, kurulum dosyalarının gelecekteki adlarını şimdiden biliyor.
+Diğer açık projelerden bilinen 400’den fazla alıcı ve kablo. Tam liste DEVICES.md içinde.
+Pano cihazlarını hemen gösterir; on saniyeye kadar boş kalabiliyordu.
+Otomatik gizlenen görev çubuğunda widget’lar artık yana kaymıyor ve üst üste binmiyor.
+Windows 10: bir widget yeniden solda, Başlat ve aramanın yanında durabilir.
+Bazı NVIDIA kartlarında yük çok düşük görünüyordu; işlemci yükü de artık Görev Yöneticisi ile aynı.
+ARM üzerinde Windows: kurulum ve program artık Visual C++ Runtime istemiyor.
+Görev çubuğunda yeri olmayan cihaz kaybolmak yerine saatin yanında simge olarak görünür.
+Birden çok değeri olan eklenti ayarları bir liste açar.
+Kaldırılan cihaz boşluk bırakmaz ve bir widget, diğerleri kaymadan önce tamamen kaybolur.
+Değiştirilen resmî olmayan eklenti, BatteryHub yeniden başlatılmadan hemen çalışır.
+% işaretini gizlemek artık boşluk bırakmıyor.
+ATK X1 Ultimate 2.0: DPI beş kat yüksek gösteriliyordu.
+Daha kısa sağ tık menüsü: cihazlar, widget’lar, eklentiler ve yenileme yana açılır.
+Web sitesi artık batteryhub.dev, ayarlarda bir düğmesi var.
+Animasyonlar her zaman açık; anahtarları kaldırıldı.
+@v3.0
+Şimdiye kadarki en büyük güncelleme: her şey için yeni bir pencere, istediğin yere konan widget’lar, eklentiler, fare ve klavye ayarları.
+Tüm cihazlar, geçmişleri ve istatistikleri, ayarlar, kısa bir tur ve 28 renk temasıyla yeni bir pencere.
+7 yerine 30 günlük pil geçmişi.
+Her cihaz ayrı bir widget: görev çubuğunda ya da masaüstüne sürükle, birkaçını birleştir, kilitle veya tam ekranda gizle.
+Her biri ayrı kurulan, güncellenen ve kaldırılan eklentiler.
+Components eklentisi: görev çubuğunda işlemci, ekran kartı, bellek, sıcaklıklar ve ağ hızı.
+Müzik eklentisi: çalan şarkı, düğmeler, dört görünüm, tam ekran ve istersen şarkı sözleri.
+Mikrofon eklentisi: tek tıkla sesi kapatır ve açar.
+Kendi eklentini istediğin dilde yazabilirsin. Resmî olmayanları BatteryHub denetlemez, yalnızca güvendiklerini kullan.
+Fare ayarları: DPI, yoklama hızı, kaldırma mesafesi, uyku ve dahası, farenin izin verdiği kadar. Modellerin çoğu henüz cihazda denenmedi.
+PMO Wave 75 ve MCHOSE G75 PRO V2 klavyeleri için tuş atama ve ışıklandırma.
+Sony kulaklıklarda gürültü engelleme, ortam sesi veya kapalı.
+Fare, klavye ve oyun kolu testleri.
+Oyunun veya filmin bitmesini bekleyen akşam şarj hatırlatması, tam şarj bildirimi ve 10% ile 5%’te yeni uyarılar.
+Üzerine gelince kart açılmadan önce bir gecikme.
+Boştaki Bluetooth oyun kolları 10–60 dakika sonra ayrılabilir.
+Bilinmeyen cihazları okumayı deneme: bir deney, varsayılan olarak kapalı.
+Yardım menüsünden görüş gönderme.
+ARM üzerinde Windows için kurulum, böyle bir bilgisayarda henüz denenmedi.
+İmzalanmış ilk sürüm. Sertifika yeni olduğu için SmartScreen hâlâ sorabilir.
+3.0 daha çok iş yapar ve daha çok bellek kullanır: eklentisiz yaklaşık 1,5 MB, üçüyle birlikte yaklaşık 4 MB.
+Bir kulaklık bilgisayarı uyanık tutabiliyordu.
+BatteryHub yönetici olarak çalışacaksa otomatik başlatma neden bir şey yapmadığını söyler.
+Daha iyi Japonca; başlangıçta çökme ve okurken takılma düzeltildi.
+Saatin yanındaki bir simge yanıp sönünce widget artık Windows 10 görev çubuğunda titremiyor.
+Telefon Bağlantısı düzeyleri her Windows dilinde okunur.
+@v2.9
+Her cihazın kartının arkasında kendi resmin.
+Yeni kurulumdan sonra BatteryHub güncellemelerin sessizce kurulup kurulmayacağını bir kez sorar.
+Widget menüsü tam ekran oyunun üzerinde açılır.
+Widget, Gezgin yeniden başlatılana kadar kaybolabiliyordu.
+İki monitör bir kartı paylaşsa da widget’ı tek monitörde göstermek çalışır.
+GitHub istek sayısını sınırlasa da güncellemeler çalışır.
+Ağ hızı simge rengini izler.
+Yeni cihazlar için kaydedilen varsayılanlar yeniden kaldırılabilir.
+@v2.8
+Bir cihazın görünüm seçenekleri gruplandı ve her türden yeni cihaz için varsayılan ayarlanabilir.
+Kartta daha yumuşak kenarlar.
+Tıklamayla açılan kart, görev çubuğu gizlenince kapanır.
+@v2.7
+Ekran kartının kartı video belleğini gösterir: kullanılan, boş ve toplam.
+G HUB çalışırken Logitech G522, PRO X 2 ve A20 X yanlış düzey gösterebiliyordu.
+@v2.6
+Ağ hızı daha az yer kaplar: yükleme indirmenin üstünde.
+Ağ kartı son beş dakikanın trafiğini gösterir, menüsü tarayıcıda hız testi açar.
+Uyuyan veya ayrılan bir cihaz, son düzeyiyle soluk olarak 1 saatten 7 güne kadar kalabilir.
+Yalnızca imlecin altındaki cihaz vurgulanır.
+Betikler için JSON çıktısı her düzeyin ne zaman ölçüldüğünü söyler.
+Widget bazen Windows’ta oturum açtıktan sonra görünmüyordu.
+Pil geçmişi başlangıçta kilitli bir dosyadan etkilenmez, kayıtlı monitör ana monitör olunca da izlenir ve kurulumdaki birkaç hata düzeltildi.
+@v2.5
+Widget zıplamasın diye sabit genişlikte tek satırda ağ hızı ve kartta her yön için bir eğri.
+Grafikler basamak yerine düzgün eğrilerdir.
+Kartta Logitech farelerin DPI değeri.
+İşlemci sıcaklığı yeniden başlatmadan sonra kayboluyordu.
+Ekran kartı sıcaklığı AMD kartlarda çalışır.
+Dolu görev çubuğunda widget önce halkaların sığıp sığmadığına bakar ve yer yok bildirimi yalnızca bir kez gelir.
+Widget menüsündeki öğeler yalnızca sol düğmeyle seçilir.
+Panodaki düğmeler hizalı ve adları sığıyor.
+Aynı iki Xbox oyun kolu iki ayrı cihaz olarak görünür.
+Saat geri alınınca geçmiş korunur ve kurulum kendi sürümünü denetler.
+@v2.4
+Masaüstü bilgisayarlarda işlemci sıcaklığı. İmzalı bir sürücü ve bir kez iznin gerekir; ikisi de kaldırılabilir.
+Sıcaklığın halkasının yanında görünüp görünmeyeceğini ve hangi değerde kızaracağını sen seçersin.
+Widget’ta ağ hızı, varsayılan olarak kapalı.
+İki fareyi ayırt etmek için aynı türden cihazlara etiketler.
+20% ve 10%’da ses, kendi dosyandan da olabilir.
+Pil çubuğu ve yüzde için bir anahtar ile boyut.
+Bir oyun tam ekrandayken okumalar durabilir.
+Çok daha az bellek ve işlemci, çünkü ekran kartı sıcaklığı artık doğrudan Windows’tan geliyor.
+Halka stilinde her kulak içi düzeni adına uygun görünür ve sıcaklık halkaları etiketlerini örtmez.
+Kaldırma artık açık bir konsol penceresi bırakmıyor.
+@v2.3.1
+Halka stilinde sıcaklığın, yük halkasının yanında kendi halkası var.
+Bazı bilgisayarlarda işlemci sıcaklığı hep 17 °C görünüyordu. Hiç değişmeyen bir algılayıcı artık kullanılmıyor.
+@v2.3
+Razer fareler: kartta DPI kademeleri. Değiştirmek için tıkla, değeri düzenlemek için sağ tıkla.
+İşlemci ve NVIDIA ekran kartlarının sıcaklığı, °C veya °F.
+Bengalce, böylece 22 dil.
+Ayrılan cihazlar panoda işaretlenir.
+Halka stili: kendi simgen artık renkli bir karenin üzerinde durmuyor.
+Bir cihaz yanıt vermese de tanı raporu yazılır.
+AULA ve MCHOSE klavyeleri kimse bilgisayarı kullanmazken uyuyabilir.
+Windows 10: widget “Haberler ve ilgi alanları”nın üzerinde değil solunda durur.
+Telefon Bağlantısı düzeyleri ile cihaz silme, yok sayma ve birleştirme daha güvenilir çalışır.
+@v2.2
+BlueCaster üzerinden bağlanan kulaklıklar.
+Kart, bir değerin ne kadar eski olduğunu gösterir.
+Betikler ve diğer programlar için tüm cihazların JSON çıktısı.
+Diğer monitörlerde görev çubuğu gizliyken widget’lara dokunulmaz.
+Uzun çeviriler cihaz bilgilerine sığar.
+Tanı aracının penceresi arkada değil önde açılır.
+Görev Yöneticisi’nde 1 MB’tan az bellek, çünkü BatteryHub gerekmeyeni geri verir.
+Ekran kartı yükü doğrudan Windows’tan gelir; bu bellek ve işlemci tasarrufu sağlar.
+BatteryHub’ın kendisinin okuduğu Bluetooth kulaklıklar dakikada bir yerine 5 dakikada bir sorgulanır.
+Yanıt vermeyen bir Razer Barracuda X (2022) daha seyrek sorgulanır, bu yüzden görünmesi 5 dakikayı bulabilir.
+@v2.1.1
+Bluetooth ile bağlı PlayStation oyun kollarının düzeyini gösterme seçeneği. Bazı oyunlar o zaman kolu, kapatılıp açılana kadar yok sayar.
+Farklı türden cihazlar birleştirilmeden önce uyarı.
+Saatin yanındaki simgeden açılan sağ tık menüsü boş geliyordu.
+Bluetooth ile bağlı PlayStation oyun kolları bazı oyunlarda artık durmuyor.
+Gizli görev çubuğu, widget’ın durduğu kenardan yeniden çıkabilir.
+Birleştirilmiş bağlantıları ayırmak önceki ayarlarını ve geçmişlerini geri getirir.
+Bluetooth ile bağlı PlayStation oyun kolları, bu seçenek, Steam veya bir oyun değiştirmedikçe ? gösterir.
+@v2.1
+Microsoft Telefon Bağlantısı’ndan telefonunun pil düzeyi.
+Kulak içi düzenleri: sol ve sağ ayrı, çubuklarla, iki satırda ya da tek yüzde.
+Yeşil, sarı veya kırmızı düzeyler.
+İstersen gri bir kart.
+Saatin yanındaki alanda en fazla 8 yer.
+Kurulum ve menülerin geri kalanı 22 dilin hepsine çevrildi.
+Görev çubuğu çok daha seyrek denetlenir, animasyonlar çok daha ucuzdur ve bellek 1–1,5 MB civarındadır.
+Az yerde widget iki stil arasında sonsuza dek geçiş yapıp bir işlemci çekirdeğini tümüyle kullanabiliyordu.
+Widget gizlenmek yerine hava durumunun ve diğer programların widget’larının solunda durur.
+Saatin yanındaki simgeler ancak yaklaşık 15 saniye yer bulunamayınca widget’ın yerini alır.
+İşlemci, ekran kartı ve bellek widget’ı görev çubuğuyla birlikte gizlenir ve döner.
+Ayrılan bağlantılar yeniden birleştirilebilir.
+Saat geri alınınca veya iki kayıt çakışınca pil geçmişi doğru kalır.
+Daha güvenli güncelleme indirmeleri.
+Oyun kollarının yanlış 100% değerleri yok sayılır.
+@v2.0
+Görev çubuğunda işlemci, ekran kartı ve bellek, son beş dakikanın kartıyla.
+Her cihaz için pil uyarıları: kendi düzeyin ve oyun kollarında titreşim.
+Bir cihaz ayrılınca görev çubuğunda kalabilir.
+Her monitörün kendi stili ve cihazlarıyla ayrı bir widget’ı olabilir.
+Düzeyler kayar, halkalar büyüyüp küçülür ve stiller animasyonla değişir.
+Sağ tık menüsünün geri kalanı için simgeler.
+Widget saatin yanındaki alanda durabilir.
+Cihaz desteği isteme penceresi çevrildi.
+Yer yoksa widget önce halkalara, onlar da sığmazsa saatin yanındaki simgelere geçer.
+Widget ikinci monitörde fare üzerine gelene kadar görünmez kalmıyor.
+Diğer programların simgeleri artık yanlış “yer yok” durumuna yol açmıyor.
+StartAllBack: en dıştaki cihaz artık kesilmiyor.
+Sıkışık düzen: düzeyler tek hizada durur.
+Kart görev çubuğunun rengini izler.
+Kapalı bir bağlantı başka biriyle birleştirilebilir.
+@v1.9.2
+Halka stili: bilinmeyen düzey 0% gibi görünmek yerine “?” gösterir.
+Tıklamayla sabitlenen kart cihazının yanında kalır.
+Birleştirilmiş bağlantılar artık unutulmuyor ve kapalı olan, gösterilenin yerini almıyor.
+Kendi simgelerin resmin biçiminde parlar ve yüklenemeyen dosya yeniden seçilebilir.
+“Cihazı sil” dar pencerede artık kaybolmuyor.
+@v1.9.1
+Rumence, Rumence Windows’ta kendiliğinden seçilir.
+BatteryHub aynı adlı iki bağlantıyı birleştirmeyi bir kez önerir.
+Ayırınca değerleri tutan cihazda kalırsın ve liste hemen yenilenir.
+Tıklamayla kart: üzerine gelme yeniden çalışır ve kartın nasıl kapanacağını sen seçersin.
+İki monitörle ya da Windows mikrofon, konum veya kamera simgesini gösterirken yanlış “yeterli yer yok” artık çıkmıyor.
+@v1.9
+Widget her monitör için doğru boyut ve yönde çizilir.
+Her görev çubuğunun kendi yeri, yüksekliği ve cihaz sırası olabilir.
+Widget simgelerin önünde ya da fareyle taşıdığın yerde durabilir.
+Halka stili, şarj animasyonu, parlayan simge ve kilitli konumlar.
+Her cihaz için resim dosyasından kendi simgen.
+Küçük simgeler cihazın nasıl bağlı olduğunu gösterir: Wi-Fi, Bluetooth veya USB.
+Halka stilinde şarj sırasında yeşil bir şimşek halkadaki yerini alır.
+Kart tıklamayla açılabilir.
+Bir cihazın iki bağlantısı tek geçmiş ve tek düzeyle birleştirilebilir.
+Desteklenmeyen cihazlar listesi neden okunamadıklarını söyler.
+Telefonlar: düzey 10 dakika aynı kalırsa “şarj oluyor” biter.
+Cihaz istekleri artık Discord’daki foruma gider.
+Yanıt vermeyen bir Logitech G435 uyuyabilsin diye 15 dakika rahat bırakılır.
+Widget StartAllBack ile ikinci görev çubuğunda görünür kalır ve saatin yanındaki kısa değişiklikler onu artık oynatmaz.
+Menüsü açıkken widget artık kaybolmuyor.
+@v1.8
+BatteryHub ücretsizdir ve öyle kalacak. Para ödediysen satıcıdan paranı geri iste.
+Üzerine gelince kart, kısa ipucu veya hiçbir şey seçersin; grafik ve kalan süre kapatılabilir.
+“Yalnızca pil” sadece düzeyi gösterir ve o cihaz için hiçbir şey kaydetmez.
+Bağlı olmayan cihazlar panoda silinebilir.
+Deneme olarak Bluetooth üzerinden telefonlar. iPhone 16’da denendi.
+Bunu bildirmeyen telefonlarda yükselen düzey şarj sayılabilir.
+Widget solda, simgelerin yanında veya sağda durabilir.
+Dolu görev çubuğunda widget gizlenir ya da yer açılana kadar düzeyler saatin yanındaki simgelere geçer.
+Sıkışık düzen: simgeler yüzdelerin üstünde.
+Stardock Start11 ile çalışır.
+Hiçbir cihaz bağlı değilken saatin yanındaki simge gizlenebilir.
+Daha kısa sağ tık menüsü; güncellemeler, eski sürümler ve bağlantılar Yardım altında.
+Widget genişledikten sonra artık bir dakikaya kadar kaybolmuyor.
+Güncellemeler yalnızca BatteryHub’ın kendi GitHub sayfasından gelir.
+@v1.7.6
+Logi Bolt alıcısındaki uyuyan klavye veya fare listede kalır.
+Her cihazın simgesi için bir renk: görev çubuğunun, markanın veya kendi rengin.
+Sağ tık menüsünde iki kulaklık da var, her biri ayrı kızarır.
+Sağ tık menüsü StartAllBack ile de gizli görev çubuğunda açık kalır.
+@v1.7.5
+Sayılar senin dilindeki gibi yazılır.
+Menü tıkladığın widget’a aittir, bu yüzden gizli görev çubuklarında açık kalır.
+Kalan süre şarjdan sonra artık fazla uzun değil.
+@v1.7.4
+Widget başka bir monitörde Wallpaper Engine gibi kenarlıksız bir pencerenin arkasında artık kaybolmuyor.
+@v1.7.3
+Pano menünün en üstünde ve geçmişi olan her cihazı, bağlı olmasa da listeler.
+Görev çubuğunda ve kartta iki kulaklığın, AirPods’ta kutunun da düzeyi.
+Widget dikey ve gizli görev çubuklarında ve diğer monitörlerde çalışır.
+Kart düşük düzeyde kızarır ve cihazlar arası geçiş daha yumuşaktır.
+@v1.7.2
+Alıcı adları ve ekranın tarafı çevrildi.
+@v1.7.1
+Cihazlar görev çubuğuna zıplayarak girip çıkar, diğerleri onlara yer açar.
+Brezilya için daha iyi Portekizce.
+@v1.7
+Windows diline göre seçilen 21 dil.
+Görev çubuğundaki cihazları istediğin sıraya sürükle.
+Bir cihazı görev çubuğundan gizle.
+Kulak içi kulaklıkların kendi simgesi, her birinin de kartta kendi grafiği var.
+Panoya yeni görünüm ve kartın grafiğinde her saat için tahmin.
+7 gün görülmeyen cihazlar unutulur ve saatler saat dilimine uyar.
+@v1.6.1
+1 veya 5 dakikada bir yenileme yeniden çalışıyor.
+@v1.6
+Yeni kurulum: kur, güncelle, eski sürüme dön veya kaldır; ayarların ve geçmişin kalsın.
+Her cihaz için pano: 7 günlük grafik, şarjlar, pil ömrü ve kalan süre.
+Pil geçmişi yeniden başlatmalardan sonra da 7 gün saklanır.
+Bir cihaza kendi adını ver ve 5%’te bildirim al.
+Soldaki veya sağdaki görev çubuğuyla çalışır.
+Kart, işlemci süresinin yaklaşık onda birini ister.
+Bir güncelleme yalnızca sağlama toplamı eşleşirse kurulur.
+@v1.5
+Logitech alıcıları G HUB olmadan çalışır.
+Diğer monitörlerde widget saatin hemen yanında durur.
+Düzeyler saatin yanında simge olabilir.
+Üzerine gelince düzeyi ve son 24 saatin grafiğini gösteren bir kart.
+Widget görev çubuğunda diğer programların widget’larına yer açar.
+Yalnızca bir kopya çalışabilir ve daha da az bellek ister.
+@v1.4.1
+En yeni araçlarla derlendi. Çalışmasında hiçbir şey değişmedi.
+@v1.4
+Güncellemeler arka planda sessizce kurulabilir.
+@v1.3.3
+Cihaz istekleri için bir cihazın ne gönderdiğini kaydeden tanı aracı.
+@v1.3.1
+Cihaz istekleri sürümü doğru yazar.
+@v1.3
+Yeni siyah beyaz simge.
+Widget görev çubuğunda daha küçük adımlarla, yukarı ve aşağı da hareket eder.
+BatteryHub Windows’un yüklü uygulamaları arasında yer alır ve oradan kaldırılabilir.
+Başka bir şey kurmadan temiz bir Windows’ta çalışır.
+Otomatik güncelleme denetimi başlangıçtan 20 yerine 2 saniye sonra gelir.
+@v1.2.2
+Güncellemeden sonra BatteryHub hangi sürümden hangisine geçtiğini bir kez söyler.
+Widget başka bir monitöre aitken ana görev çubuğunda artık yanıp sönmüyor.
+@v1.2.1
+Widget’ın görüneceği monitörü seç.
+Widget başkalarına yer bırakmak için saatten daha uzakta durabilir.
+Saydam görev çubukları için metnin arkasında bir arka plan.
+@v1.2
+Menüden bir cihaz için destek iste. İsteği sen gönderirsin; uygulama hiçbir şey göndermez.
+Windows ile başlatma menüden açılıp kapatılabilir.
+BatteryHub başlarken güncellemeleri denetleyebilir.
+Daha kısa bir ipucu.
+@v1.1
+Menüden güncellemeleri denetle. İndirilen dosya kurulmadan önce kontrol edilir.
+Boştayken 1,1 MB yerine yaklaşık 0,2 MB bellek.
+Kurulum teşekkür eder ve 5 saniye sonra kendini kapatır.
+@v1.0.1.1
+Gezgin yeniden başlatılınca üst üste iki widget olabiliyordu.
+Görev çubuğu hazırlanırken saatin yanında artık simgeler yanıp sönmüyor.
+Kurulum dört parçalı sürüm numaralarını anlar.
+@v1.0.1
+Widget yerleştirilemediğinde BatteryHub saatin yanında her cihaz için bir simge gösterir.
+Otomatik testler her değişiklikte cihazların okunmasını denetler.
+Bir alıcıyı veya kabloyu çıkarınca cihazı hemen kaybolur.
+Bluetooth cihazları bağlanır bağlanmaz görünür, ayrılır ayrılmaz kaybolur.
+Okuma sırasındaki cihaz değişikliği artık kaybolmuyor.
+Alıcıdaki kulaklık ve fareler açıldıktan yaklaşık 10 saniye sonra görünür.
+AirPods yalnızca bu bilgisayara bağlıyken gösterilir.
+Widget tam ekran, tema değişikliği ve Gezgin’in yeniden başlatılmasından sonra doğru çizilir.
+@v1.0
+İlk sürüm.
+Görev çubuğunda her cihaz için simge ve yüzde, üzerine gelince adı ve şarj durumu.
+Her cihaz için uyarı düzeyi ve yenileme sıklığı olan sağ tık menüsü.
+Şarj olurken yeşil, 100%’de mavi şimşek ve düşük düzeyde kırmızı sayılar.
+Kısayollar ve istersen Windows ile başlatma.
+Dayandığı özgün programdan çok daha hafif.
+Menü ve ipucu açık veya koyu görev çubuğuna uyar.

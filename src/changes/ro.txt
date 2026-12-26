@@ -1,0 +1,322 @@
+mice = Mouse-uri
+kbd = Tastaturi
+head = Căști și boxe
+pads = Controlere
+more = și altele
+untried = Multe dintre ele nu au fost încă încercate chiar pe dispozitiv.
+unc = încă neconfirmat
+flevel = Nivelul bateriei corectat
+fcharge = Încărcarea este afișată corect
+flink = Detectare și conexiune reparate
+@v3.1
+Reparații pentru ce ați raportat după 3.0, dispozitive noi și lucruri cerute de voi. Mulțumim pentru toate semnalările!
+Suplimentele pot oferi suport pentru dispozitive: BatteryHub le arată ca pe ale sale, cu card, istoric și avertizări.
+Ping, un nou supliment oficial: pingul a cel mult opt servere în bara de activități.
+Încărcarea și temperatura discurilor în suplimentul Components, pentru fiecare disc ales.
+Încărcarea și temperatura pot împărți un widget, de exemplu 6% 44 °C.
+Valori noi la fiecare 2, 5, 10 sau 30 de secunde, pentru o bară mai liniștită.
+Pictogramele de temperatură arată dacă este procesorul, placa video sau un disc; cele identice primesc un număr.
+Valorile suplimentelor pot fi și o bară, sau o pictogramă fără număr.
+Widgeturile sunt late doar cât ce arată și cresc sau se micșorează lin.
+Inelele suplimentelor se mișcă și își schimbă culoarea lin.
+„Nu citi acest dispozitiv” îl lasă în pace, de exemplu o tastatură care se trezește de fiecare dată.
+Poți alege dosarul de instalare.
+O linie întreruptă în grafice acolo unde nu s-a măsurat nimic.
+Coperți mai clare și pe cardurile mari ale suplimentului Muzică.
+Fiecare disc și fiecare alt widget de supliment are propriul rând în „Bara mea de activități”.
+Rezultatul căutării de actualizări pentru suplimente apare direct în listă, iar versiunile vechi au pagina lor.
+Setările unui supliment pot conține o listă la care adaugi și din care elimini.
+Un supliment exemplu gata făcut pentru un mouse, de la care să-l începi pe al tău.
+Mai puțină muncă în fiecare secundă: se redesenează doar widgetul care s-a schimbat.
+Actualizatorul știe deja viitoarele nume ale fișierelor de instalare.
+Peste 400 de receptoare și cabluri cunoscute din alte proiecte deschise. Lista completă este în DEVICES.md.
+Panoul îți arată dispozitivele imediat; putea rămâne gol până la zece secunde.
+Widgeturile nu mai alunecă lateral și nu se mai îngrămădesc pe o bară care se ascunde singură.
+Windows 10: un widget poate sta din nou în stânga, lângă Start și căutare.
+Încărcarea unor plăci NVIDIA era mult prea mică, iar cea a procesorului corespunde acum cu Managerul de activități.
+Windows pe ARM: instalarea și programul nu mai au nevoie de Visual C++ Runtime.
+Un dispozitiv fără loc în bară apare ca pictogramă lângă ceas în loc să dispară.
+Setările de supliment cu mai multe valori deschid o listă.
+Un dispozitiv eliminat nu lasă gol, iar un widget dispare complet înainte ca celelalte să se mute.
+Un supliment neoficial modificat funcționează imediat, fără repornirea BatteryHub.
+Ascunderea semnului % nu mai lasă un gol.
+ATK X1 Ultimate 2.0: DPI apărea de cinci ori mai mare.
+Un meniu contextual mai scurt: dispozitivele, widgeturile, suplimentele și reîmprospătarea se deschid lateral.
+Site-ul este acum batteryhub.dev, cu un buton în setări.
+Animațiile sunt mereu pornite; comutatorul lor a dispărut.
+@v3.0
+Cea mai mare actualizare de până acum: o fereastră nouă pentru toate, widgeturi oriunde vrei, suplimente și setări pentru mouse și tastatură.
+O fereastră nouă cu toate dispozitivele, istoricul și statisticile lor, setările, un tur scurt și 28 de teme de culori.
+Istoric al bateriei pe 30 de zile în loc de 7.
+Fiecare dispozitiv este un widget separat: trage-l pe bară sau pe desktop, unește mai multe, blochează-le sau ascunde-le pe ecran complet.
+Suplimente, fiecare instalat, actualizat și eliminat separat.
+Suplimentul Components: procesor, placă video, memorie, temperaturi și viteza rețelei în bară.
+Suplimentul Muzică: ce se redă, cu butoane, patru aspecte, ecran complet și versuri dacă vrei.
+Suplimentul Microfon: un clic îl oprește și îl pornește.
+Îți poți scrie propriul supliment în orice limbaj. Cele neoficiale nu sunt verificate de BatteryHub, așa că folosește doar ce este de încredere.
+Setări de mouse: DPI, rata de interogare, înălțimea de ridicare, repaus și altele, cât permite mouse-ul. Majoritatea modelelor nu au fost încă încercate pe dispozitiv.
+Taste și iluminare pentru tastaturile PMO Wave 75 și MCHOSE G75 PRO V2.
+Anularea zgomotului, sunet ambiental sau oprit pentru căștile Sony.
+Teste pentru mouse, tastatură și gamepad.
+Un memento de încărcare seara, care așteaptă sfârșitul jocului sau filmului, o notificare la încărcare completă și noi avertizări la 10% și 5%.
+O întârziere înainte să se deschidă cardul la trecerea mouse-ului.
+Controlerele Bluetooth nefolosite pot fi deconectate după 10 până la 60 de minute.
+Încercarea de a citi dispozitive necunoscute: un experiment, oprit implicit.
+Trimite-ți părerea din meniul Ajutor.
+O instalare pentru Windows pe ARM, încă netestată pe un astfel de computer.
+Prima versiune semnată. Certificatul este nou, deci SmartScreen poate încă întreba.
+3.0 face mai multe și folosește mai multă memorie: cam 1,5 MB fără suplimente și cam 4 MB cu toate trei.
+O pereche de căști putea ține PC-ul treaz.
+Pornirea automată spune de ce nu face nimic când BatteryHub trebuie să ruleze ca administrator.
+Japoneză mai bună, plus reparații pentru o închidere la pornire și un blocaj la citire.
+Widgetul nu mai tremură pe bara Windows 10 când clipește o pictogramă lângă ceas.
+Nivelurile din Legătura cu telefonul sunt citite în orice limbă Windows.
+@v2.9
+O imagine a ta în spatele cardului fiecărui dispozitiv.
+După o instalare nouă, BatteryHub întreabă o dată dacă actualizările se instalează în tăcere.
+Meniul widgetului se deschide peste un joc pe ecran complet.
+Widgetul putea lipsi până la repornirea Explorer.
+Afișarea widgetului pe un singur monitor funcționează și când două monitoare împart o placă.
+Actualizările funcționează și când GitHub limitează numărul de cereri.
+Viteza rețelei urmează culoarea pictogramelor.
+Valorile implicite salvate pentru dispozitive noi pot fi eliminate din nou.
+@v2.8
+Opțiunile de afișare ale unui dispozitiv sunt grupate și poți seta valori implicite pentru dispozitivele noi de fiecare tip.
+Margini mai netede pe card.
+Un card deschis cu un clic se închide când bara se ascunde.
+@v2.7
+Cardul plăcii video arată memoria video: folosită, liberă și totală.
+Logitech G522, PRO X 2 și A20 X puteau arăta un nivel greșit cât timp rula G HUB.
+@v2.6
+Viteza rețelei ocupă mai puțin loc: încărcarea deasupra descărcării.
+Cardul rețelei arată traficul din ultimele cinci minute, iar meniul lui deschide un test de viteză în browser.
+Un dispozitiv adormit sau deconectat poate rămâne, estompat, cu ultimul nivel de la 1 oră la 7 zile.
+Doar dispozitivul de sub cursor este evidențiat.
+Datele JSON pentru scripturi spun când a fost măsurat fiecare nivel.
+Uneori widgetul nu apărea după conectarea la Windows.
+Istoricul rezistă unui fișier blocat la pornire, un monitor salvat este urmat când devine principal, iar mai multe defecte ale instalării sunt reparate.
+@v2.5
+Viteza rețelei pe un rând cu lățime fixă, ca widgetul să nu sară, și o curbă pentru fiecare sens pe card.
+Graficele sunt curbe netede în loc de trepte.
+DPI-ul mouse-urilor Logitech pe card.
+Temperatura procesorului dispărea după repornire.
+Temperatura plăcii video funcționează pe plăcile AMD.
+Pe o bară plină, widgetul verifică întâi dacă încap inelele, iar notificarea despre lipsa locului apare o singură dată.
+Elementele din meniul widgetului se aleg doar cu butonul stâng.
+Butoanele din panou sunt aliniate și le încap numele.
+Două controlere Xbox identice apar ca două.
+Istoricul se păstrează când ceasul este dat înapoi, iar instalarea își verifică propria versiune.
+@v2.4
+Temperatura procesorului pe PC-uri de birou. Are nevoie de un driver semnat și de permisiunea ta o dată; ambele pot fi eliminate.
+Alegi dacă temperatura apare lângă inelul ei și de la ce valoare devine roșie.
+Viteza rețelei în widget, oprită implicit.
+Etichete pentru dispozitive de același tip, ca să deosebești două mouse-uri.
+Un sunet la 20% și 10%, și dintr-un fișier al tău.
+O bară de baterie, plus un comutator și o mărime pentru procent.
+Citirile pot face pauză cât timp un joc este pe ecran complet.
+Mult mai puțină memorie și procesor, fiindcă temperatura plăcii video vine acum chiar de la Windows.
+Fiecare aranjament pentru căștile intraauriculare arată ca numele lui în stilul cu inele, iar inelele de temperatură nu mai acoperă etichetele.
+Dezinstalarea nu mai lasă deschisă o fereastră de consolă.
+@v2.3.1
+În stilul cu inele, o temperatură are propriul inel lângă cel al încărcării.
+Temperatura procesorului arăta mereu 17 °C pe unele PC-uri. Un senzor care nu se schimbă niciodată nu mai este folosit.
+@v2.3
+Mouse-uri Razer: treptele DPI pe card. Clic pentru a comuta, clic dreapta pentru a schimba valoarea.
+Temperaturi ale procesorului și plăcilor NVIDIA, în °C sau °F.
+Bengaleza, deci 22 de limbi.
+Dispozitivele deconectate sunt marcate în panou.
+Stilul cu inele: pictograma ta nu mai stă pe un pătrat colorat.
+Raportul de diagnostic se scrie și când un dispozitiv nu răspunde.
+Tastaturile AULA și MCHOSE pot adormi cât timp nimeni nu folosește PC-ul.
+Windows 10: widgetul stă în stânga „Știri și interese”, nu peste ele.
+Nivelurile din Legătura cu telefonul și ștergerea, ignorarea și unirea dispozitivelor funcționează mai sigur.
+@v2.2
+Căști conectate prin BlueCaster.
+Cardul arată cât de veche este o valoare.
+Date JSON despre toate dispozitivele pentru scripturi și alte programe.
+Pe alte monitoare widgeturile nu sunt mișcate cât timp bara este ascunsă.
+Traducerile mai lungi încap în informațiile dispozitivului.
+Fereastra instrumentului de diagnostic se deschide în față, nu în spate.
+Sub 1 MB de memorie în Managerul de activități, fiindcă BatteryHub dă înapoi ce nu-i trebuie.
+Încărcarea plăcii video vine de la Windows, ceea ce economisește memorie și procesor.
+Căștile Bluetooth citite chiar de BatteryHub sunt întrebate la 5 minute în loc de fiecare minut.
+O Razer Barracuda X (2022) care nu răspunde este întrebată mai rar, deci poate apărea abia după 5 minute.
+@v2.1.1
+O opțiune pentru nivelul controlerelor PlayStation prin Bluetooth. Unele jocuri ignoră apoi controlerul până îl oprești și îl pornești.
+O avertizare înainte de unirea dispozitivelor de tipuri diferite.
+Meniul contextual era gol când se deschidea dintr-o pictogramă de lângă ceas.
+Controlerele PlayStation prin Bluetooth nu se mai opresc în unele jocuri.
+O bară ascunsă poate ieși din nou la marginea unde stă widgetul.
+Separarea conexiunilor unite le readuce setările și istoricul dinainte.
+Controlerele PlayStation prin Bluetooth arată ?, dacă nu le-a comutat acea opțiune, Steam sau un joc.
+@v2.1
+Nivelul bateriei telefonului din Legătura cu telefonul de la Microsoft.
+Aranjamente pentru căști intraauriculare: stânga și dreapta separat, cu bare, pe două rânduri sau un singur procent.
+Niveluri în verde, galben sau roșu.
+Un card gri, dacă vrei.
+Până la 8 locuri în zona de lângă ceas.
+Instalarea și restul meniurilor sunt traduse în toate cele 22 de limbi.
+Bara este verificată mult mai rar, animațiile costă mult mai puțin, iar memoria este în jur de 1–1,5 MB.
+Cu puțin loc, widgetul putea trece la nesfârșit între două stiluri și ocupa un nucleu întreg al procesorului.
+Widgetul stă în stânga vremii și a widgeturilor altor programe în loc să se ascundă.
+Pictogramele de lângă ceas înlocuiesc widgetul abia după vreo 15 secunde fără loc.
+Widgetul cu procesor, placă video și memorie se ascunde și revine odată cu bara.
+Conexiunile separate pot fi unite din nou.
+Istoricul rămâne corect când ceasul este dat înapoi sau două salvări se suprapun.
+Descărcări de actualizări mai sigure.
+Valorile false de 100% ale controlerelor sunt ignorate.
+@v2.0
+Procesor, placă video și memorie în bară, cu un card al ultimelor cinci minute.
+Alerte de baterie pentru fiecare dispozitiv: nivelul tău și vibrații la controlere.
+Un dispozitiv poate rămâne în bară când se deconectează.
+Fiecare monitor poate avea propriul widget, cu stilul și dispozitivele lui.
+Nivelurile alunecă, inelele cresc și se micșorează, iar stilurile se schimbă cu o animație.
+Pictograme pentru restul meniului contextual.
+Widgetul poate sta în zona de lângă ceas.
+Fereastra pentru a cere suport pentru un dispozitiv este tradusă.
+Fără loc, widgetul trece întâi la inele și la pictograme lângă ceas doar dacă nici acelea nu încap.
+Widgetul nu mai rămâne invizibil pe al doilea monitor până trece mouse-ul peste el.
+Pictogramele altor programe nu mai provoacă un fals „fără loc”.
+StartAllBack: dispozitivul de la margine nu mai este tăiat.
+Aranjament compact: nivelurile stau pe un rând.
+Cardul urmează culoarea barei.
+O conexiune oprită poate fi unită cu alta.
+@v1.9.2
+Stilul cu inele: un nivel necunoscut arată „?” în loc să pară 0%.
+Un card fixat cu un clic rămâne la dispozitivul lui.
+Conexiunile unite nu mai sunt uitate, iar una oprită nu o mai înlocuiește pe cea afișată.
+Pictogramele tale strălucesc în forma imaginii, iar un fișier care nu s-a încărcat poate fi ales din nou.
+„Șterge dispozitivul” nu mai dispare într-o fereastră îngustă.
+@v1.9.1
+Româna, aleasă automat pe un Windows în română.
+BatteryHub propune o dată unirea a două conexiuni cu același nume.
+La separare rămâi la dispozitivul care păstrează valorile, iar lista se actualizează imediat.
+Card la clic: trecerea mouse-ului funcționează din nou și alegi cum se închide cardul.
+Fără fals „loc insuficient” cu două monitoare sau când Windows arată pictograma de microfon, locație ori cameră.
+@v1.9
+Widgetul este desenat pentru fiecare monitor la mărimea și direcția potrivite.
+Fiecare bară poate avea locul, înălțimea și ordinea ei de dispozitive.
+Widgetul poate sta înaintea pictogramelor sau unde îl muți cu mouse-ul.
+Stil cu inele, animație de încărcare, pictogramă luminoasă și poziții blocate.
+Pictograma ta pentru fiecare dispozitiv, dintr-un fișier imagine.
+Pictograme mici arată cum e conectat un dispozitiv: Wi-Fi, Bluetooth sau USB.
+În stilul cu inele, un fulger verde își ia locul în inel în timpul încărcării.
+Cardul se poate deschide la clic.
+Două conexiuni ale unui dispozitiv pot fi unite, cu un istoric și un nivel.
+Lista dispozitivelor neacceptate spune de ce nu pot fi citite.
+Telefoane: „se încarcă” se termină când nivelul nu se schimbă 10 minute.
+Cererile pentru dispozitive merg acum pe forumul de pe Discord.
+Un Logitech G435 care nu răspunde este lăsat în pace 15 minute, ca să poată adormi.
+Widgetul rămâne vizibil pe a doua bară cu StartAllBack, iar schimbările scurte de lângă ceas nu-l mai mută.
+Widgetul nu mai dispare cât timp meniul lui este deschis.
+@v1.8
+BatteryHub este gratuit și va rămâne așa. Dacă ai plătit pentru el, cere-i vânzătorului banii înapoi.
+La trecerea mouse-ului alegi cardul, un indiciu scurt sau nimic; graficul și timpul rămas pot fi oprite.
+„Doar bateria” arată numai nivelul și nu înregistrează nimic pentru acel dispozitiv.
+Dispozitivele neconectate pot fi șterse în panou.
+Telefoane prin Bluetooth, ca experiment. Încercat pe un iPhone 16.
+La telefoanele care nu spun asta, un nivel în creștere poate însemna încărcare.
+Widgetul poate sta în stânga, lângă pictograme sau în dreapta.
+Pe o bară plină widgetul se ascunde, sau nivelurile trec în pictograme lângă ceas până se face loc.
+Aranjament compact: pictograme deasupra procentelor.
+Funcționează cu Stardock Start11.
+Pictograma de lângă ceas se poate ascunde când nu este nimic conectat.
+Un meniu contextual mai scurt, cu actualizări, versiuni vechi și linkuri în Ajutor.
+Widgetul nu mai dispare până la un minut după ce se lățește.
+Actualizările vin doar de pe pagina proprie BatteryHub de pe GitHub.
+@v1.7.6
+O tastatură sau un mouse adormit pe un receptor Logi Bolt rămâne în listă.
+O culoare pentru pictograma fiecărui dispozitiv: a barei, a mărcii sau a ta.
+Ambele căști în meniul contextual, fiecare înroșindu-se separat.
+Meniul contextual rămâne deschis pe o bară ascunsă și cu StartAllBack.
+@v1.7.5
+Numerele sunt scrise ca în limba ta.
+Meniul ține de widgetul pe care ai dat clic, deci rămâne deschis pe barele ascunse.
+Timpul rămas nu mai este mult prea lung după încărcare.
+@v1.7.4
+Widgetul nu mai dispare de pe alt monitor în spatele unei ferestre fără margini, ca Wallpaper Engine.
+@v1.7.3
+Panoul este sus în meniu și listează fiecare dispozitiv cu istoric, chiar și neconectat.
+Nivelurile ambelor căști în bară și pe card, iar la AirPods și al carcasei.
+Widgetul funcționează pe bare verticale și ascunse și pe cele ale altor monitoare.
+Cardul devine roșu la nivel scăzut, iar trecerea între dispozitive este mai lină.
+@v1.7.2
+Numele receptoarelor și partea unui ecran sunt traduse.
+@v1.7.1
+Dispozitivele sar în bară și ies din ea, iar celelalte le fac loc.
+Portugheză mai bună pentru Brazilia.
+@v1.7
+21 de limbi, alese după limba Windows.
+Trage dispozitivele din bară în ordinea dorită.
+Ascunde un dispozitiv din bară.
+Căștile intraauriculare au propria pictogramă, iar fiecare are graficul ei pe card.
+Un aspect nou pentru panou și o prognoză pentru fiecare oră în graficul cardului.
+Dispozitivele nevăzute 7 zile sunt uitate, iar orele urmează fusul tău orar.
+@v1.6.1
+Reîmprospătarea la 1 sau 5 minute funcționează din nou.
+@v1.6
+O instalare nouă: instalezi, actualizezi, revii la o versiune veche sau dezinstalezi și păstrezi setările și istoricul.
+Un panou pentru fiecare dispozitiv: grafic pe 7 zile, încărcări, durata bateriei și timpul rămas.
+Istoricul se păstrează 7 zile, și după reporniri.
+Dă-i unui dispozitiv numele tău și primești o notificare la 5%.
+Funcționează cu bara în stânga sau în dreapta.
+Cardul are nevoie de cam o zecime din timpul de procesor.
+O actualizare se instalează doar când suma ei de control se potrivește.
+@v1.5
+Receptoarele Logitech funcționează fără G HUB.
+Pe alte monitoare widgetul stă chiar lângă ceas.
+Nivelurile pot fi pictograme lângă ceas.
+Un card la trecerea mouse-ului, cu nivelul și un grafic al ultimelor 24 de ore.
+Widgetul face loc în bară widgeturilor altor programe.
+Poate rula o singură copie și are nevoie de și mai puțină memorie.
+@v1.4.1
+Construit cu cele mai noi unelte. Nu se schimbă nimic în funcționare.
+@v1.4
+Actualizările se pot instala în tăcere, în fundal.
+@v1.3.3
+Un instrument de diagnostic care înregistrează ce trimite un dispozitiv, pentru cereri.
+@v1.3.1
+Cererile pentru un dispozitiv indică versiunea corectă.
+@v1.3
+O pictogramă nouă, alb-negru.
+Widgetul se mută pe bară în pași mai fini, și în sus sau în jos.
+BatteryHub apare printre aplicațiile instalate din Windows și poate fi dezinstalat de acolo.
+Pornește pe un Windows curat, fără a instala altceva.
+Căutarea automată de actualizări vine la 2 secunde după pornire în loc de 20.
+@v1.2.2
+După o actualizare, BatteryHub spune o dată ce versiune aveai și ce versiune ai.
+Widgetul nu mai clipește pe bara principală când locul lui e pe alt monitor.
+@v1.2.1
+Alege monitorul pe care apare widgetul.
+Widgetul poate sta mai departe de ceas, ca să lase loc altora.
+Un fundal în spatele textului, pentru bare transparente.
+@v1.2
+Cere suport pentru un dispozitiv din meniu. Cererea o trimiți tu; aplicația nu trimite nimic.
+Pornirea odată cu Windows se activează și se oprește din meniu.
+BatteryHub poate căuta actualizări la pornire.
+Un indiciu mai scurt.
+@v1.1
+Caută actualizări din meniu. Fișierul descărcat este verificat înainte de instalare.
+Cam 0,2 MB de memorie în repaus, în loc de 1,1 MB.
+Instalarea îți mulțumește și se închide singură după 5 secunde.
+@v1.0.1.1
+După o repornire a Explorer puteau exista două widgeturi unul peste altul.
+Nu mai clipesc pictograme lângă ceas cât timp bara se pregătește.
+Instalarea înțelege numere de versiune cu patru părți.
+@v1.0.1
+Când widgetul nu poate fi așezat, BatteryHub arată lângă ceas o pictogramă pentru fiecare dispozitiv.
+Teste automate verifică citirea dispozitivelor la fiecare modificare.
+Când scoți un receptor sau un cablu, dispozitivul lui dispare imediat.
+Dispozitivele Bluetooth apar și dispar imediat ce se conectează și se deconectează.
+O schimbare de dispozitive în timpul citirii nu se mai pierde.
+Căștile și mouse-urile din spatele unui receptor apar la vreo 10 secunde după pornire.
+AirPods sunt afișate doar cât timp sunt conectate la acest PC.
+Widgetul este desenat corect după ecran complet, schimbarea temei și repornirea Explorer.
+@v1.0
+Prima versiune.
+O pictogramă și un procent în bară pentru fiecare dispozitiv, cu numele și starea de încărcare la trecerea mouse-ului.
+Un meniu contextual cu un nivel de avertizare pentru fiecare dispozitiv și frecvența reîmprospătării.
+Un fulger verde la încărcare, unul albastru la 100% și cifre roșii la nivel scăzut.
+Comenzi rapide și pornire odată cu Windows, dacă vrei.
+Mult mai ușor decât programul original pe care se bazează.
+Meniul și indiciul urmează bara deschisă sau închisă la culoare.

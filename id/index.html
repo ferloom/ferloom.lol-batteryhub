@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="../img/batteryhub.ico">
+<title>BatteryHub: baterai mouse dan headset nirkabel di bilah tugas Windows</title>
+<meta name="description" content="BatteryHub menampilkan level baterai mouse, headset, keyboard, dan kontroler nirkabel di bilah tugas Windows.">
+<link rel="canonical" href="https://batteryhub.dev/id/">
+<link rel="alternate" hreflang="bn" href="https://batteryhub.dev/bn/">
+<link rel="alternate" hreflang="cs" href="https://batteryhub.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://batteryhub.dev/de/">
+<link rel="alternate" hreflang="en" href="https://batteryhub.dev/">
+<link rel="alternate" hreflang="es" href="https://batteryhub.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://batteryhub.dev/fr/">
+<link rel="alternate" hreflang="hu" href="https://batteryhub.dev/hu/">
+<link rel="alternate" hreflang="id" href="https://batteryhub.dev/id/">
+<link rel="alternate" hreflang="it" href="https://batteryhub.dev/it/">
+<link rel="alternate" hreflang="ja" href="https://batteryhub.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://batteryhub.dev/ko/">
+<link rel="alternate" hreflang="nl" href="https://batteryhub.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://batteryhub.dev/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://batteryhub.dev/pt-br/">
+<link rel="alternate" hreflang="ro" href="https://batteryhub.dev/ro/">
+<link rel="alternate" hreflang="ru" href="https://batteryhub.dev/ru/">
+<link rel="alternate" hreflang="sv" href="https://batteryhub.dev/sv/">
+<link rel="alternate" hreflang="th" href="https://batteryhub.dev/th/">
+<link rel="alternate" hreflang="tr" href="https://batteryhub.dev/tr/">
+<link rel="alternate" hreflang="uk" href="https://batteryhub.dev/uk/">
+<link rel="alternate" hreflang="vi" href="https://batteryhub.dev/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://batteryhub.dev/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://batteryhub.dev/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://batteryhub.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BatteryHub">
+<meta property="og:url" content="https://batteryhub.dev/id/">
+<meta property="og:title" content="BatteryHub: baterai mouse dan headset nirkabel di bilah tugas Windows">
+<meta property="og:description" content="BatteryHub menampilkan level baterai mouse, headset, keyboard, dan kontroler nirkabel di bilah tugas Windows.">
+<meta property="og:image" content="https://batteryhub.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BatteryHub">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BatteryHub", "url": "https://batteryhub.dev/id/", "description": "BatteryHub menampilkan level baterai mouse, headset, keyboard, dan kontroler nirkabel di bilah tugas Windows.", "inLanguage": "id", "image": "https://batteryhub.dev/img/og.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "processorRequirements": "x64, ARM64", "softwareVersion": "3.1", "downloadUrl": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest", "license": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE", "sameAs": "https://github.com/ferloom/Wireless-Device-Battery-Monitor", "author": {"@type": "Person", "name": "ferloom", "url": "https://github.com/ferloom"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>const LANG = 'id', UP = '../', V = '?v=1d409c43', T = {"recharge": "0%. Klik untuk mengisi.", "mouse": "Mouse", "headset": "Headset", "keyboard": "Keyboard", "controller": "Kontroler", "earbuds": "Earbud", "now": "Sekarang", "ago": "{time} lalu", "in": "dalam {t}", "fam": "Tidak ada entri dengan model persis itu. Satu entri sering mencakup satu keluarga, jadi inilah semua untuk \"{q}\".", "sup": "Didukung", "uns": "Tidak didukung"};</script>
+<link rel="stylesheet" href="../style.css?v=1d409c43">
+
+</head>
+<body class="home">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a class="wide" href="#features" data-t="feat">Fitur</a><a class="wide" href="#music" data-t="music">Musik</a><a class="wide" href="#github" data-t="stats">Angka</a><a href="devices-list.html" data-t="devices">Perangkat</a><a href="changelog.html" data-t="chh">Catatan perubahan</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">GitHub</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a class="btn small" href="https://ferloom.lol/id/donate/" data-t="donate">Donasi</a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language" aria-label="Bahasa"><i class="flag" style="--f:7"></i></button></div>
+<div popover id="langs" class="langs"><a href="../index.html" lang="en" hreflang="en" data-offer="Your browser is set to English. Show this page in English?|Yes, in English|No, keep it"><i class="flag" style="--f:3"></i>English</a><a href="../bn/index.html" lang="bn" hreflang="bn" data-offer="আপনার ব্রাউজারের ভাষা বাংলা। পৃষ্ঠাটি বাংলায় দেখাব?|বাংলায় দেখান|না, থাক"><i class="flag" style="--f:0"></i>বাংলা</a><a href="../cs/index.html" lang="cs" hreflang="cs" data-offer="Zjistili jsme, že váš prohlížeč je v češtině. Zobrazit stránku česky?|Ano, česky|Ne, nechat"><i class="flag" style="--f:1"></i>Čeština</a><a href="../de/index.html" lang="de" hreflang="de" data-offer="Dein Browser ist auf Deutsch eingestellt. Seite auf Deutsch anzeigen?|Ja, auf Deutsch|Nein, so lassen"><i class="flag" style="--f:2"></i>Deutsch</a><a href="../es/index.html" lang="es" hreflang="es" data-offer="Tu navegador está en español. ¿Mostrar la página en español?|Sí, en español|No, dejarla así"><i class="flag" style="--f:4"></i>Español</a><a href="../fr/index.html" lang="fr" hreflang="fr" data-offer="Votre navigateur est en français. Afficher la page en français ?|Oui, en français|Non, laisser ainsi"><i class="flag" style="--f:5"></i>Français</a><a href="../hu/index.html" lang="hu" hreflang="hu" data-offer="A böngésződ nyelve magyar. Megjelenítsük az oldalt magyarul?|Igen, magyarul|Nem, maradjon így"><i class="flag" style="--f:6"></i>Magyar</a><a href="../id/index.html" lang="id" hreflang="id" data-offer="Bahasa browser Anda Indonesia. Tampilkan halaman ini dalam bahasa Indonesia?|Ya, tampilkan|Tidak, biarkan" aria-current=true><i class="flag" style="--f:7"></i>Bahasa Indonesia</a><a href="../it/index.html" lang="it" hreflang="it" data-offer="Il tuo browser è in italiano. Mostrare la pagina in italiano?|Sì, in italiano|No, lascia così"><i class="flag" style="--f:8"></i>Italiano</a><a href="../ja/index.html" lang="ja" hreflang="ja" data-offer="ブラウザーの言語は日本語です。このページを日本語で表示しますか?|日本語で表示|このまま"><i class="flag" style="--f:9"></i>日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko" data-offer="브라우저 언어가 한국어입니다. 이 페이지를 한국어로 볼까요?|한국어로 보기|그대로 두기"><i class="flag" style="--f:10"></i>한국어</a><a href="../nl/index.html" lang="nl" hreflang="nl" data-offer="Je browser staat op Nederlands. Deze pagina in het Nederlands tonen?|Ja, in het Nederlands|Nee, laat zo"><i class="flag" style="--f:11"></i>Nederlands</a><a href="../pl/index.html" lang="pl" hreflang="pl" data-offer="Wykryliśmy, że Twoja przeglądarka jest po polsku. Pokazać stronę po polsku?|Tak, po polsku|Nie, zostaw"><i class="flag" style="--f:12"></i>Polski</a><a href="../pt-br/index.html" lang="pt-BR" hreflang="pt-BR" data-offer="Seu navegador está em português. Mostrar a página em português?|Sim, em português|Não, deixar assim"><i class="flag" style="--f:13"></i>Português (Brasil)</a><a href="../ro/index.html" lang="ro" hreflang="ro" data-offer="Browserul tău este în română. Afișăm pagina în română?|Da, în română|Nu, las-o așa"><i class="flag" style="--f:14"></i>Română</a><a href="../ru/index.html" lang="ru" hreflang="ru" data-offer="Язык вашего браузера: русский. Показать страницу на русском?|Да, на русском|Нет, оставить"><i class="flag" style="--f:15"></i>Русский</a><a href="../sv/index.html" lang="sv" hreflang="sv" data-offer="Din webbläsare är på svenska. Visa sidan på svenska?|Ja, på svenska|Nej, låt vara"><i class="flag" style="--f:16"></i>Svenska</a><a href="../th/index.html" lang="th" hreflang="th" data-offer="เบราว์เซอร์ของคุณเป็นภาษาไทย แสดงหน้านี้เป็นภาษาไทยไหม|แสดงภาษาไทย|ไม่ ใช้แบบเดิม"><i class="flag" style="--f:17"></i>ไทย</a><a href="../tr/index.html" lang="tr" hreflang="tr" data-offer="Tarayıcının dili Türkçe. Sayfayı Türkçe gösterelim mi?|Evet, Türkçe|Hayır, kalsın"><i class="flag" style="--f:18"></i>Türkçe</a><a href="../uk/index.html" lang="uk" hreflang="uk" data-offer="Мова вашого браузера: українська. Показати сторінку українською?|Так, українською|Ні, залишити"><i class="flag" style="--f:19"></i>Українська</a><a href="../vi/index.html" lang="vi" hreflang="vi" data-offer="Trình duyệt của bạn dùng tiếng Việt. Hiển thị trang này bằng tiếng Việt?|Có, tiếng Việt|Không, giữ nguyên"><i class="flag" style="--f:20"></i>Tiếng Việt</a><a href="../zh-cn/index.html" lang="zh-CN" hreflang="zh-CN" data-offer="你的浏览器语言是简体中文。要用简体中文显示此页面吗？|用简体中文显示|保持不变"><i class="flag" style="--f:21"></i>简体中文</a><a href="../zh-tw/index.html" lang="zh-TW" hreflang="zh-TW" data-offer="你的瀏覽器語言是繁體中文。要用繁體中文顯示此頁面嗎？|用繁體中文顯示|維持不變"><i class="flag" style="--f:22"></i>繁體中文</a></div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="cell">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<output class="pct" id="pct" aria-hidden="true">82%</output>
+<div class="intro" id="intro">
+<h1><span><b style="animation-delay:0.00s">Tahu</b></span> <span><b style="animation-delay:0.08s">sebelum</b></span> <span><b style="animation-delay:0.16s">habis.</b></span></h1>
+<p class="lead" data-t="lead">BatteryHub menampilkan level baterai mouse, headset, keyboard, dan kontroler nirkabel di bilah tugas Windows.</p>
+<div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl">Unduh <span data-stat="version">v3.1</span></a><a class="btn ghost" href="devices-list.html" data-t="issup">Apakah perangkat saya didukung?</a></div>
+<p class="fine" data-t="req">Gratis dan sumber terbuka. Windows 10 dan 11, 64-bit. Tanpa hak administrator.</p>
+</div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label=""></video></div>
+<div class="warn" id="warn">
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" data-src="../vid/pad-scrub.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<p data-t="warn">Sebelas persen.<br>Anda sudah tahu.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="most wrap" id="most">
+<h2 data-t="mosth">Perangkat terbanyak<br>dalam satu widget kecil</h2>
+<p class="sub" data-t="mosti">Mouse, keyboard, headset, earbud, dan controller dari merek berbeda? Satu widget di bilah tugas menampilkan semuanya, tanpa satu program untuk tiap merek.</p>
+<dl class="nums"><div><dt data-t="devices">Perangkat</dt><dd>1027</dd></div><div><dt data-t="mbr">Merek</dt><dd>176</dd></div><div><dt data-t="r1">Memori, median</dt><dd>2.18 MB</dd></div><div><dt data-t="r3">Waktu CPU per menit</dt><dd>0.22 s</dd></div><div><dt data-t="mthm">Tema warna</dt><dd>28</dd></div><div><dt data-t="mlang">Bahasa</dt><dd>23</dd></div><div><dt data-t="mday">Hari riwayat</dt><dd>30</dd></div><div><dt data-t="mads">Iklan, akun, telemetri</dt><dd>0</dd></div></dl>
+<p class="claim" data-t="mostp">BatteryHub v3.1 mencantumkan 1027 perangkat yang didukung. Pada 26 Desember 2026 kami membandingkan daftar publik 8 aplikasi Windows serupa, dan tidak ada yang mencantumkan sebanyak itu.</p>
+<p class="fine" data-t="mosta">Gratis dan sumber terbuka, untuk x64 dan ARM64. Memori dan waktu CPU: versi 3.1 tanpa add-on. Add-on resmi: musik, mikrofon, CPU, GPU, RAM, disk, dan ping.</p>
+</section>
+
+<section class="news wrap" id="new">
+<h2 data-t="newh">Baru di 3.1</h2>
+<p class="sub" data-t="newp">Lebih dari 400 receiver dan kabel baru, ditambah mouse, keyboard, headset, dan controller yang kalian minta. Sebagian besar belum dicoba di perangkat aslinya, jadi beri tahu kami jika levelnya salah.</p>
+<div class="bento">
+<article class="t big"><h3>Ping</h3><p data-t="n1p">Add-on resmi dari KimberlyWay: hingga 8 server di bilah tugas dan kartu dengan satu batang untuk setiap jawaban.</p><div class="pings" aria-hidden="true"><i style="--h:0.3"></i><i style="--h:0.34"></i><i style="--h:0.28"></i><i style="--h:0.31"></i><i style="--h:0.4"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.36"></i><i style="--h:0.9"></i><i style="--h:0.42"></i><i style="--h:0.31"></i><i style="--h:0.3"></i><i style="--h:0.35"></i><i style="--h:0.27"></i><i style="--h:0.32"></i><i style="--h:0.38"></i><i style="--h:0.3"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.31"></i></div></article>
+<article class="t big"><h3 data-t="n2h">Beban dan suhu dalam satu widget</h3><p data-t="n2p">Untuk prosesor, kartu grafis, dan disk. Anda memilih yang ditampilkan cincin, dan kartunya selalu punya kedua grafik.</p><div class="both" aria-hidden="true"><i></i><b>6%</b><b>44 °C</b></div></article>
+<article class="t"><h3 data-t="n3h">Setiap disk</h3><p data-t="n3p">Seberapa sibuk dan seberapa panas setiap disk, masing-masing sebagai widget sendiri.</p></article>
+<article class="t"><h3 data-t="n4h">Ikon suhu baru</h3><p data-t="n4p">Langsung terlihat apakah itu prosesor, kartu grafis, atau disk.</p></article>
+<article class="t"><h3 data-t="n5h">Jangan baca perangkat ini</h3><p data-t="n5p">Membiarkan perangkat yang terbangun atau kehilangan ketikan setiap kali ditanya.</p></article>
+<article class="t"><h3 data-t="n6h">Add-on untuk perangkat</h3><p data-t="n6p">Add-on bisa membawa perangkatnya sendiri, dengan baterai, DPI, dan polling rate.</p></article>
+<article class="t"><h3 data-t="n7h">Folder instalasi pilihan Anda</h3><p data-t="n7p">Pilih di penginstal ke mana BatteryHub dipasang.</p></article>
+<article class="t"><h3 data-t="n8h">Lebih sedikit kerja di latar belakang</h3><p data-t="n8p">Pengaturan tetap di memori, jadi pekerjaan tiap detik berkurang.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html" data-t="chh">Catatan perubahan</a></div>
+<h3 class="was" data-t="v0h">Dan semua ini hadir di 3.0</h3>
+<p class="sub" data-t="v0p">Pembaruan terbesar yang pernah dimiliki BatteryHub.</p>
+<div class="bento">
+<article class="t"><h4 data-t="v1h">Jendela sendiri</h4><p data-t="v1p">Perangkat, bilah tugas, add-on, tes, dan pengaturan di satu tempat, dengan riwayat 30 hari, bukan 7.</p></article>
+<article class="t"><h4 data-t="v2h">Widget di mana saja</h4><p data-t="v2p">Setiap perangkat punya widget sendiri. Seret di sepanjang bilah tugas atau ke desktop, gabungkan beberapa, kunci.</p></article>
+<article class="t"><h4 data-t="v3h">Add-on</h4><p data-t="v3p">Musik, mikrofon, prosesor, dan kartu grafis: pasang hanya yang Anda mau. Atau buat sendiri dalam bahasa pemrograman apa pun.</p></article>
+<article class="t"><h4 data-t="v4h">Pengaturan mouse</h4><p data-t="v4p">DPI, polling rate, jarak angkat, dan mode tidur tanpa perangkat lunak pabrikan, sejauh didukung model Anda. Sebagian besar model belum dicoba.</p></article>
+<article class="t"><h4 data-t="v5h">Pengaturan keyboard</h4><p data-t="v5p">Tombol dan lampu pada PMO Wave 75 dan MCHOSE G75 PRO V2.</p></article>
+<article class="t"><h4 data-t="v6h">Tes</h4><p data-t="v6p">Klik ganda mouse, setiap tombol keyboard, drift stik, dan getaran kontroler.</p></article>
+<article class="t"><h4 data-t="v7h">Pengingat yang lebih baik</h4><p data-t="v7p">Pemberitahuan saat perangkat penuh, dan peringatan lagi pada 10% dan 5%.</p></article>
+<article class="t"><h4 data-t="v8h">Volume dari bilah tugas</h4><p data-t="v8p">Tahan satu tombol dan gulir di atas widget musik atau mikrofon.</p></article>
+<article class="t"><h4 data-t="v9h">Kontroler pergi tidur</h4><p data-t="v9p">Memutus kontroler Bluetooth yang tidak disentuh selama 10 hingga 60 menit.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html#v3.0" data-t="v0a">Semua perubahan di 3.0</a></div>
+</section>
+
+<section class="bar-demo" id="taskbar">
+<h2 data-t="barh">Tinggal di sebelah jam</h2>
+<p class="sub" data-t="barp">Arahkan ke perangkat. Hanya itu yang perlu dipelajari.</p>
+<div class="stage">
+<div class="cards" id="cards">
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-kb.webp?v=1d409c43" src="../vid/card-kb.mp4?v=1d409c43" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" src="../vid/card-pad.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="../vid/card-buds.webp?v=1d409c43" src="../vid/card-buds.mp4?v=1d409c43" aria-label="Buds Mini: L, R"></video>
+</div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="../vid/strip-line.webp?v=1d409c43" src="../vid/strip-line.mp4?v=1d409c43" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+</div>
+<div class="seg" id="styles" role="group" data-ta="aria-label=style" aria-label="Gaya widget"><button type="button" aria-pressed="true" data-s="line" data-t="line">Sejajar</button><button type="button" aria-pressed="false" data-s="ring" data-t="ring">Cincin</button><button type="button" aria-pressed="false" data-s="bar" data-t="bar">Batang</button><button type="button" aria-pressed="false" data-s="stack" data-t="stack">Dua baris</button></div>
+<p class="fine" data-t="mock">Bukan maket: setiap gambar di sini digambar oleh BatteryHub 3.0 sendiri, dengan data contoh.</p>
+<p class="fine" data-t="shots">Aplikasinya juga diterjemahkan ke bahasa Anda. Semua rekaman di halaman ini hanya dibuat dalam bahasa Inggris.</p>
+</section>
+
+<section class="desk wrap">
+<h2 data-t="deskh">Seluruh meja Anda,<br>satu jendela</h2>
+<p class="sub" data-t="deskp">Semua perangkat berdampingan, hari atau bulan terakhirnya, berapa lama sekali isi bertahan dan secepat apa turunnya.</p>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="../vid/dashboard.webp?v=1d409c43" src="../vid/dashboard.mp4?v=1d409c43" aria-label="BatteryHub 3.0"></video></div>
+</section>
+
+<section class="brands">
+<div class="belt"><ul><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul><ul aria-hidden="true"><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul></div>
+<div class="belt back"><ul><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul><ul aria-hidden="true"><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul></div>
+<p><a class="btn ghost" href="devices-list.html" data-t="all">Lihat semua 1027 perangkat yang didukung</a></p>
+</section>
+
+<section class="themes" id="themes">
+<h2><span id="tname">Onyx</span></h2>
+<p class="sub" data-t="themep">Satu dari 28 tema, 14 gelap dan 14 terang. Kartu dan jendela ikut berubah.</p>
+<div class="wheel" id="wheel"></div>
+<div class="dots28" id="dots28" role="group" data-ta="aria-label=theme" aria-label="Tema"></div>
+</section>
+
+<section class="music wrap" id="music">
+<h2 data-t="mush">Musik Anda,<br>kata demi kata</h2>
+<p class="sub" data-t="musp">Add-on opsional: empat tampilan di desktop, atau layar penuh, dengan lirik yang mengikuti lagu.</p>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="../vid/music-full.webp?v=1d409c43" src="../vid/music-full.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="../vid/music-large.webp?v=1d409c43" src="../vid/music-large.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-standard.webp?v=1d409c43" src="../vid/music-standard.mp4?v=1d409c43" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="../vid/music-compact.webp?v=1d409c43" src="../vid/music-compact.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-vinyl.webp?v=1d409c43" src="../vid/music-vinyl.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<p data-t="more">Model ini dikenal berdasarkan namanya. Model lain dari keluarga yang sama biasanya juga berfungsi.</p></div></div></div>
+</section>
+
+<section id="features" class="wrap">
+<h2 data-t="feath">Widget kecil.<br>Tahu banyak.</h2>
+<div class="bento">
+<article class="t chart"><div><h3 data-t="foreh">Prakiraan, bukan sekadar angka</h3><p data-t="forep">12 jam terakhir, 12 jam berikutnya, dan sisa waktu. Ia belajar dari cara Anda memakai tiap perangkat.</p></div>
+<div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
+<article class="t noise"><h3 data-t="noise">Kontrol kebisingan</h3><p data-t="noisep">Peredam bising, suara sekitar, atau mati, untuk headphone Sony.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR"></video></article>
+<article class="t warnat"><h3 data-t="warnh">Memperingatkan sesuai batas Anda</h3><p data-t="warnp">Setiap perangkat punya batasnya sendiri.</p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat">Merah pada <b id="wl">15%</b> atau kurang</span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh" aria-label="Memperingatkan sesuai batas Anda"></label></div></article>
+<article class="t dpi"><h3 data-t="dpih">DPI di kartu</h3><p data-t="dpip">Lihat dan ganti pada mouse Razer dan Logitech.</p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
+<article class="t lang"><h3 data-t="langh">Dalam bahasa Anda</h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp">Ada 23, atau tulis sendiri dari menu.</p></article>
+<article class="t screens"><h3 data-t="monh">Setiap monitor</h3><p data-t="monp">Di semua bilah tugas, atau hanya yang Anda pilih.</p><div class="mons" aria-hidden="true"><i></i><i></i></div></article>
+<article class="t week"><h3 data-t="histh">Riwayat 30 hari</h3><p data-t="histp">Dasbor menampilkan sesi pengisian, daya tahan, dan laju per jam.</p><div class="days" aria-hidden="true"><i style="--h:0.90"></i><i style="--h:0.83"></i><i style="--h:0.71"></i><i style="--h:0.62"></i><i style="--h:0.55"></i><i style="--h:0.43"></i><i style="--h:0.34"></i><i style="--h:0.27"></i><i style="--h:0.15" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.93"></i><i style="--h:0.81"></i><i style="--h:0.72"></i><i style="--h:0.65"></i><i style="--h:0.53"></i><i style="--h:0.44"></i><i style="--h:0.37"></i><i style="--h:0.25"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.88"></i><i style="--h:0.79"></i><i style="--h:0.72"></i><i style="--h:0.60"></i><i style="--h:0.51"></i><i style="--h:0.44"></i><i style="--h:0.32"></i><i style="--h:0.23"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i></div></article>
+<article class="t sens"><h3 data-t="pch">PC Anda juga</h3><p data-t="pcp">Opsional: CPU, GPU, RAM, disk, suhu, kecepatan jaringan, dan ping.</p><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+<article class="t buds"><h3 data-t="budh">Kiri dan kanan</h3><p data-t="budp">Masing-masing earbud punya level dan grafik sendiri.</p><div class="pair" aria-hidden="true"><i style="--l:.83"><b>L</b></i><i style="--l:.74"><b>R</b></i></div></article>
+<article class="t rem"><h3 data-t="rem">Pengingat isi daya malam</h3><p data-t="remp">Pada jam pilihan Anda, ia memberi tahu apa yang perlu diisi. Tidak pernah saat bermain gim atau menonton film.</p><div class="night" aria-hidden="true"><i></i><b>20:00</b></div></article>
+<article class="t mine"><h3 data-t="mineh">Jadikan milik Anda</h3><p data-t="minep">Ganti nama, ikon, dan warna, lalu seret sesuai urutan Anda.</p><div class="sw" id="sw"><svg viewBox="0 0 24 32" aria-hidden="true"><rect x="3" y="2" width="18" height="28" rx="9"/><path d="M12 8v6"/></svg><div><button type="button" style="--c:#f4f5f2" data-ta="aria-label=white" aria-label="Putih"></button><button type="button" style="--c:#6ccb5f" data-ta="aria-label=green" aria-label="Hijau"></button><button type="button" style="--c:#60cdff" data-ta="aria-label=blue" aria-label="Biru"></button><button type="button" style="--c:#ff8fc7" data-ta="aria-label=pink" aria-label="Merah muda"></button><button type="button" style="--c:#ffb454" data-ta="aria-label=orange" aria-label="Oranye"></button></div></div></article>
+<article class="t priv"><div class="box" id="box" aria-hidden="true"></div><h3 data-t="privh">Tanpa telemetri. Tanpa akun. Tanpa iklan.</h3><p data-t="privp">Riwayat baterai tidak pernah keluar dari PC Anda.</p></article>
+</div>
+</section>
+
+<section class="tiny"><div class="wrap">
+<h2 data-t="memh">Hampir separuh memori</h2>
+<p class="sub" data-t="memp">Satu titik adalah 10 KB. Diukur berdampingan di PC yang sama dengan perangkat yang sama, melawan versi C++ asli.</p>
+<div class="dots"><figure><div class="us"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>2.79 MB</strong><span data-t="old">Versi asli 1.1.5 dalam C++</span></figcaption></figure></div>
+<table><thead><tr><th scope="col" data-t="in2">Dalam 2 menit</th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd">dengan semua add-on</th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
+<tr><th scope="row" data-t="r1">Memori, median</th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2">Working set</th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3">Waktu CPU per menit</th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4">Dari seluruh prosesor</th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
+<p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md" data-t="method">Metode dan hasil lama</a></p>
+</div></section>
+
+<section id="github" class="wrap gh">
+<p class="huge"><span class="odo" data-stat="downloads">238,411</span></p>
+<h2 data-t="dlh">unduhan sejauh ini</h2>
+<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Unduhan per rilis"><li style="--v:0.0060" data-v="v1.0" data-n="48"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="114"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="59"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,524"></li><li style="--v:0.0093" data-v="v1.5" data-n="586"></li><li style="--v:0.0095" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="441"></li><li style="--v:0.0072" data-v="v1.7" data-n="451"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,585"></li><li style="--v:0.0118" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0378" data-v="v1.7.6" data-n="2,373"></li><li style="--v:0.1688" data-v="v1.8" data-n="10,596"></li><li style="--v:0.0245" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0078" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0673" data-v="v1.9.2" data-n="4,226"></li><li style="--v:0.1082" data-v="v2.0" data-n="6,789"></li><li style="--v:0.0360" data-v="v2.1" data-n="2,261"></li><li style="--v:0.1006" data-v="v2.1.1" data-n="6,313"></li><li style="--v:0.2670" data-v="v2.2" data-n="16,758"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2613" data-v="v2.3.1" data-n="16,402"></li><li style="--v:0.2436" data-v="v2.4" data-n="15,289"></li><li style="--v:0.1787" data-v="v2.5" data-n="11,216"></li><li style="--v:0.1910" data-v="v2.6" data-n="11,988"></li><li style="--v:0.1766" data-v="v2.7" data-n="11,082"></li><li style="--v:0.2504" data-v="v2.8" data-n="15,714"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,767"></li><li style="--v:0.5507" data-v="v3.0" data-n="34,568"></li><li style="--v:0.0129" data-v="v3.1" data-n="808"></li></ol>
+<p class="fine" id="barinfo"></p>
+<dl class="nums"><div><dt data-t="stars">Bintang</dt><dd class="odo" data-stat="stars">2,515</dd></div><div><dt data-t="forks">Fork</dt><dd class="odo" data-stat="forks">198</dd></div><div><dt data-t="rel">Rilis</dt><dd class="odo" data-stat="releases">42</dd></div><div><dt data-t="latest">Terbaru</dt><dd data-stat="version">v3.1</dd></div></dl>
+<div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
+<p><a class="btn ghost" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="repo">Buka repositori</a></p>
+</section>
+
+<section class="wrap start">
+<h2 data-t="starth">Siap dalam semenit</h2>
+<ol><li><h3 data-t="s1h">Unduh penginstal</h3><p data-t="s1p">Ambil <code>BatteryHub-Taskbar-Setup-<span data-stat="version">v3.1</span>.exe</code> dari rilis terbaru.</p></li>
+<li><h3 data-t="s2h">Klik Instal</h3><p data-t="signed">Penginstal ini ditandatangani secara digital. Sertifikatnya masih baru, jadi pada awalnya SmartScreen mungkin tetap bertanya: <em>Info selengkapnya</em>, lalu <em>Tetap jalankan</em>.</p></li>
+<li><h3 data-t="s3h">Klik kanan untuk sisanya</h3><p data-t="s3p">Perangkat Anda muncul di sebelah jam. Opsi, pembaruan, dan versi lama ada di menu.</p></li></ol>
+</section>
+
+<section class="end" id="end">
+<div class="plug" id="plug" aria-hidden="true"><i></i><svg viewBox="0 0 24 32"><path d="M14 1 3 18h8l-2 13 12-18h-8z"/></svg></div>
+<h2 data-t="tiph">BatteryHub hidup dari tip</h2>
+<p class="sub" data-t="tipp">Dibuat tim kecil di waktu luang. Setiap perangkat baru butuh berjam-jam membaca protokol dan menguji.</p>
+<div class="actions"><a class="btn" id="donate" href="https://ferloom.lol/id/donate/" data-t="plug">Colokkan donasi</a><a class="btn discord" href="https://discord.gg/aVp2E7a9tb" data-t="disc">Gabung ke Discord</a><a class="btn ghost" href="https://github.com/ferloom" data-t="ongh">ferloom di GitHub</a></div>
+</section>
+</main>
+<footer class="foot">
+<p><strong data-t="free">BatteryHub gratis. Jangan pernah membayarnya.</strong></p>
+<p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Kode sumber</a><a href="https://github.com/ferloom" data-t="by">Dibuat oleh ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/id/donate/" data-t="donate">Donasi</a><a href="changelog.html" data-t="chh">Catatan perubahan</a><a href="privacy.html" data-t="pvh">Privasi</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
+<p class="dim" data-t="dim"><a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a> asli yang ditulis ulang dalam Rust. Nama produk milik pemiliknya masing-masing.</p>
+</footer>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="../app.js?v=1d409c43"></script>
+
+</body></html>

@@ -1,0 +1,322 @@
+mice = Souris
+kbd = Claviers
+head = Casques et enceintes
+pads = Manettes
+more = et d’autres
+untried = Beaucoup d’entre eux n’ont pas encore été essayés sur l’appareil lui-même.
+unc = pas encore confirmé
+flevel = Niveau de batterie corrigé
+fcharge = Charge affichée correctement
+flink = Détection et connexion corrigées
+@v3.1
+Des corrections pour ce que vous avez signalé après la 3.0, de nouveaux appareils et vos demandes. Merci pour tous les signalements !
+Les modules peuvent prendre en charge des appareils : BatteryHub les affiche comme les siens, avec carte, historique et alertes.
+Ping, un nouveau module officiel : le ping de huit serveurs au plus dans la barre des tâches.
+Charge et température des disques dans le module Components, pour chaque disque choisi.
+La charge et la température peuvent partager un widget, par exemple 6% 44 °C.
+De nouvelles mesures toutes les 2, 5, 10 ou 30 secondes, pour une barre des tâches plus calme.
+Les icônes de température indiquent s’il s’agit du processeur, de la carte graphique ou d’un disque ; les icônes identiques reçoivent un numéro.
+Les mesures des modules peuvent aussi être une barre, ou une icône sans nombre.
+Les widgets n’ont que la largeur de ce qu’ils affichent et changent de taille en douceur.
+Les anneaux des modules bougent et changent de couleur en douceur.
+« Ne pas lire cet appareil » laisse un appareil tranquille, par exemple un clavier qui se réveille à chaque fois.
+Vous pouvez choisir le dossier d’installation.
+Une ligne pointillée dans les graphiques là où rien n’a été mesuré.
+Des pochettes plus nettes aussi sur les grandes cartes du module Musique.
+Chaque disque et chaque autre widget de module a sa propre ligne dans « Ma barre des tâches ».
+Le résultat de la recherche de mises à jour des modules s’affiche dans la liste, et les anciennes versions ont leur propre page.
+Les réglages d’un module peuvent contenir une liste à compléter ou à réduire.
+Un module d’exemple terminé pour une souris, pour commencer le vôtre.
+Moins de travail chaque seconde : seul un widget qui a changé est redessiné.
+La mise à jour connaît déjà les futurs noms des fichiers d’installation.
+Plus de 400 récepteurs et câbles connus grâce à d’autres projets ouverts. La liste complète est dans DEVICES.md.
+Le tableau de bord affiche vos appareils aussitôt ; il pouvait rester vide jusqu’à dix secondes.
+Les widgets ne glissent plus de côté et ne s’empilent plus sur une barre des tâches masquée automatiquement.
+Windows 10 : un widget peut de nouveau être à gauche, près de Démarrer et de la recherche.
+La charge de certaines cartes NVIDIA était bien trop basse, et celle du processeur correspond maintenant au Gestionnaire des tâches.
+Windows sur ARM : l’installation et le programme n’ont plus besoin de Visual C++ Runtime.
+Un appareil sans place dans la barre des tâches apparaît en icône près de l’horloge au lieu de disparaître.
+Les réglages de module à plusieurs valeurs ouvrent une liste.
+Un appareil retiré ne laisse pas de vide, et un widget disparaît entièrement avant que les autres bougent.
+Un module non officiel modifié fonctionne aussitôt, sans redémarrer BatteryHub.
+Masquer le signe % ne laisse plus de vide.
+ATK X1 Ultimate 2.0 : les DPI affichés étaient cinq fois trop élevés.
+Un menu contextuel plus court : appareils, widgets, modules et actualisation s’ouvrent sur le côté.
+Le site est désormais batteryhub.dev, avec un bouton dans les réglages.
+Les animations sont toujours actives ; leur interrupteur a disparu.
+@v3.0
+La plus grande mise à jour à ce jour : une nouvelle fenêtre pour tout, des widgets où vous voulez, des modules et des réglages pour la souris et le clavier.
+Une nouvelle fenêtre avec tous les appareils, leur historique et leurs statistiques, les réglages, une visite rapide et 28 thèmes de couleurs.
+Un historique de batterie de 30 jours au lieu de 7.
+Chaque appareil est un widget à part : faites-le glisser dans la barre des tâches ou sur le bureau, réunissez-en plusieurs, verrouillez-les ou masquez-les en plein écran.
+Des modules, chacun installé, mis à jour et supprimé séparément.
+Module Components : processeur, carte graphique, mémoire, températures et débit réseau dans la barre des tâches.
+Module Musique : le titre en cours, avec boutons, quatre styles, vue plein écran et paroles si vous le voulez.
+Module Microphone : un clic le coupe et le rétablit.
+Vous pouvez écrire votre module dans n’importe quel langage. BatteryHub ne vérifie pas les modules non officiels : n’utilisez que ceux auxquels vous faites confiance.
+Réglages de la souris : DPI, fréquence d’interrogation, hauteur de décollage, veille et plus, selon votre souris. La plupart des modèles n’ont pas encore été essayés sur l’appareil.
+Touches et éclairage des claviers PMO Wave 75 et MCHOSE G75 PRO V2.
+Réduction de bruit, son ambiant ou désactivé pour les casques Sony.
+Des tests pour souris, clavier et manette.
+Un rappel de charge le soir qui attend la fin du jeu ou du film, un avis à pleine charge et de nouvelles alertes à 10% et 5%.
+Un délai avant l’ouverture de la carte au survol.
+Les manettes Bluetooth inactives peuvent être déconnectées après 10 à 60 minutes.
+Essayer de lire les appareils inconnus : une expérience, désactivée par défaut.
+Envoyer un avis depuis le menu Aide.
+Une installation pour Windows sur ARM, pas encore testée sur un tel ordinateur.
+La première version signée. Le certificat est nouveau, SmartScreen peut donc encore poser la question.
+La 3.0 fait plus de choses et utilise plus de mémoire : environ 1,5 Mo sans module et environ 4 Mo avec les trois.
+Un casque pouvait empêcher le PC de se mettre en veille.
+Le démarrage automatique explique pourquoi il ne fait rien quand BatteryHub doit s’exécuter en administrateur.
+Un meilleur japonais, et correction d’un plantage au démarrage et d’un blocage pendant la lecture.
+Le widget ne tremble plus dans la barre de Windows 10 quand une icône clignote près de l’horloge.
+Les niveaux de Lien avec le téléphone sont lus dans toutes les langues de Windows.
+@v2.9
+Votre propre image derrière la carte de chaque appareil.
+Après une nouvelle installation, BatteryHub demande une fois si les mises à jour doivent s’installer en silence.
+Le menu du widget s’ouvre par-dessus un jeu en plein écran.
+Le widget pouvait manquer jusqu’au redémarrage de l’Explorateur.
+Afficher le widget sur un seul moniteur fonctionne quand deux moniteurs partagent une carte.
+Les mises à jour fonctionnent même quand GitHub limite le nombre de requêtes.
+Le débit réseau suit la couleur des icônes.
+Les réglages par défaut enregistrés pour les nouveaux appareils peuvent être retirés.
+@v2.8
+Les options d’affichage d’un appareil sont groupées, et vous pouvez définir des valeurs par défaut pour chaque type de nouvel appareil.
+Des bords plus lisses sur la carte.
+Une carte ouverte d’un clic se ferme quand la barre des tâches se masque.
+@v2.7
+La carte graphique affiche sa mémoire vidéo : utilisée, disponible et totale.
+Les Logitech G522, PRO X 2 et A20 X pouvaient afficher un mauvais niveau pendant que G HUB tournait.
+@v2.6
+Le débit réseau prend moins de place : envoi au-dessus de la réception.
+La carte réseau montre le trafic des cinq dernières minutes, et son menu ouvre un test de débit dans le navigateur.
+Un appareil en veille ou déconnecté peut rester, grisé, avec son dernier niveau de 1 heure à 7 jours.
+Seul l’appareil sous le pointeur est mis en évidence.
+La sortie JSON pour les scripts indique quand chaque niveau a été mesuré.
+Le widget n’apparaissait parfois pas après l’ouverture de session Windows.
+L’historique survit à un fichier verrouillé au démarrage, un moniteur mémorisé est suivi quand il devient principal, et plusieurs défauts de l’installation sont corrigés.
+@v2.5
+Le débit réseau sur une ligne de largeur fixe, pour que le widget ne saute plus, et une courbe par sens sur la carte.
+Les graphiques sont des courbes lisses au lieu de marches.
+Les DPI des souris Logitech sur la carte.
+La température du processeur disparaissait après un redémarrage.
+La température de la carte graphique fonctionne avec les cartes AMD.
+Sur une barre pleine, le widget vérifie d’abord que ses anneaux tiennent, et l’avis de manque de place n’apparaît qu’une fois.
+Les éléments du menu du widget se choisissent seulement avec le bouton gauche.
+Les boutons du tableau de bord sont alignés et à la taille de leurs noms.
+Deux manettes Xbox identiques apparaissent comme deux.
+L’historique est conservé quand l’horloge est reculée, et l’installation vérifie sa propre version.
+@v2.4
+La température du processeur sur les PC de bureau. Elle demande un pilote signé et votre accord une fois ; les deux peuvent être retirés.
+Vous choisissez si une température s’affiche à côté de son anneau et à partir de quelle valeur elle devient rouge.
+Le débit réseau dans le widget, désactivé par défaut.
+Des légendes pour les appareils du même type, pour distinguer deux souris.
+Un son à 20% et 10%, aussi depuis votre propre fichier.
+Une barre de batterie, et un interrupteur et une taille pour le pourcentage.
+Les lectures peuvent s’arrêter pendant un jeu en plein écran.
+Beaucoup moins de mémoire et de processeur, car la température de la carte graphique vient maintenant de Windows.
+Chaque disposition pour écouteurs correspond à son nom dans le style anneaux, et les anneaux de température ne couvrent plus leurs légendes.
+La désinstallation ne laisse plus de fenêtre de console ouverte.
+@v2.3.1
+Dans le style anneaux, une température a son propre anneau à côté de celui de la charge.
+La température du processeur affichait toujours 17 °C sur certains PC. Un capteur qui ne change jamais n’est plus utilisé.
+@v2.3
+Souris Razer : les paliers de DPI sur la carte. Clic pour changer, clic droit pour modifier la valeur.
+Températures du processeur et des cartes NVIDIA, en °C ou °F.
+Le bengali, ce qui fait 22 langues.
+Les appareils déconnectés sont signalés dans le tableau de bord.
+Style anneaux : votre icône n’est plus posée sur un carré coloré.
+Le rapport de diagnostic est écrit même si un appareil ne répond pas.
+Les claviers AULA et MCHOSE peuvent se mettre en veille quand personne n’utilise le PC.
+Windows 10 : le widget est à gauche de « Actualités et centres d’intérêt » et non par-dessus.
+Les niveaux de Lien avec le téléphone, ainsi que supprimer, ignorer et réunir des appareils, sont plus fiables.
+@v2.2
+Les casques connectés via BlueCaster.
+La carte indique l’âge d’une mesure.
+Une sortie JSON de tous les appareils pour les scripts et d’autres programmes.
+Sur les autres moniteurs, les widgets ne bougent plus tant que la barre des tâches est masquée.
+Les traductions plus longues tiennent dans les informations de l’appareil.
+La fenêtre de l’outil de diagnostic s’ouvre devant et non derrière.
+Moins de 1 Mo de mémoire dans le Gestionnaire des tâches, car BatteryHub rend ce dont il n’a pas besoin.
+La charge de la carte graphique vient de Windows, ce qui économise mémoire et processeur.
+Les casques Bluetooth que BatteryHub lit lui-même sont interrogés toutes les 5 minutes au lieu de chaque minute.
+Un Razer Barracuda X (2022) qui ne répond pas est interrogé moins souvent ; il peut mettre jusqu’à 5 minutes à apparaître.
+@v2.1.1
+Une option pour afficher le niveau des manettes PlayStation en Bluetooth. Certains jeux ignorent alors la manette jusqu’à ce qu’on l’éteigne et la rallume.
+Un avertissement avant de réunir des appareils de types différents.
+Le menu contextuel était vide quand on l’ouvrait depuis une icône près de l’horloge.
+Les manettes PlayStation en Bluetooth ne cessent plus de fonctionner dans certains jeux.
+Une barre des tâches masquée peut de nouveau sortir au bord où se trouve le widget.
+Séparer des connexions réunies rend leurs réglages et leur historique d’avant.
+Les manettes PlayStation en Bluetooth affichent ?, sauf si cette option, Steam ou un jeu les a basculées.
+@v2.1
+Le niveau de batterie de votre téléphone via Lien avec le téléphone de Microsoft.
+Des dispositions pour écouteurs : gauche et droite séparées, avec barres, sur deux lignes, ou un seul pourcentage.
+Des niveaux en vert, jaune ou rouge.
+Une carte grise, si vous préférez.
+Jusqu’à 8 places dans la zone près de l’horloge.
+L’installation et le reste des menus sont traduits dans les 22 langues.
+La barre des tâches est vérifiée bien moins souvent, les animations coûtent bien moins et la mémoire est d’environ 1 à 1,5 Mo.
+Avec peu de place, le widget pouvait passer sans fin d’un style à l’autre et occuper un cœur entier du processeur.
+Le widget se place à gauche de la météo et des widgets d’autres programmes au lieu de se cacher.
+Les icônes près de l’horloge ne remplacent le widget qu’après environ 15 secondes sans place.
+Le widget du processeur, de la carte graphique et de la mémoire se cache et revient avec la barre des tâches.
+Des connexions séparées peuvent être réunies de nouveau.
+L’historique reste juste quand l’horloge est reculée ou que deux enregistrements se croisent.
+Des téléchargements de mises à jour plus sûrs.
+Les fausses mesures de 100% des manettes sont ignorées.
+@v2.0
+Processeur, carte graphique et mémoire dans la barre des tâches, avec une carte des cinq dernières minutes.
+Des alertes de batterie par appareil : votre propre niveau, et une vibration pour les manettes.
+Un appareil peut rester dans la barre des tâches quand il se déconnecte.
+Chaque moniteur peut avoir son widget, avec son style et ses appareils.
+Les niveaux glissent, les anneaux grandissent et rétrécissent, et les styles changent avec une animation.
+Des icônes pour le reste du menu contextuel.
+Le widget peut se placer dans la zone près de l’horloge.
+La fenêtre de demande de prise en charge d’un appareil est traduite.
+Sans place, le widget passe d’abord aux anneaux, puis aux icônes près de l’horloge seulement si même ceux-ci ne tiennent pas.
+Le widget ne reste plus invisible sur un second moniteur jusqu’au passage de la souris.
+Les icônes d’autres programmes ne provoquent plus de faux « pas de place ».
+StartAllBack : l’appareil du bord n’est plus coupé.
+Disposition compacte : les niveaux sont alignés.
+La carte suit la couleur de la barre des tâches.
+Une connexion éteinte peut être réunie avec une autre.
+@v1.9.2
+Style anneaux : un niveau inconnu affiche « ? » au lieu de ressembler à 0%.
+Une carte épinglée d’un clic reste avec son appareil.
+Les connexions réunies ne sont plus oubliées, et une connexion éteinte ne remplace plus celle affichée.
+Vos icônes brillent selon la forme de l’image, et un fichier non chargé peut être choisi de nouveau.
+« Supprimer l’appareil » ne disparaît plus dans une fenêtre étroite.
+@v1.9.1
+Le roumain, choisi automatiquement sur un Windows roumain.
+BatteryHub propose une fois de réunir deux connexions du même nom.
+La séparation reste sur l’appareil qui garde les mesures, et la liste s’actualise aussitôt.
+Carte au clic : le survol fonctionne de nouveau, et vous choisissez comment la carte se ferme.
+Plus de faux « pas assez de place » avec deux moniteurs ou quand Windows affiche son icône de micro, de position ou de caméra.
+@v1.9
+Le widget est dessiné pour chaque moniteur à la bonne taille et dans le bon sens.
+Chaque barre des tâches peut avoir sa place, sa hauteur et son ordre d’appareils.
+Le widget peut être avant les icônes, ou là où vous le déplacez à la souris.
+Style anneaux, animation de charge, icône lumineuse et positions verrouillées.
+Votre propre icône pour chaque appareil, depuis un fichier image.
+De petites icônes montrent la connexion d’un appareil : Wi-Fi, Bluetooth ou USB.
+Dans le style anneaux, un éclair vert prend place dans l’anneau pendant la charge.
+La carte peut s’ouvrir d’un clic.
+Deux connexions d’un même appareil peuvent être réunies, avec un seul historique et un seul niveau.
+La liste des appareils non pris en charge explique pourquoi on ne peut pas les lire.
+Téléphones : « en charge » s’arrête quand le niveau ne change pas pendant 10 minutes.
+Les demandes d’appareils vont maintenant sur le forum Discord.
+Un Logitech G435 qui ne répond pas est laissé tranquille 15 minutes pour qu’il puisse se mettre en veille.
+Le widget reste visible sur une seconde barre avec StartAllBack, et de brefs changements près de l’horloge ne le déplacent plus.
+Le widget ne disparaît plus pendant que son menu est ouvert.
+@v1.8
+BatteryHub est gratuit et le restera. Si vous l’avez payé, demandez un remboursement au vendeur.
+Au survol, vous choisissez la carte, une courte bulle ou rien ; le graphique et le temps restant peuvent être désactivés.
+« Batterie seule » n’affiche que le niveau et n’enregistre rien pour cet appareil.
+Les appareils non connectés peuvent être supprimés dans le tableau de bord.
+Les téléphones en Bluetooth, à titre d’essai. Testé sur un iPhone 16.
+Pour les téléphones qui ne l’indiquent pas, un niveau qui monte peut compter comme une charge.
+Le widget peut être à gauche, à côté des icônes ou à droite.
+Sur une barre pleine, le widget se cache, ou les niveaux passent en icônes près de l’horloge jusqu’à ce qu’il y ait de la place.
+Disposition compacte : les icônes au-dessus des pourcentages.
+Fonctionne avec Stardock Start11.
+L’icône près de l’horloge peut se cacher quand aucun appareil n’est connecté.
+Un menu contextuel plus court, avec mises à jour, anciennes versions et liens dans Aide.
+Le widget ne disparaît plus jusqu’à une minute après s’être élargi.
+Les mises à jour viennent uniquement de la page GitHub de BatteryHub.
+@v1.7.6
+Un clavier ou une souris en veille sur un récepteur Logi Bolt reste dans la liste.
+Une couleur pour l’icône de chaque appareil : celle de la barre, de la marque ou la vôtre.
+Les deux écouteurs dans le menu contextuel, chacun devenant rouge séparément.
+Le menu contextuel reste ouvert sur une barre masquée avec StartAllBack aussi.
+@v1.7.5
+Les nombres s’écrivent comme dans votre langue.
+Le menu appartient au widget cliqué et reste donc ouvert sur les barres masquées.
+Le temps restant n’est plus bien trop long après une charge.
+@v1.7.4
+Le widget ne disparaît plus d’un autre moniteur derrière une fenêtre sans bordure comme Wallpaper Engine.
+@v1.7.3
+Le tableau de bord est en haut du menu et liste chaque appareil ayant un historique, même déconnecté.
+Les niveaux des deux écouteurs dans la barre et sur la carte, et celui du boîtier pour les AirPods.
+Le widget fonctionne sur les barres verticales et masquées et sur celles des autres moniteurs.
+La carte devient rouge à bas niveau, et le passage d’un appareil à l’autre est plus fluide.
+@v1.7.2
+Les noms des récepteurs et le côté d’un écran sont traduits.
+@v1.7.1
+Les appareils apparaissent et disparaissent avec un rebond dans la barre, et les autres leur font de la place.
+Un meilleur portugais pour le Brésil.
+@v1.7
+21 langues, choisies selon la langue de Windows.
+Faites glisser les appareils de la barre dans l’ordre voulu.
+Masquer un appareil de la barre des tâches.
+Les écouteurs ont leur icône, et chacun a son graphique sur la carte.
+Un nouveau tableau de bord et une prévision pour chaque heure dans le graphique de la carte.
+Les appareils non vus depuis 7 jours sont oubliés, et les heures suivent votre fuseau horaire.
+@v1.6.1
+L’actualisation toutes les 1 ou 5 minutes fonctionne de nouveau.
+@v1.6
+Une nouvelle installation : installer, mettre à jour, revenir à une ancienne version ou désinstaller, en gardant réglages et historique.
+Un tableau de bord par appareil : graphique sur 7 jours, charges, autonomie et temps restant.
+L’historique est conservé 7 jours, même après un redémarrage.
+Donnez votre propre nom à un appareil et recevez un avis à 5%.
+Fonctionne avec une barre des tâches à gauche ou à droite.
+La carte demande environ un dixième du temps de processeur.
+Une mise à jour n’est installée que si sa somme de contrôle correspond.
+@v1.5
+Les récepteurs Logitech fonctionnent sans G HUB.
+Sur les autres moniteurs, le widget est juste à côté de l’horloge.
+Les niveaux peuvent être des icônes près de l’horloge.
+Une carte au survol, avec le niveau et un graphique des dernières 24 heures.
+Le widget laisse la place aux widgets d’autres programmes dans la barre.
+Une seule copie peut tourner, et elle demande encore moins de mémoire.
+@v1.4.1
+Construit avec les outils les plus récents. Rien ne change dans le fonctionnement.
+@v1.4
+Les mises à jour peuvent s’installer en silence en arrière-plan.
+@v1.3.3
+Un outil de diagnostic qui enregistre ce qu’un appareil envoie, pour les demandes d’appareils.
+@v1.3.1
+Les demandes d’appareils indiquent correctement la version.
+@v1.3
+Une nouvelle icône en noir et blanc.
+Le widget se déplace par pas plus fins le long de la barre, et aussi vers le haut ou le bas.
+BatteryHub figure parmi les applications installées de Windows et peut y être désinstallé.
+Il démarre sur un Windows neuf, sans rien d’autre à installer.
+La recherche automatique de mises à jour vient 2 secondes après le démarrage au lieu de 20.
+@v1.2.2
+Après une mise à jour, BatteryHub dit une fois quelle version vous aviez et laquelle vous avez.
+Le widget ne clignote plus dans la barre principale quand il va sur un autre moniteur.
+@v1.2.1
+Choisissez le moniteur où s’affiche le widget.
+Le widget peut être plus loin de l’horloge, pour laisser de la place aux autres.
+Un fond derrière le texte, pour les barres transparentes.
+@v1.2
+Demandez la prise en charge d’un appareil depuis le menu. Vous envoyez la demande vous-même ; l’application n’envoie rien.
+Le démarrage avec Windows s’active et se désactive dans le menu.
+BatteryHub peut chercher des mises à jour au démarrage.
+Une bulle plus courte.
+@v1.1
+Chercher des mises à jour depuis le menu. Le téléchargement est vérifié avant l’installation.
+Environ 0,2 Mo de mémoire au repos, au lieu de 1,1 Mo.
+L’installation vous remercie et se ferme seule après 5 secondes.
+@v1.0.1.1
+Après un redémarrage de l’Explorateur, deux widgets pouvaient se superposer.
+Aucune icône ne clignote plus près de l’horloge pendant que la barre se prépare.
+L’installation comprend les numéros de version à quatre parties.
+@v1.0.1
+Quand le widget ne peut pas être placé, BatteryHub affiche une icône par appareil près de l’horloge.
+Des tests automatiques vérifient la lecture des appareils à chaque modification.
+Quand vous débranchez un récepteur ou un câble, son appareil disparaît aussitôt.
+Les appareils Bluetooth apparaissent et disparaissent dès qu’ils se connectent et se déconnectent.
+Un changement d’appareils pendant une lecture n’est plus perdu.
+Casques et souris derrière un récepteur apparaissent environ 10 secondes après leur mise en marche.
+Les AirPods ne s’affichent que lorsqu’ils sont connectés à ce PC.
+Le widget est dessiné correctement après le plein écran, un changement de thème et un redémarrage de l’Explorateur.
+@v1.0
+La première version.
+Une icône et un pourcentage dans la barre pour chaque appareil, avec son nom et son état de charge au survol.
+Un menu contextuel avec un niveau d’alerte par appareil et la fréquence d’actualisation.
+Un éclair vert pendant la charge, un bleu à 100% et des chiffres rouges à bas niveau.
+Des raccourcis, et un démarrage avec Windows si vous le voulez.
+Bien plus léger que le programme d’origine dont il est issu.
+Le menu et la bulle suivent la barre claire ou sombre.

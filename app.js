@@ -4,16 +4,60 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ramp = (p, a, b) => { const t = clamp((p - a) / (b - a)); return t * t * (3 - 2 * t); };
 const root = document.documentElement;
-// ---- language (LANG and T come from the head) ----
-if (LANG !== 'en') {
-  $$('[data-t]').forEach(e => e.innerHTML = T[e.dataset.t]);
-  $$('[data-ta]').forEach(e => e.dataset.ta.split(' ').forEach(p => { const [a, k] = p.split('='); e.setAttribute(a, T[k]); }));
-}
+// ---- language: a page each. LANG, T (the texts this script needs), UP (the way to img and vid) and V come from the head ----
 const LOCALE = LANG + '-u-nu-latn', num = n => n.toLocaleString(LOCALE);
-$$('[data-lang]').forEach(b => {
-  if (b.dataset.lang === LANG) { b.setAttribute('aria-current', 'true'); $('.pick .flag').style.cssText = b.firstChild.style.cssText; }
-  b.onclick = () => { try { localStorage.setItem('lang', b.dataset.lang); } catch {} root.classList.add('wait'); setTimeout(() => location.reload(), calm ? 0 : 200); };
-});
+// A page in another language than the browser's asks, in the browser's language, whether to switch. Never by itself: a search engine must see every page as it is.
+const settled = () => { try { localStorage.setItem('langset', 1); } catch {} };
+$$('#langs a').forEach(a => a.addEventListener('click', settled));
+(() => {
+  try { if (localStorage.getItem('langset')) return; } catch {}
+  for (const l of navigator.languages) {
+    const c = /^zh/i.test(l) ? (/tw|hk|mo|hant/i.test(l) ? 'zh-TW' : 'zh-CN') : /^pt/i.test(l) ? 'pt-BR' : l.slice(0, 2).toLowerCase();
+    const a = $(`#langs [lang="${c}"]`);
+    if (!a) continue;
+    if (c === LANG) return;
+    const [text, yes, no] = a.dataset.offer.split('|'), box = document.createElement('div');
+    box.className = 'offer'; box.lang = c; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', a.textContent);
+    box.innerHTML = '<div><p><i class="flag"></i><span></span></p><div class="yn"><a class="btn small"></a><button type="button" class="btn small ghost"></button></div></div>';
+    box.querySelector('.flag').style.cssText = a.firstChild.style.cssText;
+    box.querySelector('span').textContent = text;
+    const go = box.querySelector('a'), stay = box.querySelector('button');
+    go.textContent = yes; go.href = a.getAttribute('href');
+    stay.textContent = no; document.body.append(box);
+    const inner = box.firstChild, words = [box.querySelector('span'), go, stay], pick = $('.pick'), full = () => ({ width: box.offsetWidth + 'px', height: box.offsetHeight + 'px' }), drop = { width: '56px', height: '56px' };
+    const way = () => { const d = box.getBoundingClientRect(), p = pick.getBoundingClientRect(); return [p.left + p.width / 2 - d.left - d.width / 2, p.top + p.height / 2 - d.top - d.height / 2]; };
+    const blink = o => pick.animate([{ scale: 1 }, { scale: 1.35 }, { scale: 1 }], { duration: 420, easing: 'cubic-bezier(.34,1.56,.64,1)', ...o });
+    // In: a drop leaves the flag in the top bar, falls to its place and opens into the card; unseen until then. The texts keep their width meanwhile, or they would wrap anew in every frame.
+    if (!calm) {
+      const size = full(), jelly = 'cubic-bezier(.34,1.32,.5,1)'; inner.style.width = size.width;
+      box.animate([drop, size], { duration: 700, delay: 1950, easing: jelly, fill: 'backwards' }).finished.then(() => inner.style.width = '', () => {});
+      words.forEach((e, i) => e.animate([{ opacity: 0, filter: 'blur(8px)', transform: 'translateY(10px)' }, { opacity: 1, filter: 'none', transform: 'none' }], { duration: 450, delay: 2150 + i * 80, easing: 'ease-out', fill: 'backwards' }));
+      const [x, y] = way();
+      blink({ delay: 1300 });
+      box.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, delay: 1400, fill: 'backwards' });
+      box.animate([{ translate: `${x}px 0` }, { translate: '0 0' }], { duration: 560, delay: 1400, easing: 'cubic-bezier(.5,0,.7,1)', fill: 'backwards' }); // the two easings bend the way
+      box.animate([{ transform: `translateY(${y}px) scale(.4)` }, { transform: 'none' }], { duration: 640, delay: 1400, easing: 'cubic-bezier(.3,0,.3,1.15)', fill: 'backwards' });
+    }
+    // Out: back into a drop, which flies to the flag in the top bar, where the language can be changed later.
+    const leave = async then => {
+      settled(); box.inert = true;
+      if (!calm) {
+        const size = full(), end = { fill: 'forwards' }, b = box.getBoundingClientRect();
+        box.getAnimations({ subtree: true }).forEach(x => x.cancel()); inner.style.width = size.width;
+        words.forEach(e => e.animate({ opacity: 0, filter: 'blur(6px)' }, { duration: 160, ...end }));
+        await box.animate([{ width: b.width + 'px', height: b.height + 'px' }, drop], { duration: 340, easing: 'cubic-bezier(.5,0,.2,1)', ...end }).finished;
+        const [x, y] = way();
+        box.animate({ translate: `${x}px 0` }, { duration: 460, easing: 'cubic-bezier(.3,0,.5,1)', ...end }); // the two easings bend the way
+        await box.animate({ transform: `translateY(${y}px) scale(.5)` }, { duration: 460, easing: 'cubic-bezier(.6,0,.7,1)', ...end }).finished;
+        blink();
+      }
+      box.remove(); then?.();
+    };
+    stay.onclick = () => leave();
+    go.onclick = e => { settled(); if (!(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); leave(() => { $('.pick .flag').style.cssText = a.firstChild.style.cssText; location.href = go.href; }); } };
+    return;
+  }
+})();
 $$('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 
 // ---- the page's own battery: full at the top, empty at the bottom ----
@@ -217,21 +261,21 @@ function every(sel, ms, f) {
 }
 
 if (hero) {
-  // A long headline gets smaller until it takes two lines (three on a narrow screen) and clears the card and the percentage.
+  // A long headline gets smaller until it takes two lines (three on a narrow screen) and clears the card, the percentage and the top bar.
   const h1 = $('.intro h1'), card = $('#float');
   const fit = () => {
     h1.style.fontSize = '';
     for (let s = parseFloat(getComputedStyle(h1).fontSize); s > 34; s *= .95) {
       h1.style.fontSize = s + 'px';
-      const rows = new Set([...h1.children].map(e => e.offsetTop)).size;
-      const c = card.getBoundingClientRect(), n = $('#pct').getBoundingClientRect(), hit = [...h1.children].some(e => {
+      const rows = new Set([...h1.querySelectorAll('span')].map(e => e.offsetTop)).size;
+      const c = card.getBoundingClientRect(), n = $('#pct').getBoundingClientRect(), hit = [...h1.querySelectorAll('span')].some(e => {
         const b = e.getBoundingClientRect(); // the top quarter of an em is padding
         return c.width && b.right > c.left - 20 && b.bottom > c.top - 10 || b.right > n.left && b.top + s * .24 < n.bottom - n.height * .1;
       });
-      if (rows <= (innerWidth < 640 ? 3 : 2) && h1.scrollWidth <= h1.clientWidth + 1 && !hit) break;
+      if (rows <= (innerWidth < 640 ? 3 : 2) && h1.scrollWidth <= h1.clientWidth + 1 && !hit && $('#intro').offsetTop > 84) break;
     }
   };
-  if (LANG !== 'en') { fit(); addEventListener('resize', fit); document.fonts.ready.then(fit); }
+  fit(); addEventListener('resize', fit); document.fonts.ready.then(fit);
   heroScroll(); liquid();
 
   // ---- taskbar demo ----
@@ -268,7 +312,7 @@ if (hero) {
   $$('#styles button').forEach(b => b.onclick = () => {
     $$('#styles button').forEach(x => x.setAttribute('aria-pressed', x === b));
     style = b.dataset.s; const v = $('#stripvid'); v.style.opacity = 0;
-    setTimeout(() => { v.poster = `vid/strip-${style}.webp${V}`; v.src = `vid/strip-${style}.mp4${V}`; v.style.opacity = 1; place(); play(v); }, calm ? 0 : 160);
+    setTimeout(() => { v.poster = `${UP}vid/strip-${style}.webp${V}`; v.src = `${UP}vid/strip-${style}.mp4${V}`; v.style.opacity = 1; place(); play(v); }, calm ? 0 : 160);
   });
   addEventListener('resize', place); place();
   every('.stage', 4200, () => { if (!touched) show((on + 1) % cards.length); });
@@ -354,7 +398,7 @@ if (hero) {
     pics.forEach((im, k) => {
       const o = ((k - i + N * 1.5) % N) - N / 2, a = Math.abs(o);
       im.style.setProperty('--o', o); im.style.setProperty('--a', Math.min(a, 4)); im.classList.toggle('far', a > 3);
-      if (a <= 4 && !im.src && nearThemes) im.src = `img/theme-${THEMES[k][0].toLowerCase().replaceAll(' ', '-')}.webp${V}`;
+      if (a <= 4 && !im.src && nearThemes) im.src = `${UP}img/theme-${THEMES[k][0].toLowerCase().replaceAll(' ', '-')}.webp${V}`;
     });
     knobs.forEach((b, k) => b.setAttribute('aria-pressed', k === i));
   }
@@ -421,11 +465,92 @@ if (!calm && matchMedia('(hover: hover)').matches) $$('.actions .btn').forEach(b
   b.addEventListener('pointerleave', () => { b.style.removeProperty('--tx'); b.style.removeProperty('--ty'); });
 });
 
+// ---- lists that fold open: the cards glide to their new places, what is new rises ----
+// Only transform and opacity, only what is on the screen, and always after the change itself: nothing waits for it.
+const cards = $$('.dev[id],.list>.dev,.prose>.dev').filter((c, i, a) => a.indexOf(c) === i), PARTS = '.model:not([hidden]),.note', OUT = 'cubic-bezier(.16,1,.3,1)', risen = new WeakSet();
+let moving = [];
+const play1 = (e, frames, o) => moving.push(e.animate(frames, {easing: OUT, fill: 'backwards', ...o}));
+const rise = (e, i, quick) => {
+  risen.add(e); entering.unobserve(e);
+  play1(e, [{opacity: quick ? .4 : 0, transform: `translateY(${quick ? 8 : 26}px) scale(${quick ? 1 : .97})`}, {opacity: 1, transform: 'none'}], quick ? {duration: 200} : {duration: 520, delay: Math.min(i * 18, 220)});
+};
+const entering = new IntersectionObserver(es => es.filter(e => e.isIntersecting && !risen.has(e.target)).forEach((e, i) => rise(e.target, i)));
+const parts = c => c.open ? [...c.querySelectorAll(PARTS)].filter(e => !e.closest('.tech:not([open])')) : [];
+function flow(change, quick) {
+  if (calm) return change();
+  const seen = b => b.height && b.bottom > 0 && b.top < innerHeight, box = e => e.getBoundingClientRect(), shown = c => c.offsetParent;
+  const was = new Map(cards.filter(shown).map(c => [c, {b: box(c), open: c.open}])), old = new Set([...was.keys()].flatMap(parts));
+  moving.forEach(a => a.cancel()); moving = [];
+  change();
+  const now = cards.filter(shown).map(c => ({c, a: box(c), w: was.get(c)})).filter(({a, w}) => seen(a) || w && seen(w.b)); // read everything, then move
+  const fresh = now.flatMap(({c}) => parts(c)).filter(e => !old.has(e)).map(e => [e, seen(box(e))]);
+  let i = 0;
+  for (const {c, a, w} of now) {
+    if (!w || Math.abs(w.b.top - a.top) > innerHeight * 1.5) { rise(c, i++, quick); continue; }
+    risen.add(c); const x = w.b.left - a.left, y = w.b.top - a.top, duration = quick ? 260 : 520;
+    if (w.open === c.open || quick) { if (x || y) play1(c, [{transform: `translate(${x}px,${y}px)`}, {transform: 'none'}], {duration}); }
+    else { // only its background stretches from where it was
+      play1(c, [{transform: `translate(${x}px,${y}px) scale(${w.b.width / a.width},${w.b.height / a.height})`}, {transform: 'none'}], {duration, pseudoElement: '::before'});
+      play1(c.querySelector('summary>span'), [{transform: `scale(${c.open ? .6 : 1.5})`}, {transform: 'none'}], {duration});
+    }
+  }
+  i = 0; for (const [e, on] of fresh) on ? rise(e, i++, quick) : risen.has(e) || entering.observe(e);
+}
+document.addEventListener('click', e => {
+  const s = e.target.closest('.dev>summary,.tech>summary'); if (!s || e.defaultPrevented) return;
+  e.preventDefault();
+  const d = s.parentElement; d.matches('.ver') && !calm ? unroll(d) : flow(() => d.open = !d.open);
+});
+// A version unrolls: one edge moves, and the background, the text, the light on it and the versions below all follow it.
+// Both looks are measured first, then played in the open one, so a click half way just turns everything round.
+const unrolling = new Map(), LINES = '.log>p,.log h3,.log section>ul>li';
+function unroll(d, opening = !d.open) {
+  const busy = unrolling.get(d); if (busy) { busy.opening = !busy.opening; busy.all.forEach(a => a.reverse()); return; }
+  const log = d.querySelector('.log'), head = d.querySelector('summary'), at = scrollY, rest = [...$$('.ver').slice($$('.ver').indexOf(d) + 1), $('.vers+.actions'), $('footer')];
+  const look = open => { d.open = open; const c = d.getBoundingClientRect(); return {c, size: parseFloat(getComputedStyle(head.firstElementChild).fontSize), kids: [...head.children].map(k => { const r = k.getBoundingClientRect(); return [k === head.firstElementChild ? r.left : r.right, (r.top + r.bottom) / 2 - c.top]; })}; };
+  const shut = look(false), below = rest.filter(e => e.getBoundingClientRect().top < innerHeight), full = look(true); scrollTo({top: at, behavior: 'instant'});
+  const top = d.getBoundingClientRect().top, grow = full.c.height - shut.c.height, path = Math.min(grow, Math.max(innerHeight - top - shut.c.height + 60, 160)), left = grow - path, text = log.offsetTop; // what is under the screen is not played
+  const o = {duration: clamp(420 + path * .45, 480, 760), fill: 'both', easing: 'cubic-bezier(.3,.7,.1,1)'}, all = [], play = (e, from, to, more) => all.push(e.animate(opening ? [from, to] : [to, from], {...o, ...more}));
+  play(d, {inset: `0 0 ${grow}px 0`, borderRadius: '20px'}, {inset: `0 0 ${left}px 0`, borderRadius: '26px'}, {pseudoElement: '::before'});
+  play(log, {clipPath: `inset(0 0 ${grow}px 0)`}, {clipPath: `inset(0 0 ${left}px 0)`});
+  below.forEach(e => play(e, {transform: `translateY(${-grow}px)`}, {transform: `translateY(${-left}px)`}));
+  [...head.children].forEach((k, i) => { const [x, y] = [0, 1].map(n => shut.kids[i][n] - full.kids[i][n]); play(k, {transform: `translate(${x}px,${y}px) scale(${i ? 1 : shut.size / full.size})`}, {transform: 'none'}); });
+  play(head, {translate: `0 ${shut.kids[0][1] - full.kids[0][1]}px`}, {translate: '0 0'}, {pseudoElement: '::after', composite: 'add'});
+  const glow = y => ({top: `${y - 160}px`}), end = path + shut.c.height - text;
+  play(log, glow(shut.c.height - text), glow(end), {pseudoElement: '::after'});
+  all.push(log.animate([{opacity: 0}, {opacity: 1, offset: .12}, {opacity: .8, offset: .45}, {opacity: 0}], {...o, easing: 'linear', pseudoElement: '::after'}));
+  for (const e of log.querySelectorAll(LINES)) { // a line lights up as the edge passes it
+    const y = e.getBoundingClientRect().top - top - text; if (y > end) { entering.observe(e); continue; }
+    risen.add(e); const t = .42 * Math.max(y, 0) / end, hid = {opacity: 0, transform: 'translateY(18px)'}, on = {opacity: 1, transform: 'none'};
+    all.push(e.animate(opening ? [hid, {...hid, offset: t, easing: OUT}, {...on, offset: t + .56}, on] : [on, {opacity: 0, transform: 'none', offset: .5}, {opacity: 0, transform: 'none'}], {...o, easing: 'linear'}));
+  }
+  const now = {all, opening}; unrolling.set(d, now); d.classList.toggle('shut', !opening);
+  all[0].onfinish = () => {
+    unrolling.delete(d); const was = d.getBoundingClientRect().top; d.open = now.opening; all.forEach(a => a.cancel()); d.classList.remove('shut');
+    const y = was - d.getBoundingClientRect().top; if (Math.abs(y) > 1) $('main').animate([{transform: `translateY(${y}px)`}, {transform: 'none'}], {duration: 420, easing: OUT}); // the page got shorter than the scroll
+  };
+  below.forEach(e => risen.add(e)); risen.add(d);
+}
+const latest = $('.ver');
+if (!calm) { if (latest && !location.hash) unroll(latest, true); cards.forEach(c => entering.observe(c)); }
+$$('time[datetime]').forEach(t => { t.textContent = new Date(t.dateTime + 'T12:00').toLocaleDateString(LANG === 'en' ? 'en-GB' : LANG + '-u-nu-latn', {day: 'numeric', month: 'long', year: 'numeric'}); });
+const version = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.matches('.ver')) { $$('.ver').forEach(v => v.open = v === d); d.scrollIntoView({behavior: 'instant'}); } };
+version(); addEventListener('hashchange', version);
+// The spark of the cable stays at 72% of the screen (CSS); a version lights up when it gets there.
+const reached = new IntersectionObserver(es => es.forEach(e => e.target.parentElement.classList.toggle('lit', e.isIntersecting)), {rootMargin: '1000000px 0px -28% 0px'});
+$$('.ver>summary').forEach(s => reached.observe(s));
+
 // ---- devices page ----
 const q = $('#q');
 if (q) {
   let tab = location.hash === '#unsupported' ? 'unsupported' : 'supported';
-  const lists = Object.fromEntries($$('.list').map(l => [l.id, [...l.children].map(el => [el, el.textContent.toLowerCase()])]));
+  // A list is brands, a brand is models; the rows of the file they came from (.note) are searched only when no model answers.
+  const low = el => el.textContent.toLowerCase();
+  const lists = Object.fromEntries($$('.list').map(l => [l.id, [...l.children].map(el => {
+    const brand = el.querySelector('summary span').firstChild.textContent.toLowerCase();
+    return {el, tiles: [...el.querySelectorAll('.model')].map(t => ({el: t, brand, text: brand + ' ' + low(t), name: brand + ' ' + low(t.querySelector('b')), rows: (t.dataset.r || '').split(' ')})),
+      notes: [...el.querySelectorAll('.note')].map(o => ({el: o, text: low(o), row: o.dataset.r}))};
+  })]));
   const usualHint = $('#hint').textContent;
   $('#entries').hidden = LANG === 'en';
   // Entries shorten ids that share a vendor ("0ECB:2125 / 213B"), so a full id is also looked for in its two halves.
@@ -433,30 +558,49 @@ if (q) {
     const id = /^([0-9a-f]{4}):([0-9a-f]{4})$/.exec(w);
     return text.includes(w) || !!id && text.includes(id[1] + ':') && new RegExp(`(?<![0-9a-f:])${id[2]}(?![0-9a-f]|:[0-9a-f])`).test(text);
   };
-  const show = () => {
+  // "7" is a model, not a digit of some id: a short word counts only in the name, a very short one only where a word starts.
+  const inTile = (t, w) => w.length < 3 ? t.name.split(/[\s/-]+/).some(x => x.startsWith(w)) : has(w.length < 4 && !w.includes('.') ? t.name : t.text, w);
+  let last = '';
+  const filter = () => {
     let words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    const n = {}, found = w => Object.values(lists).flat().some(([, text]) => w.every(x => has(text, x)));
-    // One entry often covers a whole family ("Razer: mice, keyboards"), so an unlisted model falls back to its brand.
-    const family = words.length > 1 && !found(words) && found(words.slice(0, 1));
+    const n = {}, all = Object.values(lists).flat();
+    const found = w => all.some(g => g.tiles.some(t => w.every(x => inTile(t, x))));
+    const rows = new Set(words.length && !found(words) ? all.flatMap(g => g.notes).filter(o => words.every(x => has(o.text, x))).map(o => o.row) : []);
+    // Not every model of a brand is listed, so an unlisted one falls back to its brand.
+    const family = words.length > 1 && !rows.size && !found(words) && found(words.slice(0, 1));
     if (family) words = words.slice(0, 1);
     $('#hint').textContent = family ? T.fam.replace('{q}', () => words[0]) : usualHint;
-    for (const [id, items] of Object.entries(lists)) {
-      n[id] = 0;
-      for (const [el, text] of items) { const hit = words.every(w => has(text, w)); el.hidden = !hit; n[id] += hit; }
+    for (const [id, groups] of Object.entries(lists)) {
+      n[id] = 0; let shown = 0;
+      for (const g of groups) {
+        let hits = 0, noted = 0;
+        for (const t of g.tiles) { const hit = words.every(w => inTile(t, w)) || t.rows.some(r => rows.has(r)); t.el.hidden = !hit; hits += hit; }
+        for (const o of g.notes) { const hit = rows.has(o.row); o.el.classList.toggle('hit', hit); noted += hit; }
+        g.el.hidden = !hits && !noted; g.noted = noted;
+        n[id] += hits || noted; shown += !g.el.hidden;
+      }
+      // What was searched for is shown at once, not behind another click.
+      if (q.value !== last) for (const g of groups) {
+        g.el.open = words.length > 0 && shown <= 8 && !g.el.hidden;
+        const tech = g.el.querySelector('.tech'); if (tech) tech.open = g.noted > 0;
+      }
       $('#' + id).hidden = id !== tab;
-      $(`[data-tab=${id}] em`).textContent = n[id];
+      const count = $(`[data-tab=${id}] em`);
+      if (count.textContent !== String(n[id])) { count.textContent = n[id]; if (!calm) count.animate([{opacity: .2, transform: 'translateY(-40%)'}, {opacity: .7, transform: 'none'}], {duration: 220, easing: OUT}); }
       $(`[data-tab=${id}]`).setAttribute('aria-pressed', id === tab);
     }
+    last = q.value;
     const other = tab === 'supported' ? 'unsupported' : 'supported';
     $('#none').hidden = n[tab] > 0;
     $('#other').hidden = !n[other]; $('#other').textContent = `${other === 'supported' ? T.sup : T.uns}: ${n[other]}`;
     $('#other').onclick = () => go(other);
     $$('#quick button').forEach(b => b.setAttribute('aria-pressed', b.dataset.brand.toLowerCase() === q.value.trim().toLowerCase()));
   };
-  const go = t => { const f = () => { tab = t; history.replaceState(null, '', '#' + t); show(); }; document.startViewTransition && !calm ? document.startViewTransition(f) : f(); };
+  const show = quick => flow(filter, quick === true);
+  const go = t => { tab = t; history.replaceState(null, '', '#' + t); show(); };
   $$('[data-tab]').forEach(b => b.onclick = () => go(b.dataset.tab));
   $$('#quick button').forEach(b => b.onclick = () => { q.value = b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.brand; show(); });
-  q.oninput = show;
+  q.oninput = () => show(true);
   // The empty box types what people look for.
   const asks = ['Logitech G PRO', 'AirPods', '1532:', 'Arctis Nova', 'DualSense', 'Keychron'], usual = q.placeholder;
   let ask = 0, len = 0, back = false;
@@ -474,4 +618,3 @@ if (q) {
   show();
 }
 onScroll();
-root.classList.remove('wait');

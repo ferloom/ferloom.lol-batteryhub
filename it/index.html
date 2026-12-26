@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="../img/batteryhub.ico">
+<title>BatteryHub: la batteria di mouse e cuffie wireless sulla barra delle applicazioni di Windows</title>
+<meta name="description" content="BatteryHub mette il livello della batteria di mouse, cuffie, tastiera e controller wireless sulla barra delle applicazioni di Windows.">
+<link rel="canonical" href="https://batteryhub.dev/it/">
+<link rel="alternate" hreflang="bn" href="https://batteryhub.dev/bn/">
+<link rel="alternate" hreflang="cs" href="https://batteryhub.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://batteryhub.dev/de/">
+<link rel="alternate" hreflang="en" href="https://batteryhub.dev/">
+<link rel="alternate" hreflang="es" href="https://batteryhub.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://batteryhub.dev/fr/">
+<link rel="alternate" hreflang="hu" href="https://batteryhub.dev/hu/">
+<link rel="alternate" hreflang="id" href="https://batteryhub.dev/id/">
+<link rel="alternate" hreflang="it" href="https://batteryhub.dev/it/">
+<link rel="alternate" hreflang="ja" href="https://batteryhub.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://batteryhub.dev/ko/">
+<link rel="alternate" hreflang="nl" href="https://batteryhub.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://batteryhub.dev/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://batteryhub.dev/pt-br/">
+<link rel="alternate" hreflang="ro" href="https://batteryhub.dev/ro/">
+<link rel="alternate" hreflang="ru" href="https://batteryhub.dev/ru/">
+<link rel="alternate" hreflang="sv" href="https://batteryhub.dev/sv/">
+<link rel="alternate" hreflang="th" href="https://batteryhub.dev/th/">
+<link rel="alternate" hreflang="tr" href="https://batteryhub.dev/tr/">
+<link rel="alternate" hreflang="uk" href="https://batteryhub.dev/uk/">
+<link rel="alternate" hreflang="vi" href="https://batteryhub.dev/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://batteryhub.dev/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://batteryhub.dev/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://batteryhub.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BatteryHub">
+<meta property="og:url" content="https://batteryhub.dev/it/">
+<meta property="og:title" content="BatteryHub: la batteria di mouse e cuffie wireless sulla barra delle applicazioni di Windows">
+<meta property="og:description" content="BatteryHub mette il livello della batteria di mouse, cuffie, tastiera e controller wireless sulla barra delle applicazioni di Windows.">
+<meta property="og:image" content="https://batteryhub.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BatteryHub">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BatteryHub", "url": "https://batteryhub.dev/it/", "description": "BatteryHub mette il livello della batteria di mouse, cuffie, tastiera e controller wireless sulla barra delle applicazioni di Windows.", "inLanguage": "it", "image": "https://batteryhub.dev/img/og.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "processorRequirements": "x64, ARM64", "softwareVersion": "3.1", "downloadUrl": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest", "license": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE", "sameAs": "https://github.com/ferloom/Wireless-Device-Battery-Monitor", "author": {"@type": "Person", "name": "ferloom", "url": "https://github.com/ferloom"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>const LANG = 'it', UP = '../', V = '?v=1d409c43', T = {"recharge": "0%. Clicca per ricaricare.", "mouse": "Mouse", "headset": "Cuffie", "keyboard": "Tastiera", "controller": "Controller", "earbuds": "Auricolari", "now": "Ora", "ago": "{time} fa", "in": "tra {t}", "fam": "Nessuna voce cita quel modello esatto. Una voce copre spesso un’intera famiglia, quindi ecco tutto per \"{q}\".", "sup": "Supportati", "uns": "Non supportati"};</script>
+<link rel="stylesheet" href="../style.css?v=1d409c43">
+
+</head>
+<body class="home">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a class="wide" href="#features" data-t="feat">Funzioni</a><a class="wide" href="#music" data-t="music">Musica</a><a class="wide" href="#github" data-t="stats">Numeri</a><a href="devices-list.html" data-t="devices">Dispositivi</a><a href="changelog.html" data-t="chh">Registro delle modifiche</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">GitHub</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a class="btn small" href="https://ferloom.lol/it/donate/" data-t="donate">Dona</a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language" aria-label="Lingua"><i class="flag" style="--f:8"></i></button></div>
+<div popover id="langs" class="langs"><a href="../index.html" lang="en" hreflang="en" data-offer="Your browser is set to English. Show this page in English?|Yes, in English|No, keep it"><i class="flag" style="--f:3"></i>English</a><a href="../bn/index.html" lang="bn" hreflang="bn" data-offer="আপনার ব্রাউজারের ভাষা বাংলা। পৃষ্ঠাটি বাংলায় দেখাব?|বাংলায় দেখান|না, থাক"><i class="flag" style="--f:0"></i>বাংলা</a><a href="../cs/index.html" lang="cs" hreflang="cs" data-offer="Zjistili jsme, že váš prohlížeč je v češtině. Zobrazit stránku česky?|Ano, česky|Ne, nechat"><i class="flag" style="--f:1"></i>Čeština</a><a href="../de/index.html" lang="de" hreflang="de" data-offer="Dein Browser ist auf Deutsch eingestellt. Seite auf Deutsch anzeigen?|Ja, auf Deutsch|Nein, so lassen"><i class="flag" style="--f:2"></i>Deutsch</a><a href="../es/index.html" lang="es" hreflang="es" data-offer="Tu navegador está en español. ¿Mostrar la página en español?|Sí, en español|No, dejarla así"><i class="flag" style="--f:4"></i>Español</a><a href="../fr/index.html" lang="fr" hreflang="fr" data-offer="Votre navigateur est en français. Afficher la page en français ?|Oui, en français|Non, laisser ainsi"><i class="flag" style="--f:5"></i>Français</a><a href="../hu/index.html" lang="hu" hreflang="hu" data-offer="A böngésződ nyelve magyar. Megjelenítsük az oldalt magyarul?|Igen, magyarul|Nem, maradjon így"><i class="flag" style="--f:6"></i>Magyar</a><a href="../id/index.html" lang="id" hreflang="id" data-offer="Bahasa browser Anda Indonesia. Tampilkan halaman ini dalam bahasa Indonesia?|Ya, tampilkan|Tidak, biarkan"><i class="flag" style="--f:7"></i>Bahasa Indonesia</a><a href="../it/index.html" lang="it" hreflang="it" data-offer="Il tuo browser è in italiano. Mostrare la pagina in italiano?|Sì, in italiano|No, lascia così" aria-current=true><i class="flag" style="--f:8"></i>Italiano</a><a href="../ja/index.html" lang="ja" hreflang="ja" data-offer="ブラウザーの言語は日本語です。このページを日本語で表示しますか?|日本語で表示|このまま"><i class="flag" style="--f:9"></i>日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko" data-offer="브라우저 언어가 한국어입니다. 이 페이지를 한국어로 볼까요?|한국어로 보기|그대로 두기"><i class="flag" style="--f:10"></i>한국어</a><a href="../nl/index.html" lang="nl" hreflang="nl" data-offer="Je browser staat op Nederlands. Deze pagina in het Nederlands tonen?|Ja, in het Nederlands|Nee, laat zo"><i class="flag" style="--f:11"></i>Nederlands</a><a href="../pl/index.html" lang="pl" hreflang="pl" data-offer="Wykryliśmy, że Twoja przeglądarka jest po polsku. Pokazać stronę po polsku?|Tak, po polsku|Nie, zostaw"><i class="flag" style="--f:12"></i>Polski</a><a href="../pt-br/index.html" lang="pt-BR" hreflang="pt-BR" data-offer="Seu navegador está em português. Mostrar a página em português?|Sim, em português|Não, deixar assim"><i class="flag" style="--f:13"></i>Português (Brasil)</a><a href="../ro/index.html" lang="ro" hreflang="ro" data-offer="Browserul tău este în română. Afișăm pagina în română?|Da, în română|Nu, las-o așa"><i class="flag" style="--f:14"></i>Română</a><a href="../ru/index.html" lang="ru" hreflang="ru" data-offer="Язык вашего браузера: русский. Показать страницу на русском?|Да, на русском|Нет, оставить"><i class="flag" style="--f:15"></i>Русский</a><a href="../sv/index.html" lang="sv" hreflang="sv" data-offer="Din webbläsare är på svenska. Visa sidan på svenska?|Ja, på svenska|Nej, låt vara"><i class="flag" style="--f:16"></i>Svenska</a><a href="../th/index.html" lang="th" hreflang="th" data-offer="เบราว์เซอร์ของคุณเป็นภาษาไทย แสดงหน้านี้เป็นภาษาไทยไหม|แสดงภาษาไทย|ไม่ ใช้แบบเดิม"><i class="flag" style="--f:17"></i>ไทย</a><a href="../tr/index.html" lang="tr" hreflang="tr" data-offer="Tarayıcının dili Türkçe. Sayfayı Türkçe gösterelim mi?|Evet, Türkçe|Hayır, kalsın"><i class="flag" style="--f:18"></i>Türkçe</a><a href="../uk/index.html" lang="uk" hreflang="uk" data-offer="Мова вашого браузера: українська. Показати сторінку українською?|Так, українською|Ні, залишити"><i class="flag" style="--f:19"></i>Українська</a><a href="../vi/index.html" lang="vi" hreflang="vi" data-offer="Trình duyệt của bạn dùng tiếng Việt. Hiển thị trang này bằng tiếng Việt?|Có, tiếng Việt|Không, giữ nguyên"><i class="flag" style="--f:20"></i>Tiếng Việt</a><a href="../zh-cn/index.html" lang="zh-CN" hreflang="zh-CN" data-offer="你的浏览器语言是简体中文。要用简体中文显示此页面吗？|用简体中文显示|保持不变"><i class="flag" style="--f:21"></i>简体中文</a><a href="../zh-tw/index.html" lang="zh-TW" hreflang="zh-TW" data-offer="你的瀏覽器語言是繁體中文。要用繁體中文顯示此頁面嗎？|用繁體中文顯示|維持不變"><i class="flag" style="--f:22"></i>繁體中文</a></div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="cell">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<output class="pct" id="pct" aria-hidden="true">82%</output>
+<div class="intro" id="intro">
+<h1><span><b style="animation-delay:0.00s">Saperlo</b></span> <span><b style="animation-delay:0.08s">prima</b></span> <span><b style="animation-delay:0.16s">che</b></span> <span><b style="animation-delay:0.24s">muoia.</b></span></h1>
+<p class="lead" data-t="lead">BatteryHub mette il livello della batteria di mouse, cuffie, tastiera e controller wireless sulla barra delle applicazioni di Windows.</p>
+<div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl">Scarica <span data-stat="version">v3.1</span></a><a class="btn ghost" href="devices-list.html" data-t="issup">Il mio dispositivo è supportato?</a></div>
+<p class="fine" data-t="req">Gratis e open source. Windows 10 e 11, 64 bit. Senza diritti di amministratore.</p>
+</div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label=""></video></div>
+<div class="warn" id="warn">
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" data-src="../vid/pad-scrub.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<p data-t="warn">Undici per cento.<br>Lo sapevi già.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="most wrap" id="most">
+<h2 data-t="mosth">Il maggior numero di dispositivi<br>in un piccolo widget</h2>
+<p class="sub" data-t="mosti">Mouse, tastiera, cuffie, auricolari e controller di marche diverse? Un solo widget sulla barra delle applicazioni li mostra tutti, invece di un programma per ogni marca.</p>
+<dl class="nums"><div><dt data-t="devices">Dispositivi</dt><dd>1027</dd></div><div><dt data-t="mbr">Marche</dt><dd>176</dd></div><div><dt data-t="r1">Memoria, mediana</dt><dd>2.18 MB</dd></div><div><dt data-t="r3">Tempo CPU al minuto</dt><dd>0.22 s</dd></div><div><dt data-t="mthm">Temi di colore</dt><dd>28</dd></div><div><dt data-t="mlang">Lingue</dt><dd>23</dd></div><div><dt data-t="mday">Giorni di cronologia</dt><dd>30</dd></div><div><dt data-t="mads">Pubblicità, account, telemetria</dt><dd>0</dd></div></dl>
+<p class="claim" data-t="mostp">BatteryHub v3.1 elenca 1027 dispositivi supportati. Il 26 dicembre 2026 abbiamo confrontato gli elenchi pubblici di 8 app simili per Windows e nessuna ne cita così tanti.</p>
+<p class="fine" data-t="mosta">Gratuito e open source, per x64 e ARM64. Memoria e tempo CPU: versione 3.1 senza componenti aggiuntivi. Componenti ufficiali: musica, microfono, CPU, GPU, RAM, dischi e ping.</p>
+</section>
+
+<section class="news wrap" id="new">
+<h2 data-t="newh">Novità della 3.1</h2>
+<p class="sub" data-t="newp">Oltre 400 nuovi ricevitori e cavi, più i mouse, le tastiere, le cuffie e i controller che avete chiesto. La maggior parte non è ancora stata provata sul dispositivo reale: dicci se un livello è sbagliato.</p>
+<div class="bento">
+<article class="t big"><h3>Ping</h3><p data-t="n1p">Un componente ufficiale di KimberlyWay: fino a 8 server sulla barra delle applicazioni e una scheda con una barra per ogni risposta.</p><div class="pings" aria-hidden="true"><i style="--h:0.3"></i><i style="--h:0.34"></i><i style="--h:0.28"></i><i style="--h:0.31"></i><i style="--h:0.4"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.36"></i><i style="--h:0.9"></i><i style="--h:0.42"></i><i style="--h:0.31"></i><i style="--h:0.3"></i><i style="--h:0.35"></i><i style="--h:0.27"></i><i style="--h:0.32"></i><i style="--h:0.38"></i><i style="--h:0.3"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.31"></i></div></article>
+<article class="t big"><h3 data-t="n2h">Carico e temperatura in un solo widget</h3><p data-t="n2p">Per il processore, la scheda grafica e i dischi. Scegli tu cosa mostra l’anello, e la scheda ha sempre entrambi i grafici.</p><div class="both" aria-hidden="true"><i></i><b>6%</b><b>44 °C</b></div></article>
+<article class="t"><h3 data-t="n3h">Ogni disco</h3><p data-t="n3p">Quanto è occupato e quanto è caldo ogni disco, ciascuno nel suo widget.</p></article>
+<article class="t"><h3 data-t="n4h">Nuove icone della temperatura</h3><p data-t="n4p">Si vede subito se è il processore, la scheda grafica o un disco.</p></article>
+<article class="t"><h3 data-t="n5h">Non leggere questo dispositivo</h3><p data-t="n5p">Lascia in pace un dispositivo che si sveglia o perde tasti a ogni richiesta.</p></article>
+<article class="t"><h3 data-t="n6h">Componenti per dispositivi</h3><p data-t="n6p">Un componente può portare un proprio dispositivo, con batteria, DPI e frequenza di polling.</p></article>
+<article class="t"><h3 data-t="n7h">La tua cartella di installazione</h3><p data-t="n7p">Nel programma di installazione scegli dove va BatteryHub.</p></article>
+<article class="t"><h3 data-t="n8h">Meno lavoro in background</h3><p data-t="n8p">Le impostazioni restano in memoria, quindi c’è meno da fare ogni secondo.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html" data-t="chh">Registro delle modifiche</a></div>
+<h3 class="was" data-t="v0h">E tutto questo è arrivato con la 3.0</h3>
+<p class="sub" data-t="v0p">Il più grande aggiornamento di sempre per BatteryHub.</p>
+<div class="bento">
+<article class="t"><h4 data-t="v1h">Una finestra tutta sua</h4><p data-t="v1p">Dispositivi, barra delle applicazioni, componenti, test e impostazioni in un solo posto, con 30 giorni di cronologia invece di 7.</p></article>
+<article class="t"><h4 data-t="v2h">Widget ovunque</h4><p data-t="v2p">Ogni dispositivo ha il suo widget. Trascinalo lungo la barra o sul desktop, uniscine più di uno, bloccali.</p></article>
+<article class="t"><h4 data-t="v3h">Componenti</h4><p data-t="v3p">Musica, microfono, processore e scheda grafica: installa solo quello che vuoi. O crea il tuo in qualsiasi linguaggio di programmazione.</p></article>
+<article class="t"><h4 data-t="v4h">Impostazioni del mouse</h4><p data-t="v4p">DPI, frequenza di polling, altezza di stacco e sospensione senza il software del produttore, per quanto permette il modello. La maggior parte dei modelli non è ancora stata provata.</p></article>
+<article class="t"><h4 data-t="v5h">Impostazioni della tastiera</h4><p data-t="v5p">Tasti e illuminazione su PMO Wave 75 e MCHOSE G75 PRO V2.</p></article>
+<article class="t"><h4 data-t="v6h">Test</h4><p data-t="v6p">Doppi clic del mouse, ogni tasto della tastiera, deriva degli stick e vibrazione del controller.</p></article>
+<article class="t"><h4 data-t="v7h">Promemoria migliori</h4><p data-t="v7p">Un avviso quando un dispositivo è carico, e altri al 10% e al 5%.</p></article>
+<article class="t"><h4 data-t="v8h">Volume dalla barra delle applicazioni</h4><p data-t="v8p">Tieni premuto un tasto e gira la rotellina sul widget della musica o del microfono.</p></article>
+<article class="t"><h4 data-t="v9h">I controller vanno a dormire</h4><p data-t="v9p">Scollega un controller Bluetooth che nessuno tocca da 10 a 60 minuti.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html#v3.0" data-t="v0a">Tutte le novità della 3.0</a></div>
+</section>
+
+<section class="bar-demo" id="taskbar">
+<h2 data-t="barh">Vive accanto all’orologio</h2>
+<p class="sub" data-t="barp">Punta un dispositivo. Non c’è altro da imparare.</p>
+<div class="stage">
+<div class="cards" id="cards">
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-kb.webp?v=1d409c43" src="../vid/card-kb.mp4?v=1d409c43" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" src="../vid/card-pad.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="../vid/card-buds.webp?v=1d409c43" src="../vid/card-buds.mp4?v=1d409c43" aria-label="Buds Mini: L, R"></video>
+</div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="../vid/strip-line.webp?v=1d409c43" src="../vid/strip-line.mp4?v=1d409c43" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+</div>
+<div class="seg" id="styles" role="group" data-ta="aria-label=style" aria-label="Stile del widget"><button type="button" aria-pressed="true" data-s="line" data-t="line">In linea</button><button type="button" aria-pressed="false" data-s="ring" data-t="ring">Anelli</button><button type="button" aria-pressed="false" data-s="bar" data-t="bar">Barre</button><button type="button" aria-pressed="false" data-s="stack" data-t="stack">Due righe</button></div>
+<p class="fine" data-t="mock">Non è un mock-up: ogni immagine è disegnata da BatteryHub 3.0 stesso, con letture di esempio.</p>
+<p class="fine" data-t="shots">Anche l’app è tradotta nella tua lingua. Tutte le registrazioni in questa pagina sono state fatte solo in inglese.</p>
+</section>
+
+<section class="desk wrap">
+<h2 data-t="deskh">Tutta la scrivania,<br>una finestra</h2>
+<p class="sub" data-t="deskp">Tutti i dispositivi fianco a fianco, l’ultimo giorno o mese, quanto dura davvero una carica e quanto in fretta scende.</p>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="../vid/dashboard.webp?v=1d409c43" src="../vid/dashboard.mp4?v=1d409c43" aria-label="BatteryHub 3.0"></video></div>
+</section>
+
+<section class="brands">
+<div class="belt"><ul><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul><ul aria-hidden="true"><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul></div>
+<div class="belt back"><ul><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul><ul aria-hidden="true"><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul></div>
+<p><a class="btn ghost" href="devices-list.html" data-t="all">Vedi tutti i 1027 dispositivi supportati</a></p>
+</section>
+
+<section class="themes" id="themes">
+<h2><span id="tname">Onyx</span></h2>
+<p class="sub" data-t="themep">Uno dei 28 temi, 14 scuri e 14 chiari. Schede e finestre lo seguono.</p>
+<div class="wheel" id="wheel"></div>
+<div class="dots28" id="dots28" role="group" data-ta="aria-label=theme" aria-label="Tema"></div>
+</section>
+
+<section class="music wrap" id="music">
+<h2 data-t="mush">La tua musica,<br>parola per parola</h2>
+<p class="sub" data-t="musp">Un componente facoltativo: quattro stili sul desktop, o tutto lo schermo, con il testo che segue la voce.</p>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="../vid/music-full.webp?v=1d409c43" src="../vid/music-full.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="../vid/music-large.webp?v=1d409c43" src="../vid/music-large.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-standard.webp?v=1d409c43" src="../vid/music-standard.mp4?v=1d409c43" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="../vid/music-compact.webp?v=1d409c43" src="../vid/music-compact.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-vinyl.webp?v=1d409c43" src="../vid/music-vinyl.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<p data-t="more">Questi modelli sono noti per nome. Di solito funzionano anche altri delle stesse famiglie.</p></div></div></div>
+</section>
+
+<section id="features" class="wrap">
+<h2 data-t="feath">Widget piccolo.<br>Sa molto.</h2>
+<div class="bento">
+<article class="t chart"><div><h3 data-t="foreh">Una previsione, non solo un numero</h3><p data-t="forep">Le ultime 12 ore, le prossime 12 e il tempo rimasto. Impara da come usi davvero ogni dispositivo.</p></div>
+<div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
+<article class="t noise"><h3 data-t="noise">Controllo del rumore</h3><p data-t="noisep">Cancellazione del rumore, suono ambientale o spento, per le cuffie Sony.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR"></video></article>
+<article class="t warnat"><h3 data-t="warnh">Avvisa quando vuoi tu</h3><p data-t="warnp">Ogni dispositivo ha il suo limite.</p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat">Rosso da <b id="wl">15%</b> in giù</span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh" aria-label="Avvisa quando vuoi tu"></label></div></article>
+<article class="t dpi"><h3 data-t="dpih">DPI sulla scheda</h3><p data-t="dpip">Guardali e cambiali sui mouse Razer e Logitech.</p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
+<article class="t lang"><h3 data-t="langh">Nella tua lingua</h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp">Sono 23, o scrivi la tua dal menu.</p></article>
+<article class="t screens"><h3 data-t="monh">Ogni monitor</h3><p data-t="monp">Su tutte le barre delle applicazioni, o solo su quella che scegli.</p><div class="mons" aria-hidden="true"><i></i><i></i></div></article>
+<article class="t week"><h3 data-t="histh">30 giorni di cronologia</h3><p data-t="histp">La dashboard mostra ricariche, autonomia e velocità all’ora.</p><div class="days" aria-hidden="true"><i style="--h:0.90"></i><i style="--h:0.83"></i><i style="--h:0.71"></i><i style="--h:0.62"></i><i style="--h:0.55"></i><i style="--h:0.43"></i><i style="--h:0.34"></i><i style="--h:0.27"></i><i style="--h:0.15" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.93"></i><i style="--h:0.81"></i><i style="--h:0.72"></i><i style="--h:0.65"></i><i style="--h:0.53"></i><i style="--h:0.44"></i><i style="--h:0.37"></i><i style="--h:0.25"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.88"></i><i style="--h:0.79"></i><i style="--h:0.72"></i><i style="--h:0.60"></i><i style="--h:0.51"></i><i style="--h:0.44"></i><i style="--h:0.32"></i><i style="--h:0.23"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i></div></article>
+<article class="t sens"><h3 data-t="pch">Anche il tuo PC</h3><p data-t="pcp">Facoltativi: CPU, GPU, RAM, dischi, temperature, velocità di rete e ping.</p><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+<article class="t buds"><h3 data-t="budh">Sinistro e destro</h3><p data-t="budp">Ogni auricolare con il suo livello e grafico.</p><div class="pair" aria-hidden="true"><i style="--l:.83"><b>L</b></i><i style="--l:.74"><b>R</b></i></div></article>
+<article class="t rem"><h3 data-t="rem">Promemoria serale di ricarica</h3><p data-t="remp">All’ora che scegli ti dice cosa caricare. Mai durante un gioco o un film.</p><div class="night" aria-hidden="true"><i></i><b>20:00</b></div></article>
+<article class="t mine"><h3 data-t="mineh">Fallo tuo</h3><p data-t="minep">Rinomina i dispositivi, cambia icone e colori, trascinali nel tuo ordine.</p><div class="sw" id="sw"><svg viewBox="0 0 24 32" aria-hidden="true"><rect x="3" y="2" width="18" height="28" rx="9"/><path d="M12 8v6"/></svg><div><button type="button" style="--c:#f4f5f2" data-ta="aria-label=white" aria-label="Bianco"></button><button type="button" style="--c:#6ccb5f" data-ta="aria-label=green" aria-label="Verde"></button><button type="button" style="--c:#60cdff" data-ta="aria-label=blue" aria-label="Blu"></button><button type="button" style="--c:#ff8fc7" data-ta="aria-label=pink" aria-label="Rosa"></button><button type="button" style="--c:#ffb454" data-ta="aria-label=orange" aria-label="Arancione"></button></div></div></article>
+<article class="t priv"><div class="box" id="box" aria-hidden="true"></div><h3 data-t="privh">Niente telemetria. Niente account. Niente pubblicità.</h3><p data-t="privp">La cronologia della batteria non lascia mai il tuo PC.</p></article>
+</div>
+</section>
+
+<section class="tiny"><div class="wrap">
+<h2 data-t="memh">Quasi metà della memoria</h2>
+<p class="sub" data-t="memp">Un punto vale 10 KB. Misurato fianco a fianco sullo stesso PC con gli stessi dispositivi, contro la versione originale in C++.</p>
+<div class="dots"><figure><div class="us"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>2.79 MB</strong><span data-t="old">Originale 1.1.5 in C++</span></figcaption></figure></div>
+<table><thead><tr><th scope="col" data-t="in2">In 2 minuti</th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd">con tutti i componenti</th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
+<tr><th scope="row" data-t="r1">Memoria, mediana</th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2">Working set</th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3">Tempo CPU al minuto</th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4">Dell’intero processore</th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
+<p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md" data-t="method">Metodo e risultati precedenti</a></p>
+</div></section>
+
+<section id="github" class="wrap gh">
+<p class="huge"><span class="odo" data-stat="downloads">238,411</span></p>
+<h2 data-t="dlh">download finora</h2>
+<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Download per versione"><li style="--v:0.0060" data-v="v1.0" data-n="48"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="114"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="59"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,524"></li><li style="--v:0.0093" data-v="v1.5" data-n="586"></li><li style="--v:0.0095" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="441"></li><li style="--v:0.0072" data-v="v1.7" data-n="451"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,585"></li><li style="--v:0.0118" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0378" data-v="v1.7.6" data-n="2,373"></li><li style="--v:0.1688" data-v="v1.8" data-n="10,596"></li><li style="--v:0.0245" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0078" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0673" data-v="v1.9.2" data-n="4,226"></li><li style="--v:0.1082" data-v="v2.0" data-n="6,789"></li><li style="--v:0.0360" data-v="v2.1" data-n="2,261"></li><li style="--v:0.1006" data-v="v2.1.1" data-n="6,313"></li><li style="--v:0.2670" data-v="v2.2" data-n="16,758"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2613" data-v="v2.3.1" data-n="16,402"></li><li style="--v:0.2436" data-v="v2.4" data-n="15,289"></li><li style="--v:0.1787" data-v="v2.5" data-n="11,216"></li><li style="--v:0.1910" data-v="v2.6" data-n="11,988"></li><li style="--v:0.1766" data-v="v2.7" data-n="11,082"></li><li style="--v:0.2504" data-v="v2.8" data-n="15,714"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,767"></li><li style="--v:0.5507" data-v="v3.0" data-n="34,568"></li><li style="--v:0.0129" data-v="v3.1" data-n="808"></li></ol>
+<p class="fine" id="barinfo"></p>
+<dl class="nums"><div><dt data-t="stars">Stelle</dt><dd class="odo" data-stat="stars">2,515</dd></div><div><dt data-t="forks">Fork</dt><dd class="odo" data-stat="forks">198</dd></div><div><dt data-t="rel">Versioni</dt><dd class="odo" data-stat="releases">42</dd></div><div><dt data-t="latest">Ultima</dt><dd data-stat="version">v3.1</dd></div></dl>
+<div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
+<p><a class="btn ghost" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="repo">Apri il repository</a></p>
+</section>
+
+<section class="wrap start">
+<h2 data-t="starth">Pronto in un minuto</h2>
+<ol><li><h3 data-t="s1h">Scarica il setup</h3><p data-t="s1p">Prendi <code>BatteryHub-Taskbar-Setup-<span data-stat="version">v3.1</span>.exe</code> dall’ultima versione.</p></li>
+<li><h3 data-t="s2h">Fai clic su Installa</h3><p data-t="signed">Il setup è firmato digitalmente. Il certificato è nuovo, quindi all’inizio SmartScreen può ancora chiedere: <em>Ulteriori informazioni</em>, poi <em>Esegui comunque</em>.</p></li>
+<li><h3 data-t="s3h">Clic destro per il resto</h3><p data-t="s3p">I tuoi dispositivi compaiono accanto all’orologio. Opzioni, aggiornamenti e versioni precedenti sono nel menu.</p></li></ol>
+</section>
+
+<section class="end" id="end">
+<div class="plug" id="plug" aria-hidden="true"><i></i><svg viewBox="0 0 24 32"><path d="M14 1 3 18h8l-2 13 12-18h-8z"/></svg></div>
+<h2 data-t="tiph">BatteryHub va avanti a mance</h2>
+<p class="sub" data-t="tipp">Lo fa un piccolo team nel tempo libero. Ogni nuovo dispositivo richiede ore di protocolli e prove.</p>
+<div class="actions"><a class="btn" id="donate" href="https://ferloom.lol/it/donate/" data-t="plug">Collega una donazione</a><a class="btn discord" href="https://discord.gg/aVp2E7a9tb" data-t="disc">Entra nel Discord</a><a class="btn ghost" href="https://github.com/ferloom" data-t="ongh">ferloom su GitHub</a></div>
+</section>
+</main>
+<footer class="foot">
+<p><strong data-t="free">BatteryHub è gratis. Non pagarlo mai.</strong></p>
+<p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Codice sorgente</a><a href="https://github.com/ferloom" data-t="by">Creato da ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/it/donate/" data-t="donate">Dona</a><a href="changelog.html" data-t="chh">Registro delle modifiche</a><a href="privacy.html" data-t="pvh">Privacy</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
+<p class="dim" data-t="dim">L’originale <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a>, riscritto in Rust. I nomi dei prodotti appartengono ai rispettivi proprietari.</p>
+</footer>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="../app.js?v=1d409c43"></script>
+
+</body></html>

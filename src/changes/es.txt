@@ -1,0 +1,322 @@
+mice = Ratones
+kbd = Teclados
+head = Auriculares y altavoces
+pads = Mandos
+more = y más
+untried = Muchos de ellos aún no se han probado en el propio dispositivo.
+unc = aún sin confirmar
+flevel = Nivel de batería corregido
+fcharge = La carga se muestra bien
+flink = Detección y conexión corregidas
+@v3.1
+Arreglos de lo que avisasteis tras la 3.0, dispositivos nuevos y cosas que pedisteis. ¡Gracias por todos los avisos!
+Los complementos pueden admitir dispositivos: BatteryHub los muestra como propios, con tarjeta, historial y avisos.
+Ping, un nuevo complemento oficial: el ping de hasta ocho servidores en la barra de tareas.
+Uso y temperatura del disco en el complemento Components, para cada disco que elijas.
+Uso y temperatura pueden compartir un widget, por ejemplo 6% 44 °C.
+Lecturas nuevas cada 2, 5, 10 o 30 segundos, para una barra de tareas más tranquila.
+Los iconos de temperatura indican si es el procesador, la tarjeta gráfica o un disco; los iconos iguales llevan un número.
+Las lecturas de los complementos también pueden ser una barra o un icono sin número.
+Los widgets solo ocupan lo que muestran y crecen y encogen con suavidad.
+Los anillos de los complementos se mueven y cambian de color con suavidad.
+«No leer este dispositivo» lo deja en paz, por ejemplo un teclado que se despierta cada vez.
+Puedes elegir la carpeta de instalación.
+Una línea discontinua en los gráficos donde no se midió nada.
+Carátulas más nítidas también en las tarjetas grandes del complemento Música.
+Cada disco y cada otro widget de complemento tiene su propia fila en «Mi barra de tareas».
+El resultado de buscar actualizaciones de complementos sale en la lista, y las versiones antiguas tienen su propia página.
+Los ajustes de un complemento pueden tener una lista a la que añadir y de la que quitar.
+Un complemento de ejemplo ya hecho para un ratón, para empezar el tuyo.
+Menos trabajo cada segundo: solo se vuelve a dibujar el widget que cambió.
+El actualizador ya conoce los futuros nombres de los instaladores.
+Más de 400 receptores y cables conocidos por otros proyectos abiertos. La lista completa está en DEVICES.md.
+El panel muestra tus dispositivos al momento; podía quedarse vacío hasta diez segundos.
+Los widgets ya no se van a un lado ni se amontonan en una barra de tareas que se oculta sola.
+Windows 10: un widget puede volver a estar a la izquierda, junto a Inicio y la búsqueda.
+El uso de algunas tarjetas NVIDIA salía demasiado bajo, y el del procesador coincide ahora con el Administrador de tareas.
+Windows en ARM: el instalador y el programa ya no necesitan Visual C++ Runtime.
+Un dispositivo sin sitio en la barra sale como icono junto al reloj en vez de desaparecer.
+Los ajustes de complementos con varios valores abren una lista.
+Un dispositivo quitado no deja hueco, y un widget desaparece del todo antes de que se muevan los demás.
+Un complemento no oficial modificado funciona al momento, sin reiniciar BatteryHub.
+Ocultar el signo % ya no deja un hueco.
+ATK X1 Ultimate 2.0: los DPI salían cinco veces más altos.
+Un menú contextual más corto: dispositivos, widgets, complementos y actualizar se abren hacia un lado.
+La web es ahora batteryhub.dev, con un botón en los ajustes.
+Las animaciones están siempre activas; su interruptor ya no existe.
+@v3.0
+La mayor actualización hasta ahora: una ventana nueva para todo, widgets donde quieras, complementos y ajustes para el ratón y el teclado.
+Una ventana nueva con todos los dispositivos, su historial y estadísticas, los ajustes, una guía rápida y 28 temas de color.
+Historial de batería de 30 días en vez de 7.
+Cada dispositivo es su propio widget: arrástralo por la barra o al escritorio, une varios, bloquéalos u ocúltalos a pantalla completa.
+Complementos, cada uno instalado, actualizado y quitado por separado.
+Complemento Components: procesador, tarjeta gráfica, memoria, temperaturas y velocidad de red en la barra de tareas.
+Complemento Música: lo que suena, con botones, cuatro estilos, vista a pantalla completa y letras si las quieres.
+Complemento Micrófono: un clic lo silencia y lo activa.
+Puedes escribir tu propio complemento en cualquier lenguaje. BatteryHub no revisa los no oficiales, así que usa solo los de confianza.
+Ajustes del ratón: DPI, tasa de sondeo, altura de despegue, reposo y más, según tu ratón. La mayoría de modelos aún no se han probado en el dispositivo.
+Asignación de teclas e iluminación en los teclados PMO Wave 75 y MCHOSE G75 PRO V2.
+Cancelación de ruido, sonido ambiente o apagado en auriculares Sony.
+Pruebas para ratón, teclado y mando.
+Un recordatorio nocturno de carga que espera a que acabe el juego o la película, un aviso de carga completa y nuevos avisos al 10% y al 5%.
+Un retraso antes de que se abra la tarjeta al pasar el ratón.
+Los mandos Bluetooth sin uso pueden desconectarse tras 10 a 60 minutos.
+Intentar leer dispositivos desconocidos: un experimento, desactivado de serie.
+Enviar comentarios desde el menú Ayuda.
+Un instalador para Windows en ARM, aún sin probar en un equipo así.
+La primera versión firmada. El certificado es nuevo, así que SmartScreen aún puede preguntar.
+La 3.0 hace más y usa más memoria: unos 1,5 MB sin complementos y unos 4 MB con los tres.
+Unos auriculares podían impedir que el PC se suspendiera.
+El inicio automático dice por qué no hace nada cuando BatteryHub debe ejecutarse como administrador.
+Mejor japonés, y arreglados un cierre al arrancar y un bloqueo al leer.
+El widget ya no tiembla en la barra de Windows 10 cuando parpadea un icono junto al reloj.
+Los niveles de Enlace Móvil se leen en cualquier idioma de Windows.
+@v2.9
+Una imagen tuya detrás de la tarjeta de cada dispositivo.
+Tras una instalación nueva, BatteryHub pregunta una vez si las actualizaciones deben instalarse en silencio.
+El menú del widget se abre sobre un juego a pantalla completa.
+El widget podía faltar hasta reiniciar el Explorador.
+Mostrar el widget en un solo monitor funciona cuando dos monitores comparten tarjeta.
+Las actualizaciones funcionan aunque GitHub limite las peticiones.
+La velocidad de red sigue el color de los iconos.
+Los valores guardados para dispositivos nuevos se pueden quitar otra vez.
+@v2.8
+Las opciones de pantalla de un dispositivo están agrupadas, y puedes fijar valores para dispositivos nuevos de cada tipo.
+Bordes más suaves en la tarjeta.
+Una tarjeta abierta con un clic se cierra cuando se oculta la barra de tareas.
+@v2.7
+La tarjeta gráfica muestra su memoria de vídeo: usada, libre y total.
+Logitech G522, PRO X 2 y A20 X podían mostrar un nivel erróneo con G HUB abierto.
+@v2.6
+La velocidad de red ocupa menos: subida encima de bajada.
+La tarjeta de red muestra el tráfico de los últimos cinco minutos, y su menú abre una prueba de velocidad en el navegador.
+Un dispositivo dormido o desconectado puede quedarse, atenuado, con su último nivel de 1 hora a 7 días.
+Solo se resalta el dispositivo bajo el puntero.
+La salida JSON para scripts dice cuándo se midió cada nivel.
+A veces el widget no aparecía tras iniciar sesión en Windows.
+El historial sobrevive a un archivo bloqueado al arrancar, un monitor guardado se sigue al pasar a ser el principal, y se arreglaron varios fallos del instalador.
+@v2.5
+Velocidad de red en una línea de ancho fijo, para que el widget no salte, y una curva por sentido en la tarjeta.
+Los gráficos son curvas suaves en vez de escalones.
+Los DPI de los ratones Logitech en la tarjeta.
+La temperatura del procesador desaparecía tras reiniciar.
+La temperatura de la tarjeta gráfica funciona en tarjetas AMD.
+Con la barra llena, el widget comprueba antes si caben los anillos, y el aviso de falta de sitio sale solo una vez.
+Los elementos del menú del widget se eligen solo con el botón izquierdo.
+Los botones del panel están alineados y sus nombres caben.
+Dos mandos Xbox iguales salen como dos.
+El historial se conserva al atrasar el reloj, y el instalador comprueba su propia versión.
+@v2.4
+Temperatura del procesador en PC de sobremesa. Necesita un controlador firmado y tu permiso una vez; ambos se pueden quitar.
+Eliges si una temperatura sale junto a su anillo y desde qué valor se pone roja.
+Velocidad de red en el widget, desactivada de serie.
+Etiquetas para dispositivos del mismo tipo, para distinguir dos ratones.
+Un sonido al 20% y al 10%, también de un archivo tuyo.
+Una barra de batería, y un interruptor y un tamaño para el porcentaje.
+Las lecturas pueden pausarse con un juego a pantalla completa.
+Mucha menos memoria y procesador, pues la temperatura de la tarjeta gráfica viene ahora de Windows.
+Cada diseño para auriculares de botón se ve como su nombre en el estilo de anillos, y los anillos de temperatura ya no tapan sus etiquetas.
+Desinstalar ya no deja abierta una ventana de consola.
+@v2.3.1
+En el estilo de anillos, una temperatura tiene su propio anillo junto al del uso.
+La temperatura del procesador marcaba siempre 17 °C en algunos PC. Un sensor que nunca cambia ya no se usa.
+@v2.3
+Ratones Razer: los niveles de DPI en la tarjeta. Clic para cambiar, clic derecho para editar el valor.
+Temperaturas del procesador y de tarjetas NVIDIA, en °C o °F.
+Bengalí, con lo que son 22 idiomas.
+Los dispositivos desconectados están marcados en el panel.
+Estilo de anillos: tu icono ya no está sobre un cuadrado de color.
+El informe de diagnóstico se escribe aunque un dispositivo no responda.
+Los teclados AULA y MCHOSE pueden dormirse cuando nadie usa el PC.
+Windows 10: el widget está a la izquierda de «Noticias e intereses» y no encima.
+Los niveles de Enlace Móvil y borrar, ignorar y unir dispositivos funcionan mejor.
+@v2.2
+Auriculares conectados mediante BlueCaster.
+La tarjeta muestra la antigüedad de una lectura.
+Una salida JSON de todos los dispositivos para scripts y otros programas.
+En otros monitores los widgets no se tocan mientras la barra está oculta.
+Las traducciones largas caben en la información del dispositivo.
+La ventana de la herramienta de diagnóstico se abre delante y no detrás.
+Menos de 1 MB de memoria en el Administrador de tareas, pues BatteryHub devuelve lo que no necesita.
+El uso de la tarjeta gráfica viene de Windows, lo que ahorra memoria y procesador.
+Los auriculares Bluetooth que BatteryHub lee por sí mismo se consultan cada 5 minutos en vez de cada minuto.
+Unos Razer Barracuda X (2022) que no responden se consultan menos, así que pueden tardar hasta 5 minutos en salir.
+@v2.1.1
+Una opción para mostrar el nivel de los mandos PlayStation por Bluetooth. Algunos juegos ignoran entonces el mando hasta apagarlo y encenderlo.
+Un aviso antes de unir dispositivos de distinto tipo.
+El menú contextual salía vacío al abrirlo desde un icono junto al reloj.
+Los mandos PlayStation por Bluetooth ya no dejan de funcionar en algunos juegos.
+Una barra oculta puede volver a salir por el borde donde está el widget.
+Separar conexiones unidas devuelve sus ajustes e historial anteriores.
+Los mandos PlayStation por Bluetooth muestran ?, salvo que esa opción, Steam o un juego los haya cambiado.
+@v2.1
+El nivel de batería de tu teléfono desde Enlace Móvil de Microsoft.
+Diseños para auriculares de botón: izquierdo y derecho aparte, con barras, en dos líneas o un solo porcentaje.
+Niveles en verde, amarillo o rojo.
+Una tarjeta gris, si la prefieres.
+Hasta 8 lugares en la zona junto al reloj.
+El instalador y el resto de menús están traducidos a los 22 idiomas.
+La barra se comprueba mucho menos, las animaciones cuestan mucho menos y la memoria ronda de 1 a 1,5 MB.
+Con poco sitio, el widget podía cambiar sin fin entre dos estilos y ocupar un núcleo entero del procesador.
+El widget se pone a la izquierda del tiempo y de widgets de otros programas en vez de esconderse.
+Los iconos junto al reloj sustituyen al widget solo tras unos 15 segundos sin sitio.
+El widget de procesador, tarjeta gráfica y memoria se oculta y vuelve con la barra.
+Las conexiones separadas se pueden volver a unir.
+El historial sigue bien al atrasar el reloj o si coinciden dos guardados.
+Descargas de actualizaciones más seguras.
+Se ignoran las lecturas falsas del 100% de los mandos.
+@v2.0
+Procesador, tarjeta gráfica y memoria en la barra de tareas, con una tarjeta de los últimos cinco minutos.
+Avisos de batería por dispositivo: tu propio nivel, y vibración en los mandos.
+Un dispositivo puede quedarse en la barra al desconectarse.
+Cada monitor puede tener su widget, con su estilo y sus dispositivos.
+Los niveles se deslizan, los anillos crecen y encogen, y los estilos cambian con una animación.
+Iconos para el resto del menú contextual.
+El widget puede estar en la zona junto al reloj.
+La ventana para pedir soporte de un dispositivo está traducida.
+Sin sitio, el widget pasa primero a anillos, y a iconos junto al reloj solo si ni esos caben.
+El widget ya no queda invisible en un segundo monitor hasta pasar el ratón.
+Los iconos de otros programas ya no causan un falso «sin sitio».
+StartAllBack: el dispositivo del extremo ya no sale cortado.
+Diseño compacto: los niveles están en una línea.
+La tarjeta sigue el color de la barra de tareas.
+Una conexión apagada se puede unir a otra.
+@v1.9.2
+Estilo de anillos: un nivel desconocido muestra «?» en vez de parecer 0%.
+Una tarjeta fijada con un clic se queda con su dispositivo.
+Las conexiones unidas ya no se olvidan, y una apagada ya no sustituye a la mostrada.
+Tus iconos brillan con la forma de la imagen, y un archivo que no cargó se puede volver a elegir.
+«Eliminar dispositivo» ya no desaparece en una ventana estrecha.
+@v1.9.1
+Rumano, elegido solo en un Windows en rumano.
+BatteryHub ofrece una vez unir dos conexiones con el mismo nombre.
+Al separar se queda en el dispositivo que conserva las lecturas, y la lista se actualiza al momento.
+Tarjeta al hacer clic: pasar el ratón vuelve a funcionar, y eliges cómo se cierra la tarjeta.
+Se acabó el falso «no hay sitio» con dos monitores o cuando Windows muestra su icono de micrófono, ubicación o cámara.
+@v1.9
+El widget se dibuja para cada monitor con el tamaño y sentido correctos.
+Cada barra de tareas puede tener su sitio, altura y orden de dispositivos.
+El widget puede estar antes de los iconos o donde lo muevas con el ratón.
+Estilo de anillos, animación de carga, icono luminoso y posiciones bloqueadas.
+Tu propio icono para cada dispositivo, desde un archivo de imagen.
+Iconos pequeños muestran cómo está conectado un dispositivo: Wi-Fi, Bluetooth o USB.
+En el estilo de anillos, un rayo verde ocupa su lugar en el anillo mientras carga.
+La tarjeta puede abrirse con un clic.
+Dos conexiones de un dispositivo se pueden unir, con un solo historial y un solo nivel.
+La lista de dispositivos no compatibles dice por qué no se pueden leer.
+Teléfonos: «cargando» termina si el nivel no cambia en 10 minutos.
+Las peticiones de dispositivos van ahora al foro de Discord.
+Un Logitech G435 que no responde se deja en paz 15 minutos para que pueda dormirse.
+El widget sigue visible en una segunda barra con StartAllBack, y los cambios breves junto al reloj ya no lo mueven.
+El widget ya no desaparece con su menú abierto.
+@v1.8
+BatteryHub es gratis y lo seguirá siendo. Si pagaste por él, pide al vendedor que te devuelva el dinero.
+Al pasar el ratón eliges la tarjeta, un texto breve o nada; el gráfico y el tiempo restante se pueden quitar.
+«Solo batería» muestra el nivel y no guarda nada de ese dispositivo.
+Los dispositivos no conectados se pueden borrar en el panel.
+Teléfonos por Bluetooth, como experimento. Probado en un iPhone 16.
+En teléfonos que no lo indican, un nivel que sube puede contar como carga.
+El widget puede estar a la izquierda, junto a los iconos o a la derecha.
+Con la barra llena el widget se oculta, o los niveles pasan a iconos junto al reloj hasta que haya sitio.
+Diseño compacto: iconos sobre los porcentajes.
+Funciona con Stardock Start11.
+El icono junto al reloj puede ocultarse si no hay nada conectado.
+Un menú contextual más corto, con actualizaciones, versiones antiguas y enlaces en Ayuda.
+El widget ya no desaparece hasta un minuto después de ensancharse.
+Las actualizaciones solo vienen de la página de BatteryHub en GitHub.
+@v1.7.6
+Un teclado o ratón dormido en un receptor Logi Bolt sigue en la lista.
+Un color para el icono de cada dispositivo: el de la barra, el de la marca o el tuyo.
+Ambos auriculares en el menú contextual, cada uno en rojo por separado.
+El menú contextual sigue abierto en una barra oculta también con StartAllBack.
+@v1.7.5
+Los números se escriben como en tu idioma.
+El menú pertenece al widget pulsado y sigue abierto en barras ocultas.
+El tiempo restante ya no es demasiado largo tras cargar.
+@v1.7.4
+El widget ya no desaparece en otro monitor tras una ventana sin bordes como Wallpaper Engine.
+@v1.7.3
+El panel está arriba en el menú y lista cada dispositivo con historial, también los no conectados.
+Los niveles de ambos auriculares en la barra y la tarjeta, y el del estuche en los AirPods.
+El widget funciona en barras verticales y ocultas y en las de otros monitores.
+La tarjeta se pone roja con nivel bajo, y cambiar de dispositivo es más suave.
+@v1.7.2
+Los nombres de receptores y el lado de una pantalla están traducidos.
+@v1.7.1
+Los dispositivos entran y salen de la barra con un salto, y los demás les hacen sitio.
+Mejor portugués para Brasil.
+@v1.7
+21 idiomas, elegidos según el idioma de Windows.
+Arrastra los dispositivos de la barra al orden que quieras.
+Oculta un dispositivo de la barra de tareas.
+Los auriculares de botón tienen su icono, y cada uno su gráfico en la tarjeta.
+Nuevo aspecto del panel, y una previsión por hora en el gráfico de la tarjeta.
+Los dispositivos no vistos en 7 días se olvidan, y las horas siguen tu zona horaria.
+@v1.6.1
+Actualizar cada 1 o 5 minutos vuelve a funcionar.
+@v1.6
+Un instalador nuevo: instala, actualiza, vuelve a una versión antigua o desinstala, y conserva ajustes e historial.
+Un panel por dispositivo: gráfico de 7 días, cargas, duración de la batería y tiempo restante.
+El historial se guarda 7 días, también tras reiniciar.
+Pon tu propio nombre a un dispositivo y recibe un aviso al 5%.
+Funciona con la barra a la izquierda o a la derecha.
+La tarjeta necesita cerca de una décima parte del procesador.
+Una actualización solo se instala si su suma de comprobación coincide.
+@v1.5
+Los receptores Logitech funcionan sin G HUB.
+En otros monitores el widget está justo al lado del reloj.
+Los niveles pueden ser iconos junto al reloj.
+Una tarjeta al pasar el ratón, con el nivel y un gráfico de las últimas 24 horas.
+El widget deja sitio a los widgets de otros programas en la barra.
+Solo puede haber una copia abierta, y usa aún menos memoria.
+@v1.4.1
+Hecho con las herramientas más nuevas. No cambia nada en su funcionamiento.
+@v1.4
+Las actualizaciones pueden instalarse en silencio en segundo plano.
+@v1.3.3
+Una herramienta de diagnóstico que registra lo que envía un dispositivo, para las peticiones.
+@v1.3.1
+Las peticiones de dispositivos indican bien la versión.
+@v1.3
+Un nuevo icono en blanco y negro.
+El widget se mueve por la barra en pasos más finos, y también arriba o abajo.
+BatteryHub sale entre las aplicaciones instaladas de Windows y se puede desinstalar allí.
+Arranca en un Windows limpio, sin instalar nada más.
+La búsqueda automática de actualizaciones llega 2 segundos tras el arranque en vez de 20.
+@v1.2.2
+Tras actualizar, BatteryHub dice una vez qué versión tenías y cuál tienes.
+El widget ya no parpadea en la barra principal cuando va en otro monitor.
+@v1.2.1
+Elige en qué monitor sale el widget.
+El widget puede estar más lejos del reloj, para dejar sitio a otros.
+Un fondo tras el texto, para barras transparentes.
+@v1.2
+Pide soporte para un dispositivo desde el menú. Tú envías la petición; la app no envía nada.
+El inicio con Windows se activa y desactiva en el menú.
+BatteryHub puede buscar actualizaciones al arrancar.
+Un texto de ayuda más corto.
+@v1.1
+Busca actualizaciones desde el menú. La descarga se comprueba antes de instalarse.
+Unos 0,2 MB de memoria en reposo, en vez de 1,1 MB.
+El instalador da las gracias y se cierra solo a los 5 segundos.
+@v1.0.1.1
+Tras reiniciar el Explorador podía haber dos widgets uno sobre otro.
+Ya no parpadean iconos junto al reloj mientras la barra se prepara.
+El instalador entiende versiones de cuatro partes.
+@v1.0.1
+Si el widget no se puede colocar, BatteryHub muestra un icono por dispositivo junto al reloj.
+Pruebas automáticas comprueban la lectura de dispositivos con cada cambio.
+Al desconectar un receptor o un cable, su dispositivo desaparece al momento.
+Los dispositivos Bluetooth aparecen y desaparecen en cuanto se conectan y desconectan.
+Un cambio de dispositivos durante una lectura ya no se pierde.
+Auriculares y ratones tras un receptor salen unos 10 segundos después de encenderlos.
+Los AirPods solo se muestran mientras están conectados a este PC.
+El widget se dibuja bien tras pantalla completa, un cambio de tema y un reinicio del Explorador.
+@v1.0
+La primera versión.
+Un icono y un porcentaje en la barra para cada dispositivo, y su nombre y carga al pasar el ratón.
+Un menú contextual con un nivel de aviso por dispositivo y cada cuánto actualizar.
+Un rayo verde al cargar, uno azul al 100% y números rojos con nivel bajo.
+Accesos directos, e inicio con Windows si lo quieres.
+Mucho más ligero que el programa original en que se basa.
+El menú y el texto de ayuda siguen la barra clara u oscura.

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+{{head}}
+</head>
+<body class="devices">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a href="index.html" data-t="home"></a><a href="devices-list.html" data-t="devices"></a><a href="changelog.html" aria-current="page" data-t="chh"></a><a href="{{GH}}">GitHub</a><a href="{{DC}}">Discord</a><a class="btn small" href="{{DONATE}}" data-t="donate"></a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language"><i class="flag" style="--f:{{FLAG}}"></i></button></div>
+<div popover id="langs" class="langs">{{LANGS}}</div>
+</nav>
+<main class="narrow">
+<header class="dhead"><h1 data-t="chh"></h1>
+<p class="sub" data-t="chs"></p>
+</header>
+<div class="list vers">
+<div class="cable" aria-hidden="true"><b></b></div>
+{{CHANGES}}
+</div>
+<div class="actions"><a class="btn ghost" href="index.html" data-t="back"></a><a class="btn discord" href="{{DC}}" data-t="disc"></a></div>
+</main>
+{{footer}}
+</body></html>

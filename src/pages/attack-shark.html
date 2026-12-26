@@ -1,0 +1,24 @@
+Attack Shark battery level on the Windows taskbar: BatteryHub
+See the battery of an Attack Shark X11, X6, R1, R3, R11 Ultra or G3 Pro on the Windows taskbar. Models, receivers and known limits.
+<header class="dhead"><h1>Attack Shark battery on the taskbar</h1>
+<p class="sub">BatteryHub shows the battery of Attack Shark mice next to the Windows clock. It is free, and it asks the 2.4 GHz receiver itself.</p></header>
+<h2>It depends on the receiver</h2>
+<p>Attack Shark builds its mice on platforms from different makers, so two models with similar names can talk in different ways. BatteryHub knows these:</p>
+<ul class="facts">
+<li><b>Xenta receiver, 1D57:FA60:</b> X1, X6 / R1, X11 and G3 Pro.</li>
+<li><b>Rongyuan receivers, 3151:…:</b> R3 and others that use Attack Shark's web driver.</li>
+<li><b>CompX receiver, 3554:FB44:</b> R11 Ultra, on the receiver and on its cable.</li>
+<li><b>B6A4:4001:</b> X2 Pro.</li>
+<li><b>X98 keyboard, 1A2C:A034:</b> level only, over its cable.</li>
+</ul>
+<p>To see yours, open the Device Manager in Windows, find the receiver and look at its hardware IDs: VID is the first half, PID the second.</p>
+<h2>Models known by name</h2>
+{{BRAND_Attack Shark}}
+<h2>Good to know</h2>
+<ul class="facts">
+<li><b>G3 Pro on its cable:</b> you see that it is charging, but no level. The mouse keeps sending the same number while it is plugged in, so BatteryHub does not show it.</li>
+<li><b>X2 Pro and X98:</b> read as other open-source projects document it, not yet tried with BatteryHub on the devices themselves.</li>
+</ul>
+<h2>What does not work</h2>
+{{NO_Attack Shark}}
+<p>The L80 Pro shares its USB ID with several other headsets that answer differently, so a wrong level could be shown.</p>

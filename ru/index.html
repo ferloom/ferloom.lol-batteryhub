@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="../img/batteryhub.ico">
+<title>BatteryHub: заряд беспроводной мыши и гарнитуры на панели задач Windows</title>
+<meta name="description" content="BatteryHub показывает заряд беспроводной мыши, гарнитуры, клавиатуры и геймпада на панели задач Windows.">
+<link rel="canonical" href="https://batteryhub.dev/ru/">
+<link rel="alternate" hreflang="bn" href="https://batteryhub.dev/bn/">
+<link rel="alternate" hreflang="cs" href="https://batteryhub.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://batteryhub.dev/de/">
+<link rel="alternate" hreflang="en" href="https://batteryhub.dev/">
+<link rel="alternate" hreflang="es" href="https://batteryhub.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://batteryhub.dev/fr/">
+<link rel="alternate" hreflang="hu" href="https://batteryhub.dev/hu/">
+<link rel="alternate" hreflang="id" href="https://batteryhub.dev/id/">
+<link rel="alternate" hreflang="it" href="https://batteryhub.dev/it/">
+<link rel="alternate" hreflang="ja" href="https://batteryhub.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://batteryhub.dev/ko/">
+<link rel="alternate" hreflang="nl" href="https://batteryhub.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://batteryhub.dev/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://batteryhub.dev/pt-br/">
+<link rel="alternate" hreflang="ro" href="https://batteryhub.dev/ro/">
+<link rel="alternate" hreflang="ru" href="https://batteryhub.dev/ru/">
+<link rel="alternate" hreflang="sv" href="https://batteryhub.dev/sv/">
+<link rel="alternate" hreflang="th" href="https://batteryhub.dev/th/">
+<link rel="alternate" hreflang="tr" href="https://batteryhub.dev/tr/">
+<link rel="alternate" hreflang="uk" href="https://batteryhub.dev/uk/">
+<link rel="alternate" hreflang="vi" href="https://batteryhub.dev/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://batteryhub.dev/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://batteryhub.dev/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://batteryhub.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BatteryHub">
+<meta property="og:url" content="https://batteryhub.dev/ru/">
+<meta property="og:title" content="BatteryHub: заряд беспроводной мыши и гарнитуры на панели задач Windows">
+<meta property="og:description" content="BatteryHub показывает заряд беспроводной мыши, гарнитуры, клавиатуры и геймпада на панели задач Windows.">
+<meta property="og:image" content="https://batteryhub.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BatteryHub">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BatteryHub", "url": "https://batteryhub.dev/ru/", "description": "BatteryHub показывает заряд беспроводной мыши, гарнитуры, клавиатуры и геймпада на панели задач Windows.", "inLanguage": "ru", "image": "https://batteryhub.dev/img/og.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "processorRequirements": "x64, ARM64", "softwareVersion": "3.1", "downloadUrl": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest", "license": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE", "sameAs": "https://github.com/ferloom/Wireless-Device-Battery-Monitor", "author": {"@type": "Person", "name": "ferloom", "url": "https://github.com/ferloom"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>const LANG = 'ru', UP = '../', V = '?v=1d409c43', T = {"recharge": "0%. Нажми, заряжу.", "mouse": "Мышь", "headset": "Гарнитура", "keyboard": "Клавиатура", "controller": "Геймпад", "earbuds": "Наушники-вкладыши", "now": "Сейчас", "ago": "{time} назад", "in": "через {t}", "fam": "Точно такая модель не указана. Одна запись часто охватывает целую серию, поэтому вот всё по запросу «{q}».", "sup": "Поддерживаются", "uns": "Не поддерживаются"};</script>
+<link rel="stylesheet" href="../style.css?v=1d409c43">
+
+</head>
+<body class="home">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a class="wide" href="#features" data-t="feat">Возможности</a><a class="wide" href="#music" data-t="music">Музыка</a><a class="wide" href="#github" data-t="stats">Цифры</a><a href="devices-list.html" data-t="devices">Устройства</a><a href="changelog.html" data-t="chh">Список изменений</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">GitHub</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a class="btn small" href="https://ferloom.lol/ru/donate/" data-t="donate">Поддержать</a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language" aria-label="Язык"><i class="flag" style="--f:15"></i></button></div>
+<div popover id="langs" class="langs"><a href="../index.html" lang="en" hreflang="en" data-offer="Your browser is set to English. Show this page in English?|Yes, in English|No, keep it"><i class="flag" style="--f:3"></i>English</a><a href="../bn/index.html" lang="bn" hreflang="bn" data-offer="আপনার ব্রাউজারের ভাষা বাংলা। পৃষ্ঠাটি বাংলায় দেখাব?|বাংলায় দেখান|না, থাক"><i class="flag" style="--f:0"></i>বাংলা</a><a href="../cs/index.html" lang="cs" hreflang="cs" data-offer="Zjistili jsme, že váš prohlížeč je v češtině. Zobrazit stránku česky?|Ano, česky|Ne, nechat"><i class="flag" style="--f:1"></i>Čeština</a><a href="../de/index.html" lang="de" hreflang="de" data-offer="Dein Browser ist auf Deutsch eingestellt. Seite auf Deutsch anzeigen?|Ja, auf Deutsch|Nein, so lassen"><i class="flag" style="--f:2"></i>Deutsch</a><a href="../es/index.html" lang="es" hreflang="es" data-offer="Tu navegador está en español. ¿Mostrar la página en español?|Sí, en español|No, dejarla así"><i class="flag" style="--f:4"></i>Español</a><a href="../fr/index.html" lang="fr" hreflang="fr" data-offer="Votre navigateur est en français. Afficher la page en français ?|Oui, en français|Non, laisser ainsi"><i class="flag" style="--f:5"></i>Français</a><a href="../hu/index.html" lang="hu" hreflang="hu" data-offer="A böngésződ nyelve magyar. Megjelenítsük az oldalt magyarul?|Igen, magyarul|Nem, maradjon így"><i class="flag" style="--f:6"></i>Magyar</a><a href="../id/index.html" lang="id" hreflang="id" data-offer="Bahasa browser Anda Indonesia. Tampilkan halaman ini dalam bahasa Indonesia?|Ya, tampilkan|Tidak, biarkan"><i class="flag" style="--f:7"></i>Bahasa Indonesia</a><a href="../it/index.html" lang="it" hreflang="it" data-offer="Il tuo browser è in italiano. Mostrare la pagina in italiano?|Sì, in italiano|No, lascia così"><i class="flag" style="--f:8"></i>Italiano</a><a href="../ja/index.html" lang="ja" hreflang="ja" data-offer="ブラウザーの言語は日本語です。このページを日本語で表示しますか?|日本語で表示|このまま"><i class="flag" style="--f:9"></i>日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko" data-offer="브라우저 언어가 한국어입니다. 이 페이지를 한국어로 볼까요?|한국어로 보기|그대로 두기"><i class="flag" style="--f:10"></i>한국어</a><a href="../nl/index.html" lang="nl" hreflang="nl" data-offer="Je browser staat op Nederlands. Deze pagina in het Nederlands tonen?|Ja, in het Nederlands|Nee, laat zo"><i class="flag" style="--f:11"></i>Nederlands</a><a href="../pl/index.html" lang="pl" hreflang="pl" data-offer="Wykryliśmy, że Twoja przeglądarka jest po polsku. Pokazać stronę po polsku?|Tak, po polsku|Nie, zostaw"><i class="flag" style="--f:12"></i>Polski</a><a href="../pt-br/index.html" lang="pt-BR" hreflang="pt-BR" data-offer="Seu navegador está em português. Mostrar a página em português?|Sim, em português|Não, deixar assim"><i class="flag" style="--f:13"></i>Português (Brasil)</a><a href="../ro/index.html" lang="ro" hreflang="ro" data-offer="Browserul tău este în română. Afișăm pagina în română?|Da, în română|Nu, las-o așa"><i class="flag" style="--f:14"></i>Română</a><a href="../ru/index.html" lang="ru" hreflang="ru" data-offer="Язык вашего браузера: русский. Показать страницу на русском?|Да, на русском|Нет, оставить" aria-current=true><i class="flag" style="--f:15"></i>Русский</a><a href="../sv/index.html" lang="sv" hreflang="sv" data-offer="Din webbläsare är på svenska. Visa sidan på svenska?|Ja, på svenska|Nej, låt vara"><i class="flag" style="--f:16"></i>Svenska</a><a href="../th/index.html" lang="th" hreflang="th" data-offer="เบราว์เซอร์ของคุณเป็นภาษาไทย แสดงหน้านี้เป็นภาษาไทยไหม|แสดงภาษาไทย|ไม่ ใช้แบบเดิม"><i class="flag" style="--f:17"></i>ไทย</a><a href="../tr/index.html" lang="tr" hreflang="tr" data-offer="Tarayıcının dili Türkçe. Sayfayı Türkçe gösterelim mi?|Evet, Türkçe|Hayır, kalsın"><i class="flag" style="--f:18"></i>Türkçe</a><a href="../uk/index.html" lang="uk" hreflang="uk" data-offer="Мова вашого браузера: українська. Показати сторінку українською?|Так, українською|Ні, залишити"><i class="flag" style="--f:19"></i>Українська</a><a href="../vi/index.html" lang="vi" hreflang="vi" data-offer="Trình duyệt của bạn dùng tiếng Việt. Hiển thị trang này bằng tiếng Việt?|Có, tiếng Việt|Không, giữ nguyên"><i class="flag" style="--f:20"></i>Tiếng Việt</a><a href="../zh-cn/index.html" lang="zh-CN" hreflang="zh-CN" data-offer="你的浏览器语言是简体中文。要用简体中文显示此页面吗？|用简体中文显示|保持不变"><i class="flag" style="--f:21"></i>简体中文</a><a href="../zh-tw/index.html" lang="zh-TW" hreflang="zh-TW" data-offer="你的瀏覽器語言是繁體中文。要用繁體中文顯示此頁面嗎？|用繁體中文顯示|維持不變"><i class="flag" style="--f:22"></i>繁體中文</a></div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="cell">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<output class="pct" id="pct" aria-hidden="true">82%</output>
+<div class="intro" id="intro">
+<h1><span><b style="animation-delay:0.00s">Знай</b></span> <span><b style="animation-delay:0.08s">до</b></span> <span><b style="animation-delay:0.16s">того,</b></span> <span><b style="animation-delay:0.24s">как</b></span> <span><b style="animation-delay:0.32s">сядет.</b></span></h1>
+<p class="lead" data-t="lead">BatteryHub показывает заряд беспроводной мыши, гарнитуры, клавиатуры и геймпада на панели задач Windows.</p>
+<div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl">Скачать <span data-stat="version">v3.1</span></a><a class="btn ghost" href="devices-list.html" data-t="issup">Поддерживается ли моё устройство?</a></div>
+<p class="fine" data-t="req">Бесплатно, открытый код. Windows 10 и 11, 64 бита. Права администратора не нужны.</p>
+</div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label=""></video></div>
+<div class="warn" id="warn">
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" data-src="../vid/pad-scrub.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<p data-t="warn">Одиннадцать процентов.<br>Вы знали заранее.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="most wrap" id="most">
+<h2 data-t="mosth">Больше всего устройств<br>в одном маленьком виджете</h2>
+<p class="sub" data-t="mosti">Мышь, клавиатура, гарнитура, наушники и геймпад от разных производителей? Один виджет на панели задач показывает их все, вместо отдельной программы для каждого бренда.</p>
+<dl class="nums"><div><dt data-t="devices">Устройства</dt><dd>1027</dd></div><div><dt data-t="mbr">Бренды</dt><dd>176</dd></div><div><dt data-t="r1">Память, медиана</dt><dd>2.18 MB</dd></div><div><dt data-t="r3">Время ЦП в минуту</dt><dd>0.22 s</dd></div><div><dt data-t="mthm">Цветовые темы</dt><dd>28</dd></div><div><dt data-t="mlang">Языки</dt><dd>23</dd></div><div><dt data-t="mday">Дней истории</dt><dd>30</dd></div><div><dt data-t="mads">Реклама, аккаунты, телеметрия</dt><dd>0</dd></div></dl>
+<p class="claim" data-t="mostp">В списке BatteryHub v3.1 поддерживаемых устройств: 1027. 26 декабря 2026 года мы сравнили открытые списки 8 похожих приложений для Windows, и ни в одном не названо столько.</p>
+<p class="fine" data-t="mosta">Бесплатно и с открытым кодом, для x64 и ARM64. Память и время процессора: версия 3.1 без дополнений. Официальные дополнения: музыка, микрофон, CPU, GPU, RAM, диски и пинг.</p>
+</section>
+
+<section class="news wrap" id="new">
+<h2 data-t="newh">Что нового в 3.1</h2>
+<p class="sub" data-t="newp">Более 400 новых приёмников и кабелей, а также мыши, клавиатуры, гарнитуры и геймпады, о которых вы просили. Большинство ещё не проверено на реальном устройстве, поэтому сообщите, если уровень неверный.</p>
+<div class="bento">
+<article class="t big"><h3>Ping</h3><p data-t="n1p">Официальное дополнение от KimberlyWay: до 8 серверов на панели задач и карточка со столбиком для каждого ответа.</p><div class="pings" aria-hidden="true"><i style="--h:0.3"></i><i style="--h:0.34"></i><i style="--h:0.28"></i><i style="--h:0.31"></i><i style="--h:0.4"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.36"></i><i style="--h:0.9"></i><i style="--h:0.42"></i><i style="--h:0.31"></i><i style="--h:0.3"></i><i style="--h:0.35"></i><i style="--h:0.27"></i><i style="--h:0.32"></i><i style="--h:0.38"></i><i style="--h:0.3"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.31"></i></div></article>
+<article class="t big"><h3 data-t="n2h">Нагрузка и температура в одном виджете</h3><p data-t="n2p">Для процессора, видеокарты и дисков. Вы выбираете, что показывает кольцо, а на карточке всегда есть оба графика.</p><div class="both" aria-hidden="true"><i></i><b>6%</b><b>44 °C</b></div></article>
+<article class="t"><h3 data-t="n3h">Каждый диск</h3><p data-t="n3p">Насколько диск загружен и нагрет, каждый в отдельном виджете.</p></article>
+<article class="t"><h3 data-t="n4h">Новые значки температуры</h3><p data-t="n4p">Сразу видно, процессор это, видеокарта или диск.</p></article>
+<article class="t"><h3 data-t="n5h">Не читать это устройство</h3><p data-t="n5p">Не трогает устройство, которое просыпается или теряет нажатия при каждом запросе.</p></article>
+<article class="t"><h3 data-t="n6h">Дополнения для устройств</h3><p data-t="n6p">Дополнение может добавить своё устройство, с батареей, DPI и частотой опроса.</p></article>
+<article class="t"><h3 data-t="n7h">Своя папка установки</h3><p data-t="n7p">В установщике можно выбрать, куда поставить BatteryHub.</p></article>
+<article class="t"><h3 data-t="n8h">Меньше работы в фоне</h3><p data-t="n8p">Настройки остаются в памяти, поэтому каждую секунду работы меньше.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html" data-t="chh">Список изменений</a></div>
+<h3 class="was" data-t="v0h">А всё это появилось в 3.0</h3>
+<p class="sub" data-t="v0p">Самое большое обновление за всю историю BatteryHub.</p>
+<div class="bento">
+<article class="t"><h4 data-t="v1h">Собственное окно</h4><p data-t="v1p">Устройства, панель задач, дополнения, тесты и настройки в одном месте, а история за 30 дней вместо 7.</p></article>
+<article class="t"><h4 data-t="v2h">Виджеты где угодно</h4><p data-t="v2p">Каждое устройство в своём виджете. Перетащите его вдоль панели задач или на рабочий стол, объедините несколько, закрепите.</p></article>
+<article class="t"><h4 data-t="v3h">Дополнения</h4><p data-t="v3p">Музыка, микрофон, процессор и видеокарта: ставьте только то, что нужно. Или напишите своё на любом языке программирования.</p></article>
+<article class="t"><h4 data-t="v4h">Настройки мыши</h4><p data-t="v4p">DPI, частота опроса, высота отрыва и сон без программы производителя, насколько позволяет модель. Большинство моделей ещё не проверено.</p></article>
+<article class="t"><h4 data-t="v5h">Настройки клавиатуры</h4><p data-t="v5p">Клавиши и подсветка на PMO Wave 75 и MCHOSE G75 PRO V2.</p></article>
+<article class="t"><h4 data-t="v6h">Тесты</h4><p data-t="v6p">Двойные клики мыши, каждая клавиша клавиатуры, дрейф стиков и вибрация геймпада.</p></article>
+<article class="t"><h4 data-t="v7h">Напоминания лучше</h4><p data-t="v7p">Уведомление о полном заряде и новые предупреждения на 10% и 5%.</p></article>
+<article class="t"><h4 data-t="v8h">Громкость с панели задач</h4><p data-t="v8p">Удерживайте клавишу и крутите колесо над виджетом музыки или микрофона.</p></article>
+<article class="t"><h4 data-t="v9h">Геймпад засыпает</h4><p data-t="v9p">Отключает Bluetooth-геймпад, который никто не трогал от 10 до 60 минут.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html#v3.0" data-t="v0a">Все изменения в 3.0</a></div>
+</section>
+
+<section class="bar-demo" id="taskbar">
+<h2 data-t="barh">Живёт рядом с часами</h2>
+<p class="sub" data-t="barp">Наведите на устройство. Больше учить нечего.</p>
+<div class="stage">
+<div class="cards" id="cards">
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-kb.webp?v=1d409c43" src="../vid/card-kb.mp4?v=1d409c43" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" src="../vid/card-pad.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="../vid/card-buds.webp?v=1d409c43" src="../vid/card-buds.mp4?v=1d409c43" aria-label="Buds Mini: L, R"></video>
+</div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="../vid/strip-line.webp?v=1d409c43" src="../vid/strip-line.mp4?v=1d409c43" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+</div>
+<div class="seg" id="styles" role="group" data-ta="aria-label=style" aria-label="Стиль виджета"><button type="button" aria-pressed="true" data-s="line" data-t="line">В ряд</button><button type="button" aria-pressed="false" data-s="ring" data-t="ring">Кольца</button><button type="button" aria-pressed="false" data-s="bar" data-t="bar">Полоски</button><button type="button" aria-pressed="false" data-s="stack" data-t="stack">В два ряда</button></div>
+<p class="fine" data-t="mock">Это не макет: каждую картинку нарисовал сам BatteryHub 3.0 на примерных данных.</p>
+<p class="fine" data-t="shots">Приложение тоже переведено на ваш язык. Все записи на этой странице сделаны только на английском.</p>
+</section>
+
+<section class="desk wrap">
+<h2 data-t="deskh">Весь ваш стол<br>в одном окне</h2>
+<p class="sub" data-t="deskp">Все устройства рядом, их последний день или месяц, на сколько на самом деле хватает заряда и как быстро он падает.</p>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="../vid/dashboard.webp?v=1d409c43" src="../vid/dashboard.mp4?v=1d409c43" aria-label="BatteryHub 3.0"></video></div>
+</section>
+
+<section class="brands">
+<div class="belt"><ul><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul><ul aria-hidden="true"><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul></div>
+<div class="belt back"><ul><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul><ul aria-hidden="true"><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul></div>
+<p><a class="btn ghost" href="devices-list.html" data-t="all">Все поддерживаемые устройства (1027)</a></p>
+</section>
+
+<section class="themes" id="themes">
+<h2><span id="tname">Onyx</span></h2>
+<p class="sub" data-t="themep">Одна из 28 тем: 14 тёмных и 14 светлых. Карточки и окна меняются вместе с ней.</p>
+<div class="wheel" id="wheel"></div>
+<div class="dots28" id="dots28" role="group" data-ta="aria-label=theme" aria-label="Тема"></div>
+</section>
+
+<section class="music wrap" id="music">
+<h2 data-t="mush">Ваша музыка,<br>слово за словом</h2>
+<p class="sub" data-t="musp">Необязательное дополнение: четыре вида на рабочем столе или весь экран, с текстом песни вслед за голосом.</p>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="../vid/music-full.webp?v=1d409c43" src="../vid/music-full.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="../vid/music-large.webp?v=1d409c43" src="../vid/music-large.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-standard.webp?v=1d409c43" src="../vid/music-standard.mp4?v=1d409c43" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="../vid/music-compact.webp?v=1d409c43" src="../vid/music-compact.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-vinyl.webp?v=1d409c43" src="../vid/music-vinyl.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<p data-t="more">Эти модели известны по названию. Другие из тех же серий обычно тоже работают.</p></div></div></div>
+</section>
+
+<section id="features" class="wrap">
+<h2 data-t="feath">Маленький виджет.<br>Много знает.</h2>
+<div class="bento">
+<article class="t chart"><div><h3 data-t="foreh">Прогноз, а не просто число</h3><p data-t="forep">Последние 12 часов, следующие 12 и оставшееся время. Он учится на том, как вы на самом деле пользуетесь каждым устройством.</p></div>
+<div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
+<article class="t noise"><h3 data-t="noise">Управление шумом</h3><p data-t="noisep">Шумоподавление, окружающий звук или выключено, для наушников Sony.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR"></video></article>
+<article class="t warnat"><h3 data-t="warnh">Предупреждает, когда нужно вам</h3><p data-t="warnp">У каждого устройства свой порог.</p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat">Красный при <b id="wl">15%</b> и ниже</span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh" aria-label="Предупреждает, когда нужно вам"></label></div></article>
+<article class="t dpi"><h3 data-t="dpih">DPI на карточке</h3><p data-t="dpip">Смотрите и переключайте на мышах Razer и Logitech.</p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
+<article class="t lang"><h3 data-t="langh">На вашем языке</h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp">Их 23, или напишите свой через меню.</p></article>
+<article class="t screens"><h3 data-t="monh">Каждый монитор</h3><p data-t="monp">На всех панелях задач или только на выбранной.</p><div class="mons" aria-hidden="true"><i></i><i></i></div></article>
+<article class="t week"><h3 data-t="histh">30 дней истории</h3><p data-t="histp">Панель показывает зарядки, время работы и скорость в час.</p><div class="days" aria-hidden="true"><i style="--h:0.90"></i><i style="--h:0.83"></i><i style="--h:0.71"></i><i style="--h:0.62"></i><i style="--h:0.55"></i><i style="--h:0.43"></i><i style="--h:0.34"></i><i style="--h:0.27"></i><i style="--h:0.15" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.93"></i><i style="--h:0.81"></i><i style="--h:0.72"></i><i style="--h:0.65"></i><i style="--h:0.53"></i><i style="--h:0.44"></i><i style="--h:0.37"></i><i style="--h:0.25"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.88"></i><i style="--h:0.79"></i><i style="--h:0.72"></i><i style="--h:0.60"></i><i style="--h:0.51"></i><i style="--h:0.44"></i><i style="--h:0.32"></i><i style="--h:0.23"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i></div></article>
+<article class="t sens"><h3 data-t="pch">И ваш ПК</h3><p data-t="pcp">По желанию: процессор, видеокарта, память, диски, температуры, скорость сети и пинг.</p><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+<article class="t buds"><h3 data-t="budh">Левый и правый</h3><p data-t="budp">У каждого наушника свой уровень и график.</p><div class="pair" aria-hidden="true"><i style="--l:.83"><b>L</b></i><i style="--l:.74"><b>R</b></i></div></article>
+<article class="t rem"><h3 data-t="rem">Вечернее напоминание о зарядке</h3><p data-t="remp">В выбранный час подскажет, что зарядить. Никогда во время игры или фильма.</p><div class="night" aria-hidden="true"><i></i><b>20:00</b></div></article>
+<article class="t mine"><h3 data-t="mineh">Настройте под себя</h3><p data-t="minep">Переименуйте устройства, смените значки и цвета, расставьте в своём порядке.</p><div class="sw" id="sw"><svg viewBox="0 0 24 32" aria-hidden="true"><rect x="3" y="2" width="18" height="28" rx="9"/><path d="M12 8v6"/></svg><div><button type="button" style="--c:#f4f5f2" data-ta="aria-label=white" aria-label="Белый"></button><button type="button" style="--c:#6ccb5f" data-ta="aria-label=green" aria-label="Зелёный"></button><button type="button" style="--c:#60cdff" data-ta="aria-label=blue" aria-label="Синий"></button><button type="button" style="--c:#ff8fc7" data-ta="aria-label=pink" aria-label="Розовый"></button><button type="button" style="--c:#ffb454" data-ta="aria-label=orange" aria-label="Оранжевый"></button></div></div></article>
+<article class="t priv"><div class="box" id="box" aria-hidden="true"></div><h3 data-t="privh">Без телеметрии. Без аккаунтов. Без рекламы.</h3><p data-t="privp">История заряда никогда не покидает ваш ПК.</p></article>
+</div>
+</section>
+
+<section class="tiny"><div class="wrap">
+<h2 data-t="memh">Почти вдвое меньше памяти</h2>
+<p class="sub" data-t="memp">Одна точка: 10 КБ. Измерено одновременно на одном ПК с теми же устройствами, против исходной версии на C++.</p>
+<div class="dots"><figure><div class="us"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>2.79 MB</strong><span data-t="old">Исходная 1.1.5 на C++</span></figcaption></figure></div>
+<table><thead><tr><th scope="col" data-t="in2">За 2 минуты</th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd">со всеми дополнениями</th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
+<tr><th scope="row" data-t="r1">Память, медиана</th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2">Рабочий набор</th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3">Время ЦП в минуту</th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4">От всего процессора</th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
+<p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md" data-t="method">Методика и прошлые результаты</a></p>
+</div></section>
+
+<section id="github" class="wrap gh">
+<p class="huge"><span class="odo" data-stat="downloads">238,411</span></p>
+<h2 data-t="dlh">скачиваний на сегодня</h2>
+<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Скачивания по выпускам"><li style="--v:0.0060" data-v="v1.0" data-n="48"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="114"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="59"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,524"></li><li style="--v:0.0093" data-v="v1.5" data-n="586"></li><li style="--v:0.0095" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="441"></li><li style="--v:0.0072" data-v="v1.7" data-n="451"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,585"></li><li style="--v:0.0118" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0378" data-v="v1.7.6" data-n="2,373"></li><li style="--v:0.1688" data-v="v1.8" data-n="10,596"></li><li style="--v:0.0245" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0078" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0673" data-v="v1.9.2" data-n="4,226"></li><li style="--v:0.1082" data-v="v2.0" data-n="6,789"></li><li style="--v:0.0360" data-v="v2.1" data-n="2,261"></li><li style="--v:0.1006" data-v="v2.1.1" data-n="6,313"></li><li style="--v:0.2670" data-v="v2.2" data-n="16,758"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2613" data-v="v2.3.1" data-n="16,402"></li><li style="--v:0.2436" data-v="v2.4" data-n="15,289"></li><li style="--v:0.1787" data-v="v2.5" data-n="11,216"></li><li style="--v:0.1910" data-v="v2.6" data-n="11,988"></li><li style="--v:0.1766" data-v="v2.7" data-n="11,082"></li><li style="--v:0.2504" data-v="v2.8" data-n="15,714"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,767"></li><li style="--v:0.5507" data-v="v3.0" data-n="34,568"></li><li style="--v:0.0129" data-v="v3.1" data-n="808"></li></ol>
+<p class="fine" id="barinfo"></p>
+<dl class="nums"><div><dt data-t="stars">Звёзды</dt><dd class="odo" data-stat="stars">2,515</dd></div><div><dt data-t="forks">Форки</dt><dd class="odo" data-stat="forks">198</dd></div><div><dt data-t="rel">Выпуски</dt><dd class="odo" data-stat="releases">42</dd></div><div><dt data-t="latest">Последний</dt><dd data-stat="version">v3.1</dd></div></dl>
+<div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
+<p><a class="btn ghost" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="repo">Открыть репозиторий</a></p>
+</section>
+
+<section class="wrap start">
+<h2 data-t="starth">Заработает за минуту</h2>
+<ol><li><h3 data-t="s1h">Скачайте установщик</h3><p data-t="s1p">Возьмите <code>BatteryHub-Taskbar-Setup-<span data-stat="version">v3.1</span>.exe</code> из последнего выпуска.</p></li>
+<li><h3 data-t="s2h">Нажмите «Установить»</h3><p data-t="signed">Установщик имеет цифровую подпись. Сертификат новый, поэтому поначалу SmartScreen всё ещё может спросить: <em>Подробнее</em>, затем <em>Выполнить в любом случае</em>.</p></li>
+<li><h3 data-t="s3h">Остальное по правому клику</h3><p data-t="s3p">Устройства появятся рядом с часами. Настройки, обновления и старые версии в меню.</p></li></ol>
+</section>
+
+<section class="end" id="end">
+<div class="plug" id="plug" aria-hidden="true"><i></i><svg viewBox="0 0 24 32"><path d="M14 1 3 18h8l-2 13 12-18h-8z"/></svg></div>
+<h2 data-t="tiph">BatteryHub живёт на чаевые</h2>
+<p class="sub" data-t="tipp">Его делает небольшая команда в свободное время. Каждое новое устройство: это часы чтения протоколов и проверок.</p>
+<div class="actions"><a class="btn" id="donate" href="https://ferloom.lol/ru/donate/" data-t="plug">Подключить донат</a><a class="btn discord" href="https://discord.gg/aVp2E7a9tb" data-t="disc">Зайти в Discord</a><a class="btn ghost" href="https://github.com/ferloom" data-t="ongh">ferloom на GitHub</a></div>
+</section>
+</main>
+<footer class="foot">
+<p><strong data-t="free">BatteryHub бесплатный. Никогда не платите за него.</strong></p>
+<p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Исходный код</a><a href="https://github.com/ferloom" data-t="by">Автор: ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/ru/donate/" data-t="donate">Поддержать</a><a href="changelog.html" data-t="chh">Список изменений</a><a href="privacy.html" data-t="pvh">Конфиденциальность</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
+<p class="dim" data-t="dim">Исходный <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a>, переписанный на Rust. Названия продуктов принадлежат их владельцам.</p>
+</footer>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="../app.js?v=1d409c43"></script>
+
+</body></html>

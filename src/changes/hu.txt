@@ -1,0 +1,322 @@
+mice = Egerek
+kbd = Billentyűzetek
+head = Fejhallgatók és hangszórók
+pads = Kontrollerek
+more = és mások
+untried = Sokat közülük még nem próbáltunk ki magán az eszközön.
+unc = még nincs megerősítve
+flevel = Javított akkuszint
+fcharge = A töltés helyesen látszik
+flink = Javított felismerés és kapcsolat
+@v3.1
+Javítások arra, amit a 3.0 után jeleztetek, új eszközök és amit kértetek. Köszönjük az összes jelzést!
+A bővítmények eszközöket is támogathatnak: a BatteryHub sajátjaként mutatja őket, kártyával, előzményekkel és figyelmeztetésekkel.
+Ping, egy új hivatalos bővítmény: legfeljebb nyolc szerver pingje a tálcán.
+Lemezterhelés és lemezhőmérséklet a Components bővítményben, minden kiválasztott lemezhez.
+A terhelés és a hőmérséklet elfér egy widgetben, például 6% 44 °C.
+Új értékek 2, 5, 10 vagy 30 másodpercenként, a nyugodtabb tálcáért.
+A hőmérsékletikonok mutatják, hogy processzorról, videokártyáról vagy lemezről van szó; az egyforma ikonok számot kapnak.
+A bővítmények értékei sávként vagy szám nélküli ikonként is megjelenhetnek.
+A widgetek csak olyan szélesek, mint a tartalmuk, és simán nőnek vagy zsugorodnak.
+A bővítmények gyűrűi simán mozognak és váltanak színt.
+„Ne olvassa ezt az eszközt”: a BatteryHub békén hagyja, például ha a billentyűzet mindig felébred.
+Kiválasztható a telepítés mappája.
+Szaggatott vonal a grafikonokon ott, ahol nem volt mérés.
+Élesebb borítók a Zene bővítmény nagy kártyáin is.
+Minden lemez és minden további bővítménywidget saját sort kap a „Saját tálca” alatt.
+A bővítmények frissítéskeresésének eredménye rögtön a listában látszik, a régebbi verzióknak saját oldaluk van.
+Egy bővítmény beállításaiban lehet bővíthető és rövidíthető lista.
+Egy kész mintabővítmény egérhez, amelyből elindíthatod a sajátodat.
+Kevesebb munka másodpercenként: csak a megváltozott widget rajzolódik újra.
+A frissítő már ismeri a telepítőfájlok jövőbeli neveit.
+Több mint 400 vevő és kábel, amelyek más nyílt projektekből ismertek. A teljes lista a DEVICES.md fájlban van.
+Az áttekintő rögtön mutatja az eszközeidet; korábban akár tíz másodpercig üres maradhatott.
+A widgetek nem csúsznak oldalra és nem torlódnak egymásra az automatikusan elrejtett tálcán.
+Windows 10: a widget újra állhat bal oldalon, a Start és a keresés mellett.
+Egyes NVIDIA kártyák terhelése túl alacsony volt, a processzoré pedig most egyezik a Feladatkezelővel.
+Windows ARM-on: a telepítőnek és a programnak már nem kell a Visual C++ Runtime.
+Ha egy eszköznek nincs helye a tálcán, ikonként jelenik meg az óra mellett, és nem tűnik el.
+A több értékű bővítménybeállítások listát nyitnak meg.
+Az eltávolított eszköz nem hagy rést, és a widget teljesen eltűnik, mielőtt a többi elmozdul.
+A módosított nem hivatalos bővítmény azonnal működik, a BatteryHub újraindítása nélkül.
+A % jel elrejtése nem hagy üres helyet.
+ATK X1 Ultimate 2.0: a DPI ötször nagyobbnak látszott.
+Rövidebb jobb gombos menü: az eszközök, widgetek, bővítmények és a frissítés oldalra nyílnak.
+A weboldal mostantól batteryhub.dev, gombbal a beállításokban.
+Az animációk mindig be vannak kapcsolva; a kapcsolójuk eltűnt.
+@v3.0
+Az eddigi legnagyobb frissítés: új ablak mindenhez, widgetek bárhol, bővítmények, valamint egér- és billentyűzetbeállítások.
+Új ablak az összes eszközzel, előzményekkel és statisztikákkal, beállításokkal, rövid bemutatóval és 28 színtémával.
+30 napos akkuelőzmények 7 helyett.
+Minden eszköz külön widget: húzd a tálcán vagy az asztalra, kapcsolj össze többet, zárold vagy rejtsd el teljes képernyőnél.
+Bővítmények, amelyek külön telepíthetők, frissíthetők és eltávolíthatók.
+Components bővítmény: processzor, videokártya, memória, hőmérsékletek és hálózati sebesség a tálcán.
+Zene bővítmény: ami éppen szól, gombokkal, négy kinézettel, teljes képernyővel és kérésre dalszöveggel.
+Mikrofon bővítmény: egy kattintás némítja és visszakapcsolja.
+Saját bővítményt bármilyen nyelven írhatsz. A nem hivatalosakat a BatteryHub nem ellenőrzi, csak azt használd, amelyikben megbízol.
+Egérbeállítások: DPI, lekérdezési gyakoriság, felemelési magasság, alvás és más, amennyit az egered enged. A legtöbb modellt még nem próbáltuk ki az eszközön.
+Billentyűk és világítás a PMO Wave 75 és MCHOSE G75 PRO V2 billentyűzeteken.
+Zajszűrés, környezeti hang vagy kikapcsolva a Sony fejhallgatókhoz.
+Tesztek egérhez, billentyűzethez és gamepadhez.
+Esti töltési emlékeztető, amely megvárja a játék vagy film végét, értesítés teljes töltésnél, és újabb figyelmeztetés 10%-nál és 5%-nál.
+Késleltetés, mielőtt rámutatáskor megnyílik a kártya.
+A tétlen Bluetooth-kontrollerek 10–60 perc után lekapcsolhatók.
+Ismeretlen eszközök olvasásának próbája: kísérlet, alapból kikapcsolva.
+Vélemény küldése a Súgó menüből.
+Telepítő ARM-os Windowshoz, ilyen gépen még nincs kipróbálva.
+Az első aláírt kiadás. A tanúsítvány új, így a SmartScreen még kérdezhet.
+A 3.0 többet tud és több memóriát használ: kb. 1,5 MB bővítmények nélkül, kb. 4 MB mindhárommal.
+Egy fejhallgató ébren tarthatta a gépet.
+Az automatikus indítás megmondja, miért nem csinál semmit, ha a BatteryHub rendszergazdaként futna.
+Jobb japán fordítás, és javítva egy indításkori összeomlás és egy olvasás közbeni lefagyás.
+A widget nem remeg a Windows 10 tálcáján, amikor az óra melletti ikon villog.
+A Telefonkapcsolat szintjei a Windows minden nyelvén olvashatók.
+@v2.9
+Saját kép minden eszköz kártyája mögött.
+Új telepítés után a BatteryHub egyszer megkérdezi, települjenek-e csendben a frissítések.
+A widget menüje megnyílik a teljes képernyős játék fölött.
+A widget hiányozhatott az Intéző újraindításáig.
+A widget egyetlen monitoron való mutatása akkor is működik, ha két monitor egy kártyán van.
+A frissítés akkor is működik, ha a GitHub korlátozza a kérések számát.
+A hálózati sebesség követi az ikonok színét.
+Az új eszközök mentett alapértékei újra törölhetők.
+@v2.8
+Az eszköz megjelenítési beállításai csoportosítva vannak, és fajtánként megadhatók alapértékek az új eszközökhöz.
+Simább szélek a kártyán.
+A kattintással megnyitott kártya bezárul, amikor a tálca elrejtőzik.
+@v2.7
+A videokártya kártyája mutatja a videomemóriát: használt, szabad és összes.
+A Logitech G522, PRO X 2 és A20 X rossz szintet mutathatott, amíg futott a G HUB.
+@v2.6
+A hálózati sebesség kevesebb helyet foglal: feltöltés a letöltés fölött.
+A hálózat kártyája az utolsó öt perc forgalmát mutatja, a menüje pedig sebességtesztet nyit a böngészőben.
+Az alvó vagy leválasztott eszköz halványan, utolsó szintjével maradhat 1 órától 7 napig.
+Csak a mutató alatti eszköz van kiemelve.
+A szkriptekhez adott JSON megmondja, mikor mérték az egyes szinteket.
+A widget néha nem jelent meg a Windowsba való bejelentkezés után.
+Az előzmények túlélik az indításkor zárolt fájlt, a mentett monitor akkor is érvényes, ha fő monitor lesz, és több telepítőhiba javítva.
+@v2.5
+Hálózati sebesség egy sorban, állandó szélességgel, hogy a widget ne ugráljon, és irányonként külön görbe a kártyán.
+A grafikonok lépcsők helyett sima görbék.
+A Logitech egerek DPI-értéke a kártyán.
+A processzor hőmérséklete újraindítás után eltűnt.
+A videokártya hőmérséklete AMD kártyákon is működik.
+Teli tálcán a widget előbb megnézi, elférnek-e a gyűrűk, és a helyhiányról csak egyszer szól.
+A widget menüjéből csak bal gombbal lehet választani.
+Az áttekintő gombjai egy vonalban vannak, és elfér rajtuk a nevük.
+Két egyforma Xbox-kontroller kettőként látszik.
+Az előzmények megmaradnak az óra visszaállításakor, és a telepítő ellenőrzi a saját verzióját.
+@v2.4
+Processzor-hőmérséklet asztali gépeken. Aláírt illesztőprogram és egyszeri engedélyed kell hozzá; mindkettő eltávolítható.
+Eldöntheted, látszik-e a hőmérséklet a gyűrűje mellett, és milyen értéktől legyen piros.
+Hálózati sebesség a widgetben, alapból kikapcsolva.
+Feliratok az azonos fajtájú eszközökhöz, hogy két egér megkülönböztethető legyen.
+Hang 20%-nál és 10%-nál, saját fájlból is.
+Akkusáv, valamint kapcsoló és méret a százalékhoz.
+Az olvasás szünetelhet, amíg egy játék teljes képernyőn van.
+Sokkal kevesebb memória és processzoridő, mert a videokártya hőmérsékletét már maga a Windows adja.
+Gyűrűs stílusban minden fülhallgató-elrendezés olyan, mint a neve, és a hőmérsékletgyűrűk nem takarják a feliratukat.
+Az eltávolítás nem hagy nyitva konzolablakot.
+@v2.3.1
+Gyűrűs stílusban a hőmérséklet saját gyűrűt kap a terhelésé mellett.
+A processzor hőmérséklete egyes gépeken mindig 17 °C volt. A soha nem változó érzékelőt már nem használjuk.
+@v2.3
+Razer egerek: a DPI-fokozatok a kártyán. Kattintás vált, jobb gomb módosítja az értéket.
+A processzor és az NVIDIA kártyák hőmérséklete, °C-ban vagy °F-ben.
+Bengáli, így már 22 nyelv van.
+A leválasztott eszközök jelölve vannak az áttekintőben.
+Gyűrűs stílus: a saját ikon már nem színes négyzeten áll.
+A diagnosztikai jelentés akkor is elkészül, ha egy eszköz nem válaszol.
+Az AULA és MCHOSE billentyűzetek elalhatnak, amíg senki sem használja a gépet.
+Windows 10: a widget a „Hírek és érdeklődési körök” bal oldalán áll, nem rajta.
+A Telefonkapcsolat szintjei, valamint az eszközök törlése, mellőzése és összekapcsolása megbízhatóbb.
+@v2.2
+BlueCasteren át csatlakozó fejhallgatók.
+A kártya mutatja, milyen régi egy érték.
+Minden eszköz JSON-adatai szkripteknek és más programoknak.
+Más monitorokon a widgetek nem mozdulnak, amíg a tálca rejtve van.
+A hosszabb fordítások elférnek az eszköz adatainál.
+A diagnosztikai eszköz ablaka elöl nyílik meg, nem hátul.
+1 MB alatti memória a Feladatkezelőben, mert a BatteryHub visszaadja, amire nincs szüksége.
+A videokártya terhelését maga a Windows adja, ez memóriát és processzort takarít meg.
+A BatteryHub által olvasott Bluetooth-fejhallgatókat percenként helyett 5 percenként kérdezzük.
+A nem válaszoló Razer Barracuda X (2022) ritkábban kap kérdést, ezért akár 5 perc múlva jelenik meg.
+@v2.1.1
+Beállítás a PlayStation-kontrollerek Bluetoothon mért szintjéhez. Egyes játékok ekkor ki- és bekapcsolásig nem veszik figyelembe a kontrollert.
+Figyelmeztetés különböző fajtájú eszközök összekapcsolása előtt.
+A jobb gombos menü üres volt, ha az óra melletti ikonból nyílt.
+A PlayStation-kontrollerek Bluetoothon már nem állnak le egyes játékokban.
+Az elrejtett tálca újra előjöhet azon a szélen, ahol a widget áll.
+Az összekapcsolt kapcsolatok szétválasztása visszahozza korábbi beállításaikat és előzményeiket.
+A PlayStation-kontrollerek Bluetoothon ? jelet mutatnak, hacsak ez a beállítás, a Steam vagy egy játék át nem állította őket.
+@v2.1
+A telefonod akkuszintje a Microsoft Telefonkapcsolatból.
+Fülhallgató-elrendezések: bal és jobb külön, sávokkal, két sorban vagy egy százalékként.
+Zöld, sárga vagy piros szintek.
+Szürke kártya, ha azt szeretnéd.
+Akár 8 hely az óra melletti területen.
+A telepítő és a többi menü mind a 22 nyelven elérhető.
+A tálcát sokkal ritkábban nézzük, az animációk sokkal olcsóbbak, a memória 1–1,5 MB körül van.
+Kevés helynél a widget vég nélkül válthatott két stílus között, és egy teljes processzormagot elfoglalhatott.
+A widget az időjárás és más programok widgetjei bal oldalán áll, és nem rejtőzik el.
+Az óra melletti ikonok csak kb. 15 másodperc helyhiány után váltják fel a widgetet.
+A processzort, videokártyát és memóriát mutató widget a tálcával együtt tűnik el és jön vissza.
+A szétválasztott kapcsolatok újra összekapcsolhatók.
+Az előzmények helyesek maradnak az óra visszaállításakor vagy két mentés ütközésekor.
+Biztonságosabb frissítésletöltés.
+A kontrollerek hamis 100%-os értékeit figyelmen kívül hagyjuk.
+@v2.0
+Processzor, videokártya és memória a tálcán, az utolsó öt perc kártyájával.
+Akkuriasztás eszközönként: saját szint, kontrollereknél rezgés.
+Egy eszköz a tálcán maradhat leválasztás után.
+Minden monitornak lehet saját widgetje, saját stílussal és eszközökkel.
+A szintek csúsznak, a gyűrűk nőnek és zsugorodnak, a stílusok animációval váltanak.
+Ikonok a jobb gombos menü többi részéhez.
+A widget állhat az óra melletti területen.
+Az eszköztámogatást kérő ablak le van fordítva.
+Helyhiánynál a widget előbb gyűrűkre vált, és csak akkor ikonokra az óra mellett, ha azok sem férnek el.
+A widget a második monitoron nem marad láthatatlan, amíg az egér fölé nem ér.
+Más programok ikonjai nem okoznak hamis „nincs hely” jelzést.
+StartAllBack: a szélső eszköz már nincs levágva.
+Tömör elrendezés: a szintek egy vonalban állnak.
+A kártya követi a tálca színét.
+Egy kikapcsolt kapcsolat összekapcsolható egy másikkal.
+@v1.9.2
+Gyűrűs stílus: az ismeretlen szint „?” jelet mutat, és nem 0%-nak látszik.
+A kattintással kitűzött kártya az eszközénél marad.
+Az összekapcsolt kapcsolatok nem felejtődnek el, és a kikapcsolt nem veszi át a mutatott helyét.
+A saját ikonok a kép alakjában ragyognak, és a be nem töltött fájl újra kiválasztható.
+Az „Eszköz törlése” nem tűnik el keskeny ablakban.
+@v1.9.1
+Román nyelv, román Windowson magától kiválasztva.
+A BatteryHub egyszer felajánlja két azonos nevű kapcsolat összekapcsolását.
+Szétválasztáskor az értékeket megtartó eszköznél maradsz, és a lista azonnal frissül.
+Kártya kattintásra: a rámutatás újra működik, és te döntöd el, hogyan zárul be a kártya.
+Nincs több hamis „nincs elég hely” két monitornál, vagy amikor a Windows mikrofon-, hely- vagy kameraikont mutat.
+@v1.9
+A widget minden monitorhoz a megfelelő méretben és irányban rajzolódik.
+Minden tálcának lehet saját helye, magassága és eszközsorrendje.
+A widget állhat az ikonok előtt, vagy ahová az egérrel húzod.
+Gyűrűs stílus, töltési animáció, ragyogó ikon és zárolt helyek.
+Saját ikon minden eszközhöz, képfájlból.
+Kis ikonok mutatják, hogyan csatlakozik az eszköz: Wi-Fi, Bluetooth vagy USB.
+Gyűrűs stílusban töltéskor zöld villám kap helyet a gyűrűben.
+A kártya kattintásra is megnyílhat.
+Egy eszköz két kapcsolata összekapcsolható, közös előzményekkel és szinttel.
+A nem támogatott eszközök listája megmondja, miért nem olvashatók.
+Telefonok: a „töltés” véget ér, ha a szint 10 percig változatlan.
+Az eszközkérések mostantól a Discord fórumára kerülnek.
+A nem válaszoló Logitech G435 15 percig nyugton marad, hogy elalhasson.
+A widget StartAllBackkel a második tálcán is látszik, és az óra melletti rövid változások nem mozdítják el.
+A widget nem tűnik el, amíg nyitva a menüje.
+@v1.8
+A BatteryHub ingyenes, és az is marad. Ha fizettél érte, kérd vissza a pénzed az eladótól.
+Rámutatáskor kártya, rövid tipp vagy semmi választható; a grafikon és a hátralévő idő kikapcsolható.
+A „Csak akku” csupán a szintet mutatja, és semmit sem jegyez fel az eszközről.
+A nem csatlakozó eszközök törölhetők az áttekintőben.
+Telefonok Bluetoothon, kísérletként. iPhone 16-on kipróbálva.
+Az ezt nem jelző telefonoknál az emelkedő szint töltésnek számíthat.
+A widget állhat bal oldalon, az ikonok mellett vagy jobb oldalon.
+Teli tálcán a widget elrejtőzik, vagy a szintek az óra melletti ikonokba kerülnek, amíg lesz hely.
+Tömör elrendezés: ikonok a százalékok fölött.
+Működik a Stardock Start11-gyel.
+Az óra melletti ikon elrejtőzhet, ha nincs csatlakozó eszköz.
+Rövidebb jobb gombos menü, a Súgóban frissítésekkel, régebbi verziókkal és hivatkozásokkal.
+A widget szélesedés után nem tűnik el akár egy percre.
+A frissítések csak a BatteryHub saját GitHub-oldaláról jönnek.
+@v1.7.6
+A Logi Bolt vevőn alvó billentyűzet vagy egér a listában marad.
+Szín minden eszköz ikonjához: a tálcáé, a márkáé vagy a sajátod.
+Mindkét fülhallgató a jobb gombos menüben, külön-külön pirosodva.
+A jobb gombos menü elrejtett tálcán StartAllBackkel is nyitva marad.
+@v1.7.5
+A számok a nyelved szerint jelennek meg.
+A menü a kattintott widgethez tartozik, így elrejtett tálcán is nyitva marad.
+A hátralévő idő töltés után már nem túl hosszú.
+@v1.7.4
+A widget nem tűnik el egy másik monitoron keret nélküli ablak, például a Wallpaper Engine mögött.
+@v1.7.3
+Az áttekintő a menü tetején van, és minden előzménnyel rendelkező eszközt felsorol, a nem csatlakozókat is.
+Mindkét fülhallgató szintje a tálcán és a kártyán, AirPodsnál a toké is.
+A widget függőleges és elrejtett tálcán és más monitorokén is működik.
+A kártya alacsony szintnél piros lesz, és simább a váltás az eszközök között.
+@v1.7.2
+A vevők neve és a kijelző oldala le van fordítva.
+@v1.7.1
+Az eszközök beugranak a tálcára és kiugranak onnan, a többi helyet ad nekik.
+Jobb brazíliai portugál fordítás.
+@v1.7
+21 nyelv, a Windows nyelve szerint választva.
+Húzd az eszközöket a tálcán olyan sorrendbe, amilyet szeretnél.
+Eszköz elrejtése a tálcáról.
+A fülhallgatóknak saját ikonjuk van, és mindkettőnek külön grafikonja a kártyán.
+Megújult áttekintő, és óránkénti előrejelzés a kártya grafikonján.
+A 7 napja nem látott eszközöket elfelejtjük, és az idők az időzónádat követik.
+@v1.6.1
+Az 1 vagy 5 percenkénti frissítés újra működik.
+@v1.6
+Új telepítő: telepíts, frissíts, térj vissza régebbi verzióra vagy távolítsd el, a beállítások és előzmények megtartásával.
+Áttekintő minden eszközhöz: 7 napos grafikon, töltések, akkuidő és hátralévő idő.
+Az előzmények 7 napig megmaradnak, újraindítás után is.
+Adj saját nevet egy eszköznek, és kapj értesítést 5%-nál.
+Bal vagy jobb oldali tálcával is működik.
+A kártyának kb. tizedannyi processzoridő kell.
+Egy frissítés csak akkor települ, ha egyezik az ellenőrző összege.
+@v1.5
+A Logitech vevők G HUB nélkül működnek.
+Más monitorokon a widget közvetlenül az óra mellett áll.
+A szintek lehetnek ikonok az óra mellett.
+Kártya rámutatáskor, a szinttel és az utolsó 24 óra grafikonjával.
+A widget helyet ad más programok widgetjeinek a tálcán.
+Csak egy példány futhat, és még kevesebb memória kell neki.
+@v1.4.1
+A legújabb eszközökkel készült. A működésben semmi sem változik.
+@v1.4
+A frissítések csendben, a háttérben települhetnek.
+@v1.3.3
+Diagnosztikai eszköz, amely rögzíti, mit küld egy eszköz, az eszközkérésekhez.
+@v1.3.1
+Az eszközkérések helyesen adják meg a verziót.
+@v1.3
+Új fekete-fehér ikon.
+A widget finomabb lépésekben mozog a tálcán, és fel vagy le is.
+A BatteryHub szerepel a Windows telepített alkalmazásai között, és onnan eltávolítható.
+Tiszta Windowson is elindul, semmi mást nem kell telepíteni.
+Az automatikus frissítéskeresés 20 helyett 2 másodperccel az indulás után fut.
+@v1.2.2
+Frissítés után a BatteryHub egyszer megmondja, melyik verziód volt és melyik van most.
+A widget nem villan fel a fő tálcán, ha másik monitorra való.
+@v1.2.1
+Válaszd ki, melyik monitoron legyen a widget.
+A widget távolabb is állhat az órától, hogy másoknak is legyen hely.
+Háttér a szöveg mögött, átlátszó tálcákhoz.
+@v1.2
+Kérj támogatást egy eszközhöz a menüből. A kérést te küldöd el; az alkalmazás semmit sem küld.
+A Windowszal való indulás a menüben ki- és bekapcsolható.
+A BatteryHub induláskor kereshet frissítést.
+Rövidebb tipp.
+@v1.1
+Frissítés keresése a menüből. A letöltött fájlt telepítés előtt ellenőrizzük.
+Kb. 0,2 MB memória tétlenül, 1,1 MB helyett.
+A telepítő megköszöni, és 5 másodperc után magától bezárul.
+@v1.0.1.1
+Az Intéző újraindítása után két widget lehetett egymáson.
+Nem villannak fel ikonok az óra mellett, amíg a tálca készülődik.
+A telepítő érti a négyrészes verziószámokat.
+@v1.0.1
+Ha a widget nem helyezhető el, a BatteryHub eszközönként egy ikont mutat az óra mellett.
+Automatikus tesztek ellenőrzik az eszközök olvasását minden változtatásnál.
+Ha kihúzol egy vevőt vagy kábelt, az eszköze azonnal eltűnik.
+A Bluetooth-eszközök azonnal megjelennek és eltűnnek, ahogy csatlakoznak és leválnak.
+Az olvasás közbeni eszközváltás nem vész el.
+A vevőn lévő fejhallgatók és egerek bekapcsolás után kb. 10 másodpercen belül megjelennek.
+Az AirPods csak akkor látszik, amikor ehhez a géphez csatlakozik.
+A widget helyesen rajzolódik teljes képernyő, témaváltás és az Intéző újraindítása után.
+@v1.0
+Az első verzió.
+Ikon és százalék a tálcán minden eszközhöz, rámutatáskor a neve és a töltöttségi állapota.
+Jobb gombos menü eszközönkénti figyelmeztetési szinttel és a frissítés gyakoriságával.
+Zöld villám töltéskor, kék 100%-nál, piros számok alacsony szintnél.
+Parancsikonok, és indulás a Windowszal, ha szeretnéd.
+Sokkal könnyebb, mint az eredeti program, amelyen alapul.
+A menü és a tipp követi a világos vagy sötét tálcát.

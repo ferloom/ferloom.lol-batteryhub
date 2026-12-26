@@ -1,7 +1,56 @@
 // The search for a device by its VID:PID. Run by build.py.
+import vm from 'node:vm';
 import fs from 'fs';
 import assert from 'assert';
+import {execFileSync} from 'node:child_process';
 const has = eval(fs.readFileSync('app.js', 'utf8').match(/const has = (\(text, w\) => \{[\s\S]*?\n  \});/)[1]);
 const entry = 'dongles 0ecb:2125 / 213b / 2127 and their cables 2126 / 219b: read-only. nova (3537:100f, 1040), 1532:0a58';
 for (const id of ['0ecb:2125', '0ecb:213b', '0ecb:219b', '3537:1040', '1532:0a58', 'nova']) assert(has(entry, id), id);
 for (const id of ['0ecb:9999', '0ecb:0a58', '1234:213b']) assert(!has(entry, id), id);
+
+// Every page: one title, h1, description and canonical; no text left unfilled; every link and file leads somewhere; the languages name each other.
+const dirs = ['', ...fs.readdirSync('.').filter(d => /^[a-z]{2}(-[a-z]{2})?$/.test(d)).map(d => d + '/')], seen = new Set();
+assert.equal(dirs.length, 23);
+for (const d of dirs) for (const f of fs.readdirSync('./' + d).filter(f => f.endsWith('.html'))) {
+  const h = fs.readFileSync(d + f, 'utf8'), one = r => { const m = [...h.matchAll(r)]; assert.equal(m.length, 1, `${d + f}: ${m.length} x ${r}`); return m[0][1]; };
+  const url = one(/<link rel="canonical" href="([^"]+)"/g); one(/<title>([^<]{15,})<\/title>/g); one(/<meta name="description" content="([^"]{20,})"/g); one(/<h1[^>]*>([\s\S]+?)<\/h1>/g);
+  assert(!seen.has(url), url); seen.add(url);
+  assert(!/\{\{|data-t="\w+"><\/(?!i>)/.test(h), d + f + ' has an empty text');
+  for (const [, u] of h.matchAll(/ (?:href|src|poster|data-src)="(?!https?:|#)([^"?#]+)/g)) assert(fs.existsSync(d + u), `${d + f} -> ${u}`);
+  const alt = [...h.matchAll(/hreflang="[\w-]+" href="(https[^"]+)"/g)].map(m => m[1]);
+  assert(/^(index|devices-list|privacy|changelog)/.test(f) ? alt.length === 24 && alt.includes(url) : !alt.length, d + f);
+  assert.equal([...h.matchAll(/ data-offer="[^"|]+\|[^"|]+\|[^"|]+"/g)].length, 23, d + f); // the question about the language is on every page
+  for (const [, j] of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(j);
+}
+const map = fs.readFileSync('sitemap.xml', 'utf8');
+assert.deepEqual([...map.matchAll(/<loc>([^<]+)/g)].map(m => m[1]).sort(), [...seen].sort());
+
+// The change log: every release once, the newest open, every group with something in it.
+const log = fs.readFileSync('changelog.html', 'utf8'), versions = [...log.matchAll(/<details class="dev ver[^>]* id="(v[\d.]+)"/g)].map(m => m[1]);
+assert(versions.length >= 42 && new Set(versions).size === versions.length && versions.at(-1) === 'v1.0', versions.join());
+assert.equal([...log.matchAll(/<details class="dev ver[^>]* open>/g)].length, 1); assert(log.includes(`id="${versions[0]}" open`)); assert(!/<ul><\/ul>|<div class="log"><p class="src">/.test(log));
+
+// Every old address under ferloom.lol/batteryhub leads in one step to the page's own address on the new domain.
+const rules = [...fs.readFileSync('server/ferloomlol.conf', 'utf8').matchAll(/rewrite "(.+?)" (\S+) permanent;/g)].map(m => [new RegExp(m[1]), m[2]]);
+const moved = p => { const [r, to] = rules.find(([r]) => r.test(p)); return p.replace(r, to); }, home = 'https://batteryhub.dev/';
+assert.equal(rules.length, 4); assert(seen.has(home));
+for (const u of seen) for (const old of [u, u.endsWith('/') ? u + 'index.html' : u + '.html', ...(u !== home && u.endsWith('/') ? [u.slice(0, -1)] : [])]) assert.equal(moved('/batteryhub/' + old.slice(home.length)), u);
+assert.equal(moved('/batteryhub/vid/card-mouse.mp4'), home + 'vid/card-mouse.mp4');
+
+// ferloom.lol: every page has its own address and names the others, and every link inside leads somewhere.
+const own = new Set();
+for (const d of dirs) for (const p of ['', 'gear/', 'donate/', 'privacy/']) {
+  const f = 'root/' + d + p + 'index.html', h = fs.readFileSync(f, 'utf8'), url = 'https://ferloom.lol/' + d + p;
+  assert(h.includes(`<link rel="canonical" href="${url}">`), f); own.add(url); assert(!/\{\{[A-Z]|data-t="\w+"><\/(?!i>)/.test(h), f + ' has an empty text');
+  new vm.Script([...h.matchAll(/<script>(.*?)<\/script>/gs)].map(m => m[1]).join('\n'), {filename: f}); // a syntax error or a name declared twice stops a whole page
+  assert.equal([...h.matchAll(/<title>[^<]{5,}<\/title>/g)].length, 1, f); assert.equal([...h.matchAll(/ aria-current=true/g)].length, 1, f); assert.equal([...h.matchAll(/ data-offer="/g)].length, 23, f);
+  assert(h.includes('href="https://tryfresh.fun/">Fresh11<'), f);
+  if (p === 'donate/') assert(h.includes(`class="row hub" href="https://batteryhub.dev/${d}"`), f); if (p !== 'privacy/') assert(h.includes(`href="/${d}privacy/"`), f);
+  const alt = [...h.matchAll(/<link rel="alternate" hreflang="[\w-]+" href="([^"]+)"/g)].map(m => m[1]); assert(alt.length === 24 && alt.includes(url), f);
+  for (const [, u] of h.matchAll(/ (?:href|src|poster)="(?!https?:|#)([^"?]+)/g)) { assert(u[0] === '/', f + ' ' + u); assert(fs.existsSync('root' + u + (u.endsWith('/') ? 'index.html' : '')), f + ' -> ' + u); }
+  for (const [, u] of h.matchAll(/ href="(https:\/\/batteryhub\.dev\/[^"]*)"/g)) assert(seen.has(u), f + ' -> ' + u);
+}
+assert(fs.readFileSync('fresh/index.html', 'utf8').includes('Coming soon'));
+assert.deepEqual([...fs.readFileSync('root/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)/g)].map(m => m[1]).sort(), [...own].sort());
+execFileSync(process.execPath, ['--check', 'root/gear/3d.js']); // the models: syntax, and the pictures shown without WebGL
+for (const [, u] of fs.readFileSync('root/gear/index.html', 'utf8').matchAll(/data-still="([^"]+)/g)) assert(fs.statSync('root' + u).size, u);

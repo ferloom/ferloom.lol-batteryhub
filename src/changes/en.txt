@@ -1,0 +1,552 @@
+# The change log in plain words. "- " is a sentence every language translates, in the same order ("~" starts who and which issue).
+# "= " is made of names and the {words} at the top, so it is written only here.
+mice = Mice
+kbd = Keyboards
+head = Headsets and speakers
+pads = Controllers
+more = and more
+untried = Many of these have not been tried on the device itself yet.
+unc = not confirmed yet
+flevel = Battery level corrected
+fcharge = Charging shown correctly
+flink = Detection and connection fixed
+@v3.1
+p Fixes for what you reported after 3.0, new devices and things you asked for. Thank you for all the reports!
+[new]
+- Add-ons can support devices: BatteryHub shows them like its own, with a card, history and warnings.
+- Ping, a new official add-on: the ping of up to eight servers on the taskbar. ~ KimberlyWay
+- Disk load and disk temperature in the Components add-on, for every disk you pick. ~ #1307
+- Load and temperature can share one widget, for example 6% 44 °C. ~ #1367
+- New readings every 2, 5, 10 or 30 seconds, for a calmer taskbar. ~ #1095
+- Temperature icons show whether it is the processor, the graphics card or a disk; equal icons get a number.
+- Add-on readings can also be a bar, or an icon without a number.
+- Widgets are only as wide as what they show, and grow and shrink smoothly.
+- The rings of add-ons move and change colour smoothly.
+- "Don't read this device" makes BatteryHub leave a device alone, for example a keyboard that wakes up every time. ~ #1151
+- You can choose the folder to install to. ~ #1291
+- A dashed line in the charts where nothing was measured.
+- Sharper covers on the large cards of the Music add-on too.
+- Every disk and every other add-on widget has its own row under "My taskbar".
+- The result of an add-on update check is shown right in the list, and older versions have their own page.
+- The settings of an add-on can hold a list you add to and remove from.
+- A finished example add-on for a mouse, to start your own from.
+- Less work every second: only a widget that changed is drawn again.
+- The updater already knows the future names of the setup files.
+= DPI: MCHOSE A7 Pro ~ lilinng-163, #1267
+[hw]
+= {untried}
+= {mice}: VGN Dragonfly F1 V2 Pro+ (#1237), HECATE G3M Pro (#1079), MpandaMouse, EWEADN Z7 (#548) and G2 SE, GAMEBOOSTER GB-WM18W, OMW950 (#1232), Attack Shark X2 Pro, AULA SC580 EVO, Fantech KANATA WG9RD (#496), FURYCUBE G11, Rapoo VT3 Max Master V2 (#1372) + 43 Rapoo VT, AJAZZ AJ179 / AJ159 NearLink, RAWM Leviathan V4, ZONE 51 Sage Pro, HS6209 32C2:0018 (LinineTy, #1364), VK M5 EVO (#1361)
+= {kbd}: VK87 Max V2 (#1035), CHERRY MX 2.0S (#1271), ILOVBEE B98 (#1205), DAREU 260D:0037 (#1257), ASUS TX75 Analog (2233329-cyber, #1369), ROG Strix Morph 96 (#1284)
+= {head}: VGN Siren V2 (#1366), iKF-V11 Pro, V11 Pro 2.0, V11 Turbo, King G (#1039), XIBERIA K03S (#1292), TAIDU THS326 (#1233), ZhuAudio ZG4 / DaiLing G3 (#516), Razer Nari Ultimate (#463), JBL Tour Pro 3, Razer BlackShark V3 X for Xbox
+= {pads}: BEITONG KP40B2 (#1227), Razer Wolverine V3 Pro
+- More than 400 receivers and cables known from other open projects. The whole list is in DEVICES.md.
+[fix]
+- The dashboard shows your devices at once; it could stay empty for up to ten seconds.
+- Widgets no longer slide sideways or pile up on a taskbar that hides automatically. ~ #1365
+- Windows 10: a widget can stand on the left again, beside Start and search.
+- Graphics card load was far too low on some NVIDIA cards, and processor load now matches Task Manager. ~ #1362, #1192
+- Windows on ARM: the setup and the program no longer need the Visual C++ Runtime.
+- A device with no room on the taskbar shows as an icon beside the clock instead of vanishing.
+- Add-on settings with several values open a list.
+- A removed device leaves no gap, and a widget disappears fully before the others move.
+- A changed unofficial add-on works at once, without restarting BatteryHub.
+- Hiding the % sign no longer leaves a gap. ~ #1255
+- ATK X1 Ultimate 2.0: the DPI was shown five times too high. ~ gjhwssg, #1323
+= {flevel}: HyperX Cloud Stinger Core Wireless, Machenike L8 Pro, Rapoo VT (#1371), Yealink BH72 (erjep11, #1286, {unc})
+= {fcharge}: AJAZZ AK966 (Stormeni, #451), ARDOR GAMING Fury V2 (#1302), HyperX Cloud III S Wireless (#1316, {unc})
+= {flink}: MCHOSE V9 Turbo+ (#1305), ROG Strix Scope RX TKL Wireless Deluxe (#1275), SCYROX V12M Ultra (iDea-u, #1045), Pulsar X2 V3 / X2H v3, EWEADN 8K, Logitech G435 (#1368, {unc}), HyperX Pulsefire Haste 2 Mini ({unc})
+[chg]
+- A shorter right-click menu: devices, widgets, add-ons and refresh open to the side.
+- The website is now batteryhub.dev, with a button in the settings.
+- Animations are always on; their switch is gone.
+@v3.0
+p The biggest update so far: a new window for everything, widgets you can put anywhere, add-ons, and settings for your mouse and keyboard.
+[new]
+- A new window with all devices, their history and statistics, the settings, a quick tour and 28 colour themes.
+- Battery history for 30 days instead of 7.
+- Every device is a widget of its own: drag it along the taskbar or onto the desktop, join several, lock them or hide them in full screen.
+- Add-ons, each installed, updated and removed on its own.
+- Components add-on: processor, graphics card, memory, temperatures and network speed on the taskbar.
+- Music add-on: what is playing, with buttons, four looks, a full-screen view and lyrics if you want them.
+- Microphone add-on: one click mutes and unmutes it.
+- You can write your own add-on in any language. Unofficial ones are not checked by BatteryHub, so use only those you trust.
+- Mouse settings: DPI, polling rate, lift-off distance, sleep and more, as far as your mouse allows. Most models have not been tried on the device yet.
+- Key mapping and lighting for the PMO Wave 75 and MCHOSE G75 PRO V2 keyboards.
+- Noise cancelling, ambient sound or off for Sony headphones.
+- Tests for a mouse, a keyboard and a gamepad.
+- An evening charging reminder that waits for your game or film to end, a notice at full charge, and warnings again at 10% and 5%.
+- A delay before the card opens on hover. ~ GooDAnDReaDY, #1276
+- Idle Bluetooth controllers can be disconnected after 10 to 60 minutes.
+- Try to read unknown devices: an experiment, off by default.
+- Send feedback from the Help menu.
+- A setup for Windows on ARM, not tested on such a computer yet.
+- The first signed release. The certificate is new, so SmartScreen may still ask.
+- 3.0 does more, so it uses more memory: about 1.5 MB without add-ons and about 4 MB with all three.
+[hw]
+= {untried}
+= {mice}: Havit Houyi M4 Pro X (gleisongdb, #1230), Attack Shark G3 Pro (serge-create, #1320), AUSDOM (wuxingx, #1328), QwertyKey QKM1 (SergiuDavid, #1337), AQIRYS Polaris, Genesis Zircon 880 Pro (nynja13, #1290), Rapoo VT3S Max (GooDAnDReaDY, #1289), SCYROX V12M Ultra, Thunderobot ML903, Philips Evnia SPK9418, Ninjutso Sora V2 8K, Glorious Series One PRO, Model I 2 Wireless, {more}
+= {kbd}: WEIKAV NUT108 (hotterinc, #1281), Redragon K673 PRO (mmaatteusz, #1282), IQUNIX F97 (gjhwssg, #1322), MCHOSE K99 (acyzh233, #1243), ROG Strix Morph 96 (GooDAnDReaDY, #1285), Strix Scope RX TKL, ATK Z87, CHERRY MX 8.2 TMR, {more}
+= {head}: OPPO / OnePlus / realme (Zhaoyi-ya, #1280), Turtle Beach Stealth Pro II (fadeinflames, #1218; GooDAnDReaDY, #1278, #1283), IO Graphite 2 Pro (Srenko, #1266), Logitech G PRO X 3, JBL Quantum 520 / 650 / 850 / 950, ROG Delta S Wireless, Dark Project HS5 V2, MCHOSE R9, {more}
+= {pads}: Lenovo Legion Go (josete734, #1274), Flydigi Apex 4, 8BitDo Pro 3, GameSir Cyclone 3, G7 Pro, ZD Ultimate Legend, {more}
+[fix]
+- A headset could keep the PC awake. ~ GooDAnDReaDY, #1277
+- Autostart says why it does nothing when BatteryHub is set to run as administrator. ~ stavrosgiannis, #1217
+- Better Japanese, and fixes for a crash at start and a hang while reading. ~ syumari, #1210
+- The widget no longer jitters on the Windows 10 taskbar when a tray icon blinks. ~ #1223
+- Phone Link levels are read in any Windows language.
+= {flevel}: AULA SC580SE (Junhao43, #1351), XIBERIA K06S (Lbt777, #1332), SteelSeries (#1303), Razer (#1310, regueiroangel), Rainy 75 V2 (008wudi, #1246)
+= {flink}: WLMOUSE Beast X 4K (lishuoxyz, #1252), Razer BlackShark V3 (Planetes1mal, #1202), YUNZII, Qwertykeys NEO (karanshukla, #1242)
+@v2.9
+[new]
+- A picture of your own behind each device's hover card.
+- After a new installation BatteryHub asks once whether updates should install silently.
+[hw]
+= {untried}
+= {mice}: Rapoo MT760 (Randsome-Arisa, #1196), VT9 Pro V2 (#1174), Akko 8K, EWEADN S9 Ultra V2 (Planetes1mal, #1187), DELL MS420DS (another-le, #1189), Rapoo VT0 Air MAX ({unc})
+= {kbd}: ASUS ROG Claymore II (#1175), Strix Scope NX Wireless Deluxe, Azoth Extreme Edition 20
+[fix]
+- The widget's menu opens over a full-screen game.
+- The widget could stay missing until Explorer was restarted. ~ #1155
+- Showing the widget on one monitor only works when two monitors share one adapter. ~ #1168
+- Updates still work when GitHub limits the number of requests. ~ MonsterXia, #1181
+- The network speed follows the icon colour. ~ zhixia11, #1184, #1157
+- Saved defaults for new devices can be removed again.
+@v2.8
+[new]
+- The display options of a device are grouped, and you can set defaults for new devices of each kind. ~ MengQingSSSS, #1145, #1065
+- Smoother edges on the hover card. ~ MonsterXia, #1164
+[hw]
+= {untried}
+= {mice}: DAREU A950GM (tanoqirue, #1158), AJAZZ AJ199 4K (#1154, {unc}), Lofree Hypace (#1169, {unc})
+[fix]
+- A card opened by a click closes when the taskbar hides. ~ MengQingSSSS, #1145
+= {flevel}: Sony WH-1000XM5 (#1160)
+@v2.7
+[new]
+- The graphics card's card shows its video memory: used, available and total. ~ GooDAnDReaDY, #1153
+[hw]
+= {untried}
+= {mice}: Keychron M3 4K, VAXEE NP-01S V3, LAMZU Orbital 8K, Crystal V2 8K (#1081, #1150), MCHOSE A5 Ultra (#1135), ATK 8K dongle-M1 (#1149), Teevo Terra Pro (#1144), Rapoo VT3 Pro V2 (AustinAatrox, #1146), GravaStar Mercury M1 Pro, Stellar, ARDOR GAMING Alpha, VXE R1 SE+ 1K (#1134), ATK Phantom Ultimate ({unc})
+= {kbd}: GANSS GS3104T-PRO (#968), SXS-W910 (#1140)
+= {pads}: Flydigi Direwolf 4 (wsersigma228, #1147), GameSir Nova Vision (stranded-ER, #1142)
+= {head}: Sony WF-1000XM5 (wsersigma228, #1148)
+[fix]
+- Logitech G522, PRO X 2 and A20 X could show a wrong level while G HUB was running. ~ golxs
+= {flevel}: ARDOR GAMING Fury V2 (#792)
+@v2.6
+[new]
+- Network speed takes less room: upload above download. ~ zhixia11, #1125
+- The network card shows the traffic of the last five minutes, and its menu opens a speed test in the browser. ~ GooDAnDReaDY, #1119
+- A sleeping or disconnected device can stay, dimmed, with its last level for 1 hour to 7 days. ~ huantuoshen-prog, #1131
+- Only the device under the pointer is highlighted. ~ IvaMeg, #1108
+- The JSON output for scripts says when each level was measured. ~ Denofix, #1113
+[hw]
+= {untried}
+= {mice}: LAMZU Aurora 8K (fadeinflames, #1103), AULA SC580 / EWEADN S9 (#1077), SC580SE (#1124), CHERRY XTRFY M50 Wireless (#1044), LEOBOG GM5 SE (fadeinflames, #1042), Rapoo VT9 Pro 4K (#11)
+= {kbd}: WOBKEY Rainy75 V2 (#1126), MADLIONS MAD G (hrdcoreee, #1122), SteelSeries Apex Pro Mini Wireless (#146)
+= {pads}: BIGBIG WON / Black Shark (2965972825a-dotcom, #1109), GameSir G7 Pro 8K
+= {head}: Razer Barracuda 2.4
+[fix]
+- The widget sometimes did not appear after signing in to Windows. ~ #1107
+- Battery history survives a locked file at start, a saved monitor is followed when it becomes the main one, and several faults in the setup are fixed. ~ fadeinflames, #1101
+= {flevel}: MCHOSE G98 V3 (#996), Rainy75 (#1034), VAXEE
+= {fcharge}: VXE V75X
+= {flink}: Alienware AW610M (#1069), Rapoo (MengQingSSSS, #1130), Ulanzi Vibe Key
+@v2.5
+[new]
+- Network speed in one line with fixed widths, so the widget no longer jumps, and a curve for each direction on the card. ~ zhixia11, #1099
+- The charts are smooth curves instead of steps.
+- The DPI of Logitech mice on the hover card.
+[hw]
+= {untried}
+= {mice}: G-Wolves WARG 8K (JiaL12, #1075), WAIZOWL OGM PRO V2 (KimberlyWay, #1092), JZ M5 (#1001), Alienware AW610M (#1069), Xiaomi Gaming Mouse 2 (#1080), DAREU A950 PRO (#1027), Rapoo 24AE:1460 (#1078), Pulsar LINK 2, ENDORFY LIV, HATOR Quasar 3UL
+= {kbd}: SteelSeries Apex Pro Mini Wireless (#146), ROG Strix Morph 96 Wireless (#1094), WOBKEY Rainy75 (#1056), MCHOSE G98 V3 (#996), VXE V75X, CHERRY MX 8.2 Xaga, Ulanzi Vibe Key
+= {head}: Bang & Olufsen Beoplay Portal (Jaredtf99, #1063), MCHOSE V9 Turbo (seanluo-dev, #1055), Logitech G522, HyperX Cloud MIX 2 (#791), HyperX Instant Pair (#1036), ROG Delta II Phantom Blade Zero (#252)
+[fix]
+- The processor temperature disappeared after a restart.
+- The graphics card temperature works on AMD cards. ~ zhixia11, #1091
+- On a full taskbar the widget first checks that its rings fit, and the "not enough room" notice comes only once. ~ DyAvr, LanRenLan, #1097, #1076, #1098
+- Items in the widget's menu are chosen with the left button only. ~ huantuoshen-prog, #1068
+- The buttons in the dashboard are aligned and fit their names. ~ denwir, #1058
+- Two identical Xbox controllers show as two. ~ #1083
+- History is kept when the clock is set back, and the setup checks its own version. ~ denwir, #959, #957, #951
+= {fcharge}: Delux M800 (phfl0327, #1093), Rapoo VT9 PRO (zhixia11)
+= {flink}: MCHOSE (3nrgcw, #954)
+@v2.4
+[new]
+- Processor temperature on desktop PCs. It needs a signed driver and your permission once; both can be removed again. ~ #1002
+- You choose whether a temperature is shown beside its ring and from which value it turns red.
+- Network speed in the widget, off by default. ~ #1006
+- Labels for devices of the same kind, so two mice can be told apart. ~ #1026
+- A sound at 20% and 10%, also from your own file. ~ huantuoshen-prog, #1013
+- A battery bar, and a switch and a size for the percentage. ~ huantuoshen-prog, #1012
+- Readings can pause while a game is in full screen. ~ #1036
+[hw]
+= {untried}
+= {mice}: ATK 8K 373B:111A (dll-ops, #1041), ATK A9 Ultimate (huantuoshen-prog, #1011), MCHOSE A5 V2 Ultra (#1038), G3 Ultra Dual 8K (#985), Edifier HECATE G3M Pro (#508), Rapoo VT3S V2 (MengQingSSSS, #1037), VT9 V2, A4Tech Bloody, AULA V9Pro+ / X9, VAXEE 8K, Pulsar Link 8K, Rapoo 24AE:1235 (#1048), PWNage Symm 3
+= {kbd}: CHERRY MX 8.3 (yanghuiloong, #1050), iKBC W200 / W210 (yoru727, #1019), Rapoo V700DIY-75 (DCS-Vincent, #1016)
+= {head}: ASUS ROG Strix Go 2.4 (Rui0828, #1030), Corsair Virtuoso RGB Wireless (enzorossi11, #994), HyperX Cloud III S Wireless, Cloud Flight 2 (#1036), XIBERIA K03S
+= {pads}: BEITONG KP40, KP70B, GameSir Cyclone 2
+[fix]
+- Much less memory and processor time, as the graphics card temperature now comes from Windows itself.
+- Every layout for earbuds looks as named in the ring style, and temperature rings no longer cover their labels.
+- Uninstalling no longer leaves a console window open.
+= {flevel}: Logitech Bluetooth (#1047), > 100% (yoru727)
+= {fcharge}: Logitech G435 (MatiasOrlandini, #997)
+= {flink}: MAONO
+@v2.3.1
+[new]
+- In the ring style a temperature gets a ring of its own beside the one for the load.
+[fix]
+- The processor temperature showed a constant 17 °C on some PCs. A sensor that never changes is no longer used.
+@v2.3
+[new]
+- Razer mice: the DPI stages on the hover card. Click to switch, right-click to change the value. ~ gyq180
+- Temperatures of the processor and NVIDIA graphics cards, in °C or °F. ~ ri-v-al, #991
+- Bangla, which makes 22 languages. ~ riyazalsodie, #949
+- Disconnected devices are marked in the dashboard. ~ denwir, #960
+[hw]
+= {untried}
+= {mice}: Orbital Pathfinder V1 (fadeinflames, #944), ATK / VXE (+163), ATK A9 Pro Max 2.0 NK, VXE R1 SE+, MCHOSE V7 Pro, Sprime PM1, ASUS ROG Harpe II Ace, Ninjutso, NANOS
+= {kbd}: ATK A98 Pro (#581), VGN V98Pro V4 (#939), MCHOSE G98 Pro (sanfreewhe, #977), NuPhy WH80, Kick75 IO, ROG Falchion, Falchion RX, SONiX, CHERRY MX 3.0S
+= {head}: HyperX Cloud Flight 2, Razer Kraken V4, Logitech G325 LIGHTSPEED, MAONO DGM20W (youSayHello1, #592)
+= {pads}: GameSir Cyclone 2 (#952), G7 Pro, NovaPro, Tarantula Pro, Sapjoy, 8BitDo Ultimate 2C
+[fix]
+- Ring style: your own icon no longer sits on a coloured square. ~ #967
+- The diagnostic report is written even when a device does not answer. ~ #146
+- Keyboards from AULA and MCHOSE can go to sleep while nobody uses the PC. ~ #954
+- Windows 10: the widget stands left of "News and interests" instead of over it. ~ #962
+- Phone Link levels, deleting, ignoring and joining devices work more reliably. ~ denwir, #958
+= {flevel}: HyperX Cloud Stinger Core (#922), VXE MAD R (stefan1575, #942)
+= {flink}: HECATE G5 Max (byAmios, #929), NuPhy, VXE X87 (3n0tik, #969, #980), MCHOSE G87 V3
+@v2.2
+[new]
+- Headphones connected through BlueCaster. ~ 4679, #932
+- The hover card shows how old a reading is. ~ ri-v-al, #919
+- A JSON output of all devices for scripts and other programs. ~ igoredm, #908
+[hw]
+= {untried}
+= {mice}: AJAZZ AJ139P V3 MAX, ATK A9 Air+ (#940), A9 PLUS 2.0 NK, HATOR Pulsar 3 PRO (LysniakAndrii, #914), Quasar 3WL, DAREU CM610 MAX, AE6 V2, Ardor Gaming Prime, Ironcat One Pro, Glorious Model O PRO Wireless, Red Square Airox SE (ri-v-al, #915), Genesis Zircon 660 / 660 Pro / 500 G2, MCHOSE AX5 Pro Max, Ninjutso Sora V3, SteelSeries Prime Mini Wireless, iRocks M31R, Keychron TurboLink 8K, G6 HE 8K, Rapoo 24AE:1214, LAMZU 8K Dongle V2, Fantech 32C2:0064
+= {kbd}: AULA HERO 68 Air / 75 HE, MCHOSE G98 V2 / G98 Pro, Mix 87-III, HATOR Skyfall 65, CHERRY MX 8.3, Keychron K10 HE ANSI (Demonica22, #916)
+= {head}: SteelSeries Arctis Nova 7 WoW, Razer Nari Essential, Turtle Beach Stealth Pro II, XIBERIA T7 / T10 / K03S / K06S, VXE V1, Havit H2039BG
+= {pads}: 8BitDo Ultimate 3C+ (highemissions, #911), BEITONG KP20 / KP20D / KP70C
+[fix]
+- On other monitors the widgets are left alone while the taskbar is hidden. ~ #901
+- Longer translations fit in the device information. ~ ri-v-al, #920
+- The window of the diagnostic tool opens in front instead of behind.
+= {flevel}: Logitech, HyperX Cloud Stinger Core (#922), Xbox Wireless Headset (#721), Rapoo VT3 Max (#424), AKG N9, AULA, Pulsar PRO Dongle, DualShock 4, AJAZZ (#915)
+= {fcharge}: MCHOSE V9 Pro
+= {flink}: Steam Controller, HyperX Cloud Stinger 2, Razer Barracuda X (2022), HECATE G5 Max (byAmios, #929), Xbox 360
+[chg]
+- Under 1 MB of memory in Task Manager, as BatteryHub hands back what it does not need.
+- The graphics card load comes from Windows itself, which saves memory and processor time.
+- Bluetooth headphones that BatteryHub reads itself are asked every 5 minutes instead of every minute.
+- A Razer Barracuda X (2022) that does not answer is asked less often, so it can take up to 5 minutes to appear.
+@v2.1.1
+[new]
+- An option to show the level of PlayStation controllers over Bluetooth. Some games then ignore the controller until it is turned off and on.
+- A warning before devices of different kinds are joined. ~ #818
+[hw]
+= {mice}: Keychron M6 ({unc})
+[fix]
+- The right-click menu came up empty when opened from an icon beside the clock.
+- PlayStation controllers over Bluetooth no longer stop working in some games. ~ #906
+- A hidden taskbar can come up again at the edge where the widget stands. ~ ncbachh, #905, #901
+- Separating joined connections brings back their earlier settings and history. ~ #818
+= {flevel}: Fantech Raigor III (#904), AULA F87 Pro V2 ({unc})
+= {fcharge}: Rapoo VT9 PRO (zhixia11, #897)
+[chg]
+- PlayStation controllers over Bluetooth show ? unless that option, Steam or a game has switched them over.
+@v2.1
+[new]
+- The battery level of your phone from Microsoft Phone Link. ~ whytomato, #864
+- Layouts for earbuds: left and right apart, with bars, in two lines, or one percentage. ~ #881
+- Levels coloured green, yellow or red. ~ Galako, #867
+- A grey hover card, if you like. ~ #850
+- Up to 8 places inside the area beside the clock. ~ whytomato, #862
+- The setup and the rest of the menus are translated into all 22 languages.
+- The taskbar is checked far less often, animations cost much less, and memory use is around 1 to 1.5 MB.
+[hw]
+= {untried}
+= {mice}: Pulsar, MCHOSE A5 Pro / Pro Max, Rapoo VT, VT3 V2, LAMZU, Glorious Model O / D, Ninjutso Ten / Ten Air, VGN, VXE MAD R, ATK, ZOWIE EC-CW, Cooler Master, MSI, Finalmouse, Delux, CHERRY XTRFY, Corsair, MpandaMouse 4K, HyperX Pulsefire, {more}
+= {kbd}: Semico, SONiX, ASUS ROG Azoth, MCHOSE K87 V3 / G87 V3 / G75 PRO V2, Cyberlynx RX75 Pro, VGN, Dark Project, ENDORFY, CHERRY, AJAZZ
+= {head}: HyperX Cloud Alpha 2 Wireless, Razer BlackShark V3 Pro, V2 HyperSpeed, Sony INZONE, ASTRO, Turtle Beach, JBL Quantum, ASUS ROG, Xbox Wireless Headset, Poly, MOONDROP, AULA Kunlun X5, Anker Soundcore, Samsung Galaxy Buds, Nothing / CMF, Marshall, JBL Flip 7, MAONO, {more}
+= {pads}: 8BitDo, Flydigi Apex 5, BEITONG, Switch Pro, GameSir Cyclone Pro, BigBigWon Armor X Pro
+[fix]
+- With little room on the taskbar the widget could switch between two styles without end and use a whole processor core.
+- The widget stands left of the weather button and other programs' widgets instead of hiding. ~ Galako, #866, #857, #476, #889
+- Icons beside the clock replace the widget only after about 15 seconds without room. ~ #609
+- The widget with processor, graphics card and memory hides and returns with the taskbar.
+- Connections can be joined again after they were separated. ~ #818
+- Battery history stays correct when the clock is set back or two saves meet. ~ #870, #874
+- Safer downloads of updates. ~ denwir, #872, #877–#880
+- False 100% readings of controllers are ignored. ~ artxamer, #869
+= {flevel}: ASUS ROG / TUF (#370, {unc}), ARDOR GAMING Fury V2, Sony WH-1000XM5 (#868), Baseus, AirPods, Logitech G435 (#875, #876)
+= {fcharge}: MCHOSE
+= {flink}: Niceboy / AJAZZ (#871), Corsair, HyperX Cloud III
+@v2.0
+[new]
+- Processor, graphics card and memory on the taskbar, with a card of the last five minutes. ~ siniakgleb069-ux, #814
+- Battery alerts for each device: your own level, and vibration for controllers. ~ Dewaxe, #849
+- A device can stay on the taskbar when it disconnects.
+- Every monitor can have its own widget with its own style and devices.
+- Levels slide, rings grow and shrink, and styles change with an animation.
+- Icons for the rest of the right-click menu.
+- The widget can stand inside the area beside the clock. ~ whytomato, #841
+- The window for requesting support for a device is translated.
+[hw]
+= {untried}
+= {mice}: Akko 8K, Keychron Ultra-Link 8K, M5, ARDOR GAMING Fury V2, ROCCAT Kone Pro Air, Redragon M916 / K1NG, MCHOSE A5 Ultra, VGN Dragonfly Turbo, EWEADN S7 / S9, MACHENIKE L9 X1, RK M3, Rapoo VT9 Air, VT7, LAMZU Maya, Zaopin 1K
+= {kbd}: SONiX
+= {head}: ATK N9 V2, HECATE G5 Max, Baseus Eli 10i Fit, QCY H3 Pro
+= {pads}: 8BitDo Ultimate 2 Wireless, GameSir 3537:1098, MOJHON
+[fix]
+- With no room on the taskbar the widget first switches to rings, and to icons beside the clock only when even those do not fit.
+- The widget no longer stays invisible on a second monitor until the mouse goes over it.
+- Icons of other programs no longer cause a false "no room". ~ #822
+- StartAllBack: the outer device is no longer cut off. ~ #850
+- Compact layout: the levels stand on one line. ~ #845, #821
+- The hover card follows the colour of the taskbar. ~ #806
+- A connection that is off can be joined with another one. ~ #818
+= {flevel}: Logitech (#823), Moto Buds, AJAZZ AJ139 V2, ASUS, MCHOSE V9 Pro
+= {fcharge}: MCHOSE X9
+= {flink}: Logitech (#586)
+@v1.9.2
+[hw]
+= {untried}
+= {mice}: Rapoo VT3SE (Phamzito), ATK 8K 373B:1278 (kvxshenyjbetxn), AJAZZ AJ200 / AJ200P NL AI, HyperX Pulsefire Haste Wireless, VAXEE, Endgame Gear OP1we, LAMZU Paro Aurora 8K, CompX, Dark Project Nexus, Redragon F55D, IO Aurora Pro, VGN DragonFly F1 SE, Kreo Anzu, VGN / ATK Dragonfly F1, Monka, HATOR Quasar 3 PRO ({unc})
+= {head}: Sony Gold / Platinum (ChOrd98), Sony INZONE H9 II (whytomato)
+[fix]
+- Ring style: an unknown level shows "?" instead of looking like 0%.
+- A card you pinned with a click stays with its device.
+- Joined connections are no longer forgotten, and one that is off no longer replaces the one shown.
+- Your own icons glow in the shape of the picture, and a file that failed to load can be picked again.
+- "Delete device" no longer disappears in a narrow window.
+= {flevel}: Smailwolf RS6 (elcio96), AJAZZ 8K, Sony PULSE 3D, Razer BlackShark V2 Pro PlayStation
+= {fcharge}: Ninjutso
+= {flink}: Razer DeathStalker V2 Pro (a3k7dotmd), Moto Buds, Bluetooth + 2.4 GHz
+@v1.9.1
+[new]
+- Romanian, chosen automatically on a Romanian Windows.
+- BatteryHub offers once to join two connections with the same name.
+- Separating joined connections stays with the device that keeps the readings, and the list refreshes at once.
+[hw]
+= {head}: Motorola Moto Buds, Moto Buds+, Moto Buds Bass, JBL Go 3
+[fix]
+- The card on click: hovering works again, and you choose how the card closes.
+- No more false "not enough room" with two monitors or when Windows shows its microphone, location or camera icon.
+= {fcharge}: Logitech G435
+= {flink}: Logitech G435, AJAZZ AJ139
+@v1.9
+[new]
+- The widget is drawn for each monitor in the right size and direction. ~ #392, #595
+- Every taskbar can have its own place, height and order of devices.
+- The widget can stand before the icons, or anywhere you move it with the mouse.
+- Ring style, a charging animation, a glowing icon and locked positions.
+- Your own icon for each device, from a picture file. ~ #476
+- Small icons show how a device is connected: Wi-Fi, Bluetooth or USB.
+- In the ring style a green bolt takes its place in the ring while charging.
+- The card can open on a click. ~ #439
+- Two connections of one device can be joined, with one history and one level. ~ #644
+- The list of unsupported devices says why each cannot be read.
+- Phones: "charging" ends when the level stays the same for 10 minutes.
+- Requests for devices now go to the forum on Discord.
+- A Logitech G435 that does not answer is left alone for 15 minutes, so that it can sleep. ~ #399
+[hw]
+= {mice}: Corsair Harpoon RGB Wireless (yacker05, #611), WLMOUSE Beast X Mini (#4), Rapoo VT9 PRO (zhixia11, #374, #714), Dark Project ME5 Pro (xottab-ops, #700, #703), EWEADN X23 Pro (yzcyayaya, #629, #633), Force One Phantom PRO (fabiop87, #622, #624), Redragon Areson (#720), Rapoo VT3 Max Gen2 (#424), Ninjutso Sora V2 (#479)
+= {head}: Sony PULSE 3D (#437), Razer BlackShark V2 Pro PlayStation (#414)
+= {pads}: Steam Controller 2026 (#608)
+[fix]
+- The widget stays visible on a second taskbar with StartAllBack, and short changes beside the clock no longer move it. ~ #612, #609
+- The widget no longer disappears while its right-click menu is open.
+= {flink}: Logitech LIGHTSPEED (Bacurovisk, #602)
+@v1.8
+[new]
+- BatteryHub is free and stays free. If you paid for it, ask the seller for your money back.
+- On hover you choose the card, a short tooltip or nothing, and the card's chart and time left can be turned off.
+- "Battery only" shows just the level and records nothing for that device.
+- Devices that are not connected can be deleted in the dashboard.
+- Phones over Bluetooth, as an experiment. Tested on an iPhone 16.
+- For phones that do not say so, a rising level can count as charging.
+- The widget can stand on the left, next to the icons or on the right.
+- On a full taskbar the widget hides, or the levels move to icons beside the clock until there is room.
+- Compact layout: icons above the percentages. ~ DyAvr, #456
+- Works with Stardock Start11. ~ artxamer, #512
+- The icon beside the clock can hide when no device is connected.
+- A shorter right-click menu, with updates, older versions and links under Help. ~ artxamer, #520
+[hw]
+= {mice}: HyperX Pulsefire Saga Pro (stanzeman, #553), Darmoshark M3 PRO (4679, #511), ROG OMNI (TIGamingTV, #452), Hitscan Hyperlight X (Dyzson, #427), Hyperlight, G-Wolves, ASUS ROG / TUF, VGN Dragonfly 4K, F2 Pro Max (#524), AJAZZ 8K, MEETION
+= {head}: Logitech G435 (DopleZZ, #481), JBL Quantum 800 (basziee, #443), Sony INZONE H5
+= {pads}: BEITONG KP70, Flydigi Vader 5 Pro
+[fix]
+- The widget no longer disappears for up to a minute after it gets wider.
+- Updates come only from BatteryHub's own page on GitHub.
+= {flevel}: Logitech G435, Audeze Maxwell, Logitech G733 (TIGamingTV, #478), Smailwolf / AJAZZ (elcio96, #494), PMO (#434)
+@v1.7.6
+[new]
+- A sleeping keyboard or mouse on a Logi Bolt receiver stays in the list. ~ NanoBitrin, #363
+- A colour for each device's icon: the taskbar's, the brand's or your own.
+- Both earbuds in the right-click menu, each turning red on its own.
+- The right-click menu stays open on a hidden taskbar with StartAllBack too.
+[hw]
+= {mice}: Attack Shark R11 Ultra, ROG Strix Impact II Wireless, Incott 8K
+= {head}: Logitech G435, ASTRO A20 X, Razer BlackShark V2 Pro for Xbox, Audeze Maxwell, Maxwell 2, HyperX Cloud II Wireless, Fractal Design Scape
+@v1.7.5
+[new]
+- Numbers are written as in your language. ~ Bacurovisk, #255
+- The right-click menu belongs to the widget you clicked, so it stays open on hidden taskbars.
+[hw]
+= {mice}: DAREU EM901X, Fantech Helios Go XD5, Raigor, Niceboy MW400, Zaopin 8K, ATK NK, VGN Dragonfly 3 Pro (PromiseTzZ, #272), ATK ZERO, MCHOSE L7 Ultra+, X9, Machenike L7 Mix, IPI PIAO, AJAZZ AJ159P (Simdrom, #311)
+= {kbd}: DAREU EK75 Pro, AJAZZ AK820 MAX (Simdrom, #311)
+= {head}: Logitech G522 LIGHTSPEED, G735, HyperX Cloud Core Wireless, Razer BlackShark V3 X, Kraken V3 Pro, MCHOSE V9 Pro 2, V9 Turbo+, HyperX Cloud III Wireless, Cloud Stinger 3 Wireless (adskiykrik, #313), ASTRO A50 X (Simdrom, #311)
+[fix]
+- The time left is no longer far too long after charging.
+@v1.7.4
+[fix]
+- The widget no longer disappears on another monitor behind a borderless window such as Wallpaper Engine.
+@v1.7.3
+[new]
+- The dashboard is at the top of the menu and lists every device with a history, also those not connected.
+- The levels of both earbuds on the taskbar and in the card, and of the charging case for AirPods.
+- The widget works on vertical and hidden taskbars and on those of other monitors.
+- The card turns red at a low level, and changing between devices is smoother.
+[hw]
+= {head}: SteelSeries Arctis GameBuds X (Simdrom, #246), ASTRO A50 Gen 4 (#248)
+@v1.7.2
+[new]
+- Receiver names and the side of a display are translated. ~ Bacurovisk, #237
+[hw]
+= {mice}: RAWM Leviathan V4 (#188), Smailwolf RS6 (elcio96, #233, #208), Corsair M65 RGB Ultra Wireless (#202)
+= {pads}: GameSir G7 Pro 8K (denwir, #238)
+@v1.7.1
+[new]
+- Devices pop in and out on the taskbar, and the others slide aside for them.
+- Better Portuguese for Brazil. ~ Bacurovisk, #222
+[hw]
+= {head}: Razer Barracuda X (2022) (#214, #186), HyperX Cloud II Wireless (#200)
+@v1.7
+[new]
+- 21 languages, chosen by the language of Windows. ~ #177
+- Drag devices on the taskbar into the order you like.
+- Hide a device from the taskbar. ~ #176
+- Earbuds have their own icon, and each has its own chart in the card.
+- A new look for the dashboard, and a forecast for every hour in the card's chart.
+[hw]
+= {mice}: Pulsar XS-1 TenZ (fevegit, #174), NZXT Lift Elite (BatuDege, #184), Corsair Scimitar, Ardor Gaming (#181, #185), IO Nova SE (#172)
+= {kbd}: Cidoo QK61 V2 (#175)
+= {head}: ASTRO A50 Gen 5 (fevegit, #174), SteelSeries Arctis Nova Pro Omni (Simdrom, #189)
+[fix]
+- Devices not seen for 7 days are forgotten, and times follow your time zone.
+= {flevel}: Corsair (#161)
+@v1.6.1
+[hw]
+= {mice}: Gravastar Mercury X (#170), LAMZU 1K Champion (#149), IO Aurora (#151), Red Square Kiro (#153), VGN DragonFly F2 Ultra+ (#166), Keychron Nape Pro (#142), MCHOSE G3 V2 (#158)
+= {head}: Corsair Void Wireless v2 (#168), HS80 RGB Wireless (#161)
+[fix]
+- Refreshing every 1 or 5 minutes works again. ~ #171
+= {flevel}: Attack Shark X6 / R1 (#8)
+@v1.6
+[new]
+- A new setup: install, update, go back to an older version or uninstall, and keep your settings and history.
+- A dashboard for each device: a 7-day chart, charges, battery life and time left.
+- Battery history is kept for 7 days, also across restarts.
+- Give a device your own name, and get a notice at 5%.
+- Works with a taskbar on the left or right. ~ #127
+- The hover card needs about a tenth of the processor time.
+- An update is installed only when its checksum matches.
+[hw]
+= {mice}: ASUS ROG Pelta (#133), ATK Mercury I (#134), ATK F1 V2 8K (#130), Endgame Gear XM2w / OP1w 4k (#128), Redragon (#109; NeroHole, #111)
+= {kbd}: MCHOSE K99 V3 / G75 V2 (#123, #126)
+= {head}: Logitech G PRO X 2 LIGHTSPEED (#112), G321 (#107), Razer Nari (#110), Corsair Virtuoso XT (#118), HS80 MAX (#121), HyperX Cloud Alpha Wireless (#116), ATK N9 Pro / N9 Ultra (#115, #129)
+@v1.5
+[new]
+- Logitech receivers work without G HUB. ~ #41
+- On other monitors the widget stands right next to the clock.
+- Levels can be shown as icons beside the clock.
+- A card on hover with the level and a chart of the last 24 hours.
+- The widget makes room for other programs' widgets on the taskbar.
+- Only one copy can run, and it needs even less memory.
+[hw]
+= {mice}: BenQ ZOWIE, AULA, MCHOSE, ATK, VXE, LAMZU, Scyrox, VGN, AJAZZ, EWEADN, Darmoshark, Delux, {more}
+= {kbd}: Keychron Link, Epomaker, {more}
+= {head}: HyperX Cloud III S, Cloud II Core, Cloud Flight (#93), Stinger Core, Razer BlackShark V2 Pro, Barracuda X Chroma, Corsair HS70 Pro, Logitech G533, Jabra Link 390, FNATIC BOLT (#48)
+= {pads}: Flydigi Apex 6
+@v1.4.1
+[chg]
+- Built with the newest tools. Nothing changes in how it works.
+@v1.4
+[new]
+- Updates can install silently in the background.
+[hw]
+= {head}: Razer BlackShark V3 (USB)
+@v1.3.4
+[hw]
+= {mice}: WLMOUSE Beast X / Mini / Mini Pro / Max
+= {head}: Razer BlackShark V3
+@v1.3.3
+[new]
+- A diagnostic tool that records what a device sends, for device requests.
+[fix]
+= {flink}: Attack Shark X1
+@v1.3.2
+[hw]
+= {mice}: Attack Shark X1 (#2, {unc})
+@v1.3.1
+[fix]
+- Requests for a device name the version correctly.
+@v1.3
+[new]
+- A new black-and-white icon.
+- The widget moves along the taskbar in finer steps, and up or down too.
+- BatteryHub is listed among the installed apps in Windows and can be uninstalled there.
+- It starts on a clean Windows, with nothing else to install.
+- The automatic update check comes 2 seconds after the start instead of 20.
+@v1.2.2
+[new]
+- After an update BatteryHub says once which version you had and which you have now.
+[fix]
+- The widget no longer flashes on the main taskbar when it belongs on another monitor.
+@v1.2.1
+[new]
+- Choose the monitor the widget is shown on.
+- The widget can stand further from the clock, to leave room for others.
+- A background behind the text, for see-through taskbars.
+@v1.2
+[new]
+- Ask for support for a device from the menu. You send the request yourself; the app sends nothing.
+- Starting with Windows can be switched on and off in the menu.
+- BatteryHub can check for updates when it starts.
+- A shorter tooltip.
+[hw]
+= {head}: ROCCAT Syn Max Air (BrooklynBanana)
+@v1.1
+[new]
+- Check for updates from the menu. The download is checked before it is installed.
+- About 0.2 MB of memory while it has nothing to do, instead of 1.1 MB.
+- The setup says thank you and closes itself after 5 seconds.
+@v1.0.1.1
+[fix]
+- After a restart of Explorer there could be two widgets on top of each other.
+- No icons flash up beside the clock while the taskbar is getting ready.
+- The setup understands version numbers with four parts.
+@v1.0.1
+[new]
+- When the widget cannot be placed, BatteryHub shows an icon for each device beside the clock.
+- Automatic tests check the reading of devices with every change.
+[fix]
+- When you unplug a receiver or a cable, its device disappears at once.
+- Bluetooth devices appear and disappear as soon as they connect and disconnect.
+- A change of devices during a reading is no longer lost.
+- Headsets and mice behind a receiver show within about 10 seconds after you switch them on.
+- AirPods are shown only while they are connected to this PC.
+- The widget is drawn correctly after full screen, a change of theme and a restart of Explorer.
+@v1.0
+p The first version.
+[new]
+- An icon and a percentage on the taskbar for every device, and its name and charging state on hover.
+- A right-click menu with a warning level for each device and how often to refresh.
+- A green bolt while charging, a blue one at 100% and red numbers at a low level.
+- Shortcuts, and a start with Windows if you want it.
+- Much lighter than the original program it is based on.
+- The menu and the tooltip follow the light or dark taskbar.
+= Logitech, SteelSeries, Razer, DualShock 4 / DualSense, AirPods / Beats, Bluetooth, Xbox

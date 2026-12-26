@@ -1,0 +1,322 @@
+mice = Myši
+kbd = Klávesnice
+head = Sluchátka a reproduktory
+pads = Ovladače
+more = a další
+untried = Mnohé z nich zatím nebyly vyzkoušeny přímo na zařízení.
+unc = zatím nepotvrzeno
+flevel = Opravená úroveň baterie
+fcharge = Nabíjení se zobrazuje správně
+flink = Opravené rozpoznání a spojení
+@v3.1
+Opravy toho, co jste nahlásili po verzi 3.0, nová zařízení a věci, o které jste žádali. Děkujeme za všechna hlášení!
+Doplňky mohou podporovat zařízení: BatteryHub je zobrazuje jako vlastní, s kartou, historií a upozorněními.
+Ping, nový oficiální doplněk: ping až osmi serverů na hlavním panelu.
+Zatížení a teplota disků v doplňku Components, pro každý vybraný disk.
+Zatížení a teplota mohou být v jednom widgetu, například 6% 44 °C.
+Nové hodnoty každých 2, 5, 10 nebo 30 sekund, pro klidnější hlavní panel.
+Ikony teplot ukazují, zda jde o procesor, grafickou kartu nebo disk; stejné ikony dostanou číslo.
+Hodnoty doplňků mohou být i pruh nebo ikona bez čísla.
+Widgety jsou široké jen tak, jak je potřeba, a plynule se zvětšují a zmenšují.
+Kroužky doplňků se plynule pohybují a mění barvu.
+„Nečíst toto zařízení“ nechá zařízení na pokoji, například klávesnici, která se pokaždé probudí.
+Můžete si vybrat složku instalace.
+Přerušovaná čára v grafech tam, kde se nic neměřilo.
+Ostřejší obaly i na velkých kartách doplňku Hudba.
+Každý disk a každý další widget doplňku má v „Můj hlavní panel“ vlastní řádek.
+Výsledek kontroly aktualizací doplňků je hned v seznamu a starší verze mají vlastní stránku.
+Nastavení doplňku může obsahovat seznam, do kterého přidáváte a ze kterého odebíráte.
+Hotový ukázkový doplněk pro myš, od kterého můžete začít vlastní.
+Méně práce každou sekundu: znovu se kreslí jen widget, který se změnil.
+Aktualizace už zná budoucí názvy instalačních souborů.
+Přes 400 přijímačů a kabelů známých z jiných otevřených projektů. Celý seznam je v DEVICES.md.
+Přehled ukáže vaše zařízení hned; mohl zůstat prázdný až deset sekund.
+Widgety už neujíždějí do strany ani se nevrší na panelu, který se sám skrývá.
+Windows 10: widget může zase stát vlevo, vedle Startu a hledání.
+Zatížení bylo u některých karet NVIDIA příliš nízké a u procesoru nyní souhlasí se Správcem úloh.
+Windows na ARM: instalace ani program už nepotřebují Visual C++ Runtime.
+Zařízení bez místa na panelu se ukáže jako ikona vedle hodin, místo aby zmizelo.
+Nastavení doplňků s více hodnotami otevírá seznam.
+Odebrané zařízení nenechá mezeru a widget zmizí úplně, než se ostatní posunou.
+Změněný neoficiální doplněk funguje hned, bez restartu BatteryHubu.
+Skrytí znaku % už nenechává mezeru.
+ATK X1 Ultimate 2.0: DPI se zobrazovalo pětkrát vyšší.
+Kratší nabídka pravého tlačítka: zařízení, widgety, doplňky a obnovení se otevírají do strany.
+Web je nyní batteryhub.dev, s tlačítkem v nastavení.
+Animace jsou vždy zapnuté; jejich přepínač zmizel.
+@v3.0
+Zatím největší aktualizace: nové okno pro vše, widgety kdekoli chcete, doplňky a nastavení myši a klávesnice.
+Nové okno se všemi zařízeními, jejich historií a statistikami, nastavením, krátkou prohlídkou a 28 barevnými motivy.
+Historie baterie za 30 dní místo 7.
+Každé zařízení je samostatný widget: přetáhněte ho po panelu nebo na plochu, spojte jich víc, zamkněte je nebo skryjte na celé obrazovce.
+Doplňky, každý se instaluje, aktualizuje a odebírá zvlášť.
+Doplněk Components: procesor, grafická karta, paměť, teploty a rychlost sítě na panelu.
+Doplněk Hudba: co právě hraje, s tlačítky, čtyřmi vzhledy, celou obrazovkou a texty, pokud chcete.
+Doplněk Mikrofon: jedno kliknutí ho ztlumí a zase zapne.
+Vlastní doplněk můžete napsat v libovolném jazyce. Neoficiální BatteryHub nekontroluje, používejte jen ty, kterým věříte.
+Nastavení myši: DPI, frekvence dotazování, výška zvednutí, spánek a další, podle možností myši. Většina modelů zatím nebyla vyzkoušena na zařízení.
+Klávesy a podsvícení pro klávesnice PMO Wave 75 a MCHOSE G75 PRO V2.
+Potlačení hluku, okolní zvuk nebo vypnuto pro sluchátka Sony.
+Testy myši, klávesnice a gamepadu.
+Večerní připomínka nabíjení, která počká na konec hry nebo filmu, upozornění na plné nabití a další varování při 10% a 5%.
+Prodleva, než se po najetí otevře karta.
+Nečinné ovladače Bluetooth se mohou odpojit po 10 až 60 minutách.
+Zkusit číst neznámá zařízení: pokus, ve výchozím stavu vypnutý.
+Odeslání názoru z nabídky Nápověda.
+Instalace pro Windows na ARM, na takovém počítači zatím nevyzkoušená.
+První podepsané vydání. Certifikát je nový, takže se SmartScreen může ještě ptát.
+Verze 3.0 toho umí víc a potřebuje víc paměti: asi 1,5 MB bez doplňků a asi 4 MB se všemi třemi.
+Sluchátka mohla počítači bránit v usnutí.
+Automatické spuštění řekne, proč nic nedělá, když má BatteryHub běžet jako správce.
+Lepší japonština a opravený pád při startu a zaseknutí při čtení.
+Widget se už na panelu Windows 10 netřese, když bliká ikona vedle hodin.
+Úrovně z Propojení s telefonem se čtou v každém jazyce Windows.
+@v2.9
+Vlastní obrázek za kartou každého zařízení.
+Po nové instalaci se BatteryHub jednou zeptá, zda se mají aktualizace instalovat potichu.
+Nabídka widgetu se otevře nad hrou na celé obrazovce.
+Widget mohl chybět až do restartu Průzkumníka.
+Zobrazení widgetu jen na jednom monitoru funguje, i když dva monitory sdílejí kartu.
+Aktualizace fungují, i když GitHub omezí počet požadavků.
+Rychlost sítě má barvu ikon.
+Uložené výchozí hodnoty pro nová zařízení lze zase odebrat.
+@v2.8
+Volby zobrazení zařízení jsou seskupené a pro nová zařízení každého druhu lze nastavit výchozí hodnoty.
+Hladší okraje na kartě.
+Karta otevřená kliknutím se zavře, když se panel skryje.
+@v2.7
+Karta grafiky ukazuje videopaměť: použitou, volnou a celkovou.
+Logitech G522, PRO X 2 a A20 X mohly ukazovat špatnou úroveň, když běžel G HUB.
+@v2.6
+Rychlost sítě zabírá méně místa: odesílání nad stahováním.
+Karta sítě ukazuje provoz za posledních pět minut a její nabídka otevře test rychlosti v prohlížeči.
+Spící nebo odpojené zařízení může zůstat ztlumené s poslední úrovní 1 hodinu až 7 dní.
+Zvýrazní se jen zařízení pod ukazatelem.
+Výstup JSON pro skripty říká, kdy byla každá úroveň změřena.
+Widget se někdy po přihlášení do Windows neobjevil.
+Historie přežije zamčený soubor při startu, uložený monitor platí, i když se stane hlavním, a je opraveno několik chyb instalace.
+@v2.5
+Rychlost sítě na jednom řádku s pevnou šířkou, takže widget neskáče, a křivka pro každý směr na kartě.
+Grafy jsou hladké křivky místo schodů.
+DPI myší Logitech na kartě.
+Teplota procesoru po restartu mizela.
+Teplota grafické karty funguje na kartách AMD.
+Na plném panelu widget nejdřív ověří, že se kroužky vejdou, a upozornění na nedostatek místa přijde jen jednou.
+Položky v nabídce widgetu se vybírají jen levým tlačítkem.
+Tlačítka v přehledu jsou zarovnaná a jejich názvy se vejdou.
+Dva stejné ovladače Xbox se zobrazí jako dva.
+Historie zůstane i po vrácení hodin zpět a instalace kontroluje svou verzi.
+@v2.4
+Teplota procesoru na stolních počítačích. Potřebuje podepsaný ovladač a jednou vaše svolení; obojí lze zase odebrat.
+Zvolíte, zda se teplota ukáže vedle kroužku a od jaké hodnoty zčervená.
+Rychlost sítě ve widgetu, ve výchozím stavu vypnutá.
+Popisky pro zařízení stejného druhu, aby šlo rozeznat dvě myši.
+Zvuk při 20% a 10%, i z vlastního souboru.
+Pruh baterie a přepínač a velikost procent.
+Čtení se může pozastavit, dokud je hra na celé obrazovce.
+Mnohem méně paměti a práce procesoru, protože teplotu grafické karty teď dávají samy Windows.
+Každé rozložení pro sluchátka do uší vypadá v kroužcích podle svého názvu a kroužky teplot už nezakrývají popisky.
+Odinstalace už nenechá otevřené okno konzole.
+@v2.3.1
+Ve stylu kroužků má teplota vlastní kroužek vedle kroužku zatížení.
+Teplota procesoru ukazovala na některých počítačích stále 17 °C. Čidlo, které se nikdy nemění, se už nepoužívá.
+@v2.3
+Myši Razer: stupně DPI na kartě. Kliknutím přepnete, pravým tlačítkem změníte hodnotu.
+Teploty procesoru a karet NVIDIA, v °C nebo °F.
+Bengálština, celkem tedy 22 jazyků.
+Odpojená zařízení jsou v přehledu označená.
+Styl kroužků: vlastní ikona už nestojí na barevném čtverci.
+Diagnostická zpráva se zapíše, i když zařízení neodpoví.
+Klávesnice AULA a MCHOSE mohou usnout, když počítač nikdo nepoužívá.
+Windows 10: widget stojí vlevo od „Zprávy a zájmy“, ne přes ně.
+Úrovně z Propojení s telefonem a mazání, ignorování a spojování zařízení fungují spolehlivěji.
+@v2.2
+Sluchátka připojená přes BlueCaster.
+Karta ukazuje, jak stará je hodnota.
+Výstup JSON všech zařízení pro skripty a další programy.
+Na ostatních monitorech se widgety nemění, dokud je panel skrytý.
+Delší překlady se vejdou do informací o zařízení.
+Okno diagnostického nástroje se otevře vpředu, ne vzadu.
+Méně než 1 MB paměti ve Správci úloh, protože BatteryHub vrací, co nepotřebuje.
+Zatížení grafické karty dávají samy Windows, což šetří paměť i procesor.
+Sluchátka Bluetooth, která BatteryHub čte sám, se dotazují každých 5 minut místo každou minutu.
+Razer Barracuda X (2022), která neodpovídá, se dotazuje méně často, takže se může objevit až po 5 minutách.
+@v2.1.1
+Volba zobrazit úroveň ovladačů PlayStation přes Bluetooth. Některé hry pak ovladač ignorují, dokud ho nevypnete a nezapnete.
+Varování před spojením zařízení různého druhu.
+Nabídka pravého tlačítka byla prázdná, když se otevřela z ikony vedle hodin.
+Ovladače PlayStation přes Bluetooth už v některých hrách nepřestávají fungovat.
+Skrytý panel může zase vyjet u okraje, kde stojí widget.
+Rozdělení spojených připojení vrátí jejich dřívější nastavení a historii.
+Ovladače PlayStation přes Bluetooth ukazují ?, pokud je nepřepnula tato volba, Steam nebo hra.
+@v2.1
+Úroveň baterie telefonu z Propojení s telefonem od Microsoftu.
+Rozložení pro sluchátka do uší: levé a pravé zvlášť, s pruhy, na dvou řádcích nebo jedno procento.
+Úrovně zeleně, žlutě nebo červeně.
+Šedá karta, pokud ji chcete.
+Až 8 míst v oblasti vedle hodin.
+Instalace a zbytek nabídek jsou přeložené do všech 22 jazyků.
+Panel se kontroluje mnohem méně, animace stojí mnohem méně a paměť je kolem 1 až 1,5 MB.
+Při málo místa mohl widget bez konce přepínat mezi dvěma styly a zabrat celé jádro procesoru.
+Widget stojí vlevo od počasí a widgetů jiných programů, místo aby se skryl.
+Ikony vedle hodin nahradí widget až asi po 15 sekundách bez místa.
+Widget s procesorem, grafickou kartou a pamětí se skrývá a vrací s panelem.
+Rozdělená připojení lze znovu spojit.
+Historie zůstane správná i po vrácení hodin nebo při souběhu dvou uložení.
+Bezpečnější stahování aktualizací.
+Falešné hodnoty 100% u ovladačů se ignorují.
+@v2.0
+Procesor, grafická karta a paměť na panelu, s kartou posledních pěti minut.
+Upozornění na baterii pro každé zařízení: vlastní úroveň a vibrace u ovladačů.
+Zařízení může po odpojení zůstat na panelu.
+Každý monitor může mít vlastní widget s vlastním stylem a zařízeními.
+Úrovně se posouvají, kroužky rostou a zmenšují se a styly se mění s animací.
+Ikony pro zbytek nabídky pravého tlačítka.
+Widget může stát v oblasti vedle hodin.
+Okno s žádostí o podporu zařízení je přeložené.
+Bez místa widget nejdřív přejde na kroužky a na ikony vedle hodin až tehdy, když se nevejdou ani ty.
+Widget už na druhém monitoru není neviditelný, dokud přes něj nepřejede myš.
+Ikony jiných programů už nezpůsobí falešné „není místo“.
+StartAllBack: krajní zařízení už není oříznuté.
+Kompaktní rozložení: úrovně stojí v jedné řadě.
+Karta má barvu hlavního panelu.
+Vypnuté připojení lze spojit s jiným.
+@v1.9.2
+Styl kroužků: neznámá úroveň ukáže „?“, místo aby vypadala jako 0%.
+Karta připnutá kliknutím zůstane u svého zařízení.
+Spojená připojení se už nezapomínají a vypnuté už nenahradí to zobrazené.
+Vlastní ikony září ve tvaru obrázku a soubor, který se nenačetl, lze vybrat znovu.
+„Smazat zařízení“ už v úzkém okně nezmizí.
+@v1.9.1
+Rumunština, na rumunských Windows vybraná sama.
+BatteryHub jednou nabídne spojit dvě připojení se stejným názvem.
+Po rozdělení zůstanete u zařízení, které si hodnoty nechá, a seznam se hned obnoví.
+Karta po kliknutí: najetí zase funguje a zvolíte, jak se karta zavře.
+Konec falešného „nedostatku místa“ se dvěma monitory nebo když Windows ukážou ikonu mikrofonu, polohy či kamery.
+@v1.9
+Widget se kreslí pro každý monitor ve správné velikosti a směru.
+Každý panel může mít vlastní místo, výšku a pořadí zařízení.
+Widget může stát před ikonami nebo tam, kam ho myší posunete.
+Styl kroužků, animace nabíjení, zářící ikona a zamčené pozice.
+Vlastní ikona pro každé zařízení, ze souboru s obrázkem.
+Malé ikony ukazují, jak je zařízení připojené: Wi-Fi, Bluetooth nebo USB.
+Ve stylu kroužků má zelený blesk při nabíjení své místo v kroužku.
+Karta se může otevřít kliknutím.
+Dvě připojení jednoho zařízení lze spojit, s jednou historií a jednou úrovní.
+Seznam nepodporovaných zařízení říká, proč je nelze číst.
+Telefony: „nabíjí se“ skončí, když se úroveň 10 minut nezmění.
+Žádosti o zařízení teď jdou na fórum na Discordu.
+Logitech G435, který neodpovídá, má 15 minut klid, aby mohl usnout.
+Widget zůstane na druhém panelu se StartAllBack viditelný a krátké změny vedle hodin ho už neposunou.
+Widget už nezmizí, dokud je otevřená jeho nabídka.
+@v1.8
+BatteryHub je a zůstane zdarma. Pokud jste za něj zaplatili, požádejte prodejce o vrácení peněz.
+Po najetí si zvolíte kartu, krátký popisek nebo nic; graf a zbývající čas lze vypnout.
+„Jen baterie“ ukáže pouze úroveň a pro zařízení nic nezapisuje.
+Nepřipojená zařízení lze v přehledu smazat.
+Telefony přes Bluetooth, na zkoušku. Vyzkoušeno na iPhonu 16.
+U telefonů, které to neříkají, může rostoucí úroveň znamenat nabíjení.
+Widget může stát vlevo, vedle ikon nebo vpravo.
+Na plném panelu se widget skryje, nebo úrovně přejdou do ikon vedle hodin, dokud není místo.
+Kompaktní rozložení: ikony nad procenty.
+Funguje se Stardock Start11.
+Ikona vedle hodin se může skrýt, když není nic připojené.
+Kratší nabídka pravého tlačítka, s aktualizacemi, staršími verzemi a odkazy v Nápovědě.
+Widget už nezmizí až na minutu poté, co se rozšíří.
+Aktualizace pocházejí jen z vlastní stránky BatteryHubu na GitHubu.
+@v1.7.6
+Spící klávesnice nebo myš na přijímači Logi Bolt zůstane v seznamu.
+Barva ikony každého zařízení: jako panel, jako značka nebo vlastní.
+Obě sluchátka v nabídce pravého tlačítka, každé zčervená zvlášť.
+Nabídka pravého tlačítka zůstane na skrytém panelu otevřená i se StartAllBack.
+@v1.7.5
+Čísla se píší jako ve vašem jazyce.
+Nabídka patří k widgetu, na který jste klikli, takže na skrytých panelech zůstane otevřená.
+Zbývající čas už po nabití není příliš dlouhý.
+@v1.7.4
+Widget už nezmizí na jiném monitoru za oknem bez okrajů, jako je Wallpaper Engine.
+@v1.7.3
+Přehled je nahoře v nabídce a uvádí každé zařízení s historií, i nepřipojená.
+Úrovně obou sluchátek na panelu i kartě a u AirPods také pouzdra.
+Widget funguje na svislých a skrytých panelech i na panelech jiných monitorů.
+Karta při nízké úrovni zčervená a přechod mezi zařízeními je plynulejší.
+@v1.7.2
+Názvy přijímačů a strana obrazovky jsou přeložené.
+@v1.7.1
+Zařízení na panel naskočí a zase z něj vyskočí a ostatní jim uhnou.
+Lepší portugalština pro Brazílii.
+@v1.7
+21 jazyků, vybraných podle jazyka Windows.
+Přetáhněte zařízení na panelu do pořadí, jaké chcete.
+Skryjte zařízení z hlavního panelu.
+Sluchátka do uší mají vlastní ikonu a každé svůj graf na kartě.
+Nový vzhled přehledu a předpověď pro každou hodinu v grafu karty.
+Zařízení neviděná 7 dní se zapomenou a časy se řídí vaším pásmem.
+@v1.6.1
+Obnovení každou 1 nebo 5 minut zase funguje.
+@v1.6
+Nová instalace: instalujte, aktualizujte, vraťte se ke starší verzi nebo odinstalujte a nechte si nastavení a historii.
+Přehled pro každé zařízení: graf za 7 dní, nabíjení, výdrž baterie a zbývající čas.
+Historie se uchová 7 dní, i po restartu.
+Pojmenujte zařízení po svém a dostanete upozornění při 5%.
+Funguje s panelem vlevo i vpravo.
+Karta potřebuje asi desetinu času procesoru.
+Aktualizace se nainstaluje, jen když souhlasí její kontrolní součet.
+@v1.5
+Přijímače Logitech fungují bez G HUBu.
+Na jiných monitorech stojí widget hned vedle hodin.
+Úrovně mohou být ikony vedle hodin.
+Karta po najetí, s úrovní a grafem za posledních 24 hodin.
+Widget dělá na panelu místo widgetům jiných programů.
+Běžet může jen jedna kopie a potřebuje ještě méně paměti.
+@v1.4.1
+Sestaveno nejnovějšími nástroji. Ve fungování se nic nemění.
+@v1.4
+Aktualizace se mohou instalovat potichu na pozadí.
+@v1.3.3
+Diagnostický nástroj, který zaznamená, co zařízení posílá, pro žádosti o zařízení.
+@v1.3.1
+Žádosti o zařízení uvádějí správnou verzi.
+@v1.3
+Nová černobílá ikona.
+Widget se posouvá po panelu v jemnějších krocích, a také nahoru nebo dolů.
+BatteryHub je mezi nainstalovanými aplikacemi Windows a lze ho tam odinstalovat.
+Spustí se na čistých Windows, bez instalace čehokoli dalšího.
+Automatická kontrola aktualizací přijde 2 sekundy po startu místo 20.
+@v1.2.2
+Po aktualizaci BatteryHub jednou řekne, jakou verzi jste měli a jakou máte teď.
+Widget už neblikne na hlavním panelu, když patří na jiný monitor.
+@v1.2.1
+Zvolte monitor, na kterém je widget.
+Widget může stát dál od hodin, aby nechal místo ostatním.
+Pozadí za textem, pro průhledné panely.
+@v1.2
+Požádejte o podporu zařízení z nabídky. Žádost posíláte sami; aplikace nic neposílá.
+Spuštění s Windows lze zapnout a vypnout v nabídce.
+BatteryHub může při startu kontrolovat aktualizace.
+Kratší popisek.
+@v1.1
+Kontrola aktualizací z nabídky. Stažený soubor se před instalací ověří.
+Asi 0,2 MB paměti v klidu, místo 1,1 MB.
+Instalace poděkuje a po 5 sekundách se sama zavře.
+@v1.0.1.1
+Po restartu Průzkumníka mohly být dva widgety na sobě.
+Vedle hodin už nebliknou ikony, zatímco se panel připravuje.
+Instalace rozumí číslům verzí se čtyřmi částmi.
+@v1.0.1
+Když widget nelze umístit, BatteryHub ukáže vedle hodin ikonu pro každé zařízení.
+Automatické testy kontrolují čtení zařízení při každé změně.
+Když odpojíte přijímač nebo kabel, jeho zařízení hned zmizí.
+Zařízení Bluetooth se objeví a zmizí, jakmile se připojí a odpojí.
+Změna zařízení během čtení se už neztratí.
+Sluchátka a myši za přijímačem se ukážou asi do 10 sekund po zapnutí.
+AirPods se zobrazují jen tehdy, když jsou připojené k tomuto počítači.
+Widget se kreslí správně po celé obrazovce, změně motivu a restartu Průzkumníka.
+@v1.0
+První verze.
+Ikona a procento na panelu pro každé zařízení a jeho název a stav nabíjení po najetí.
+Nabídka pravého tlačítka s úrovní varování pro každé zařízení a četností obnovení.
+Zelený blesk při nabíjení, modrý při 100% a červená čísla při nízké úrovni.
+Zástupci a spuštění s Windows, pokud chcete.
+Mnohem lehčí než původní program, ze kterého vychází.
+Nabídka a popisek se řídí světlým nebo tmavým panelem.

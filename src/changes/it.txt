@@ -1,0 +1,322 @@
+mice = Mouse
+kbd = Tastiere
+head = Cuffie e altoparlanti
+pads = Controller
+more = e altri
+untried = Molti di questi non sono ancora stati provati sul dispositivo stesso.
+unc = non ancora confermato
+flevel = Livello della batteria corretto
+fcharge = Ricarica mostrata correttamente
+flink = Rilevamento e connessione corretti
+@v3.1
+Correzioni per ciò che avete segnalato dopo la 3.0, nuovi dispositivi e cose che avete chiesto. Grazie per tutte le segnalazioni!
+I componenti aggiuntivi possono supportare dispositivi: BatteryHub li mostra come i propri, con scheda, cronologia e avvisi.
+Ping, un nuovo componente ufficiale: il ping di un massimo di otto server sulla barra delle applicazioni.
+Carico e temperatura dei dischi nel componente Components, per ogni disco scelto.
+Carico e temperatura possono stare in un solo widget, per esempio 6% 44 °C.
+Nuove letture ogni 2, 5, 10 o 30 secondi, per una barra più tranquilla.
+Le icone delle temperature mostrano se si tratta di processore, scheda grafica o disco; le icone uguali hanno un numero.
+Le letture dei componenti possono essere anche una barra, o un’icona senza numero.
+I widget sono larghi solo quanto ciò che mostrano e cambiano misura con fluidità.
+Gli anelli dei componenti si muovono e cambiano colore con fluidità.
+«Non leggere questo dispositivo» lo lascia in pace, per esempio una tastiera che si sveglia ogni volta.
+Puoi scegliere la cartella di installazione.
+Una linea tratteggiata nei grafici dove non è stato misurato nulla.
+Copertine più nitide anche nelle schede grandi del componente Musica.
+Ogni disco e ogni altro widget dei componenti ha la sua riga in «La mia barra delle applicazioni».
+Il risultato della ricerca di aggiornamenti dei componenti appare nell’elenco, e le versioni precedenti hanno una pagina propria.
+Le impostazioni di un componente possono contenere un elenco da ampliare o ridurre.
+Un componente di esempio già pronto per un mouse, da cui iniziare il tuo.
+Meno lavoro ogni secondo: viene ridisegnato solo il widget che è cambiato.
+L’aggiornamento conosce già i futuri nomi dei file di installazione.
+Oltre 400 ricevitori e cavi noti da altri progetti aperti. L’elenco completo è in DEVICES.md.
+Il pannello mostra subito i dispositivi; poteva restare vuoto fino a dieci secondi.
+I widget non scivolano più di lato e non si ammucchiano su una barra che si nasconde da sola.
+Windows 10: un widget può stare di nuovo a sinistra, accanto a Start e alla ricerca.
+Il carico di alcune schede NVIDIA era troppo basso, e quello del processore ora corrisponde a Gestione attività.
+Windows su ARM: l’installazione e il programma non richiedono più Visual C++ Runtime.
+Un dispositivo senza posto sulla barra appare come icona accanto all’orologio invece di sparire.
+Le impostazioni dei componenti con più valori aprono un elenco.
+Un dispositivo rimosso non lascia vuoti, e un widget sparisce del tutto prima che gli altri si spostino.
+Un componente non ufficiale modificato funziona subito, senza riavviare BatteryHub.
+Nascondere il segno % non lascia più uno spazio.
+ATK X1 Ultimate 2.0: i DPI erano mostrati cinque volte troppo alti.
+Un menu contestuale più breve: dispositivi, widget, componenti e aggiorna si aprono di lato.
+Il sito ora è batteryhub.dev, con un pulsante nelle impostazioni.
+Le animazioni sono sempre attive; il loro interruttore non c’è più.
+@v3.0
+L’aggiornamento più grande finora: una nuova finestra per tutto, widget dove vuoi, componenti aggiuntivi e impostazioni per mouse e tastiera.
+Una nuova finestra con tutti i dispositivi, la loro cronologia e le statistiche, le impostazioni, una breve guida e 28 temi di colore.
+Cronologia della batteria di 30 giorni invece di 7.
+Ogni dispositivo è un widget a sé: trascinalo lungo la barra o sul desktop, uniscine diversi, bloccali o nascondili a schermo intero.
+Componenti aggiuntivi, ognuno installato, aggiornato e rimosso da solo.
+Componente Components: processore, scheda grafica, memoria, temperature e velocità di rete sulla barra.
+Componente Musica: cosa è in riproduzione, con pulsanti, quattro stili, vista a schermo intero e testi se li vuoi.
+Componente Microfono: un clic lo silenzia e lo riattiva.
+Puoi scrivere il tuo componente in qualsiasi linguaggio. Quelli non ufficiali non sono controllati da BatteryHub: usa solo quelli di cui ti fidi.
+Impostazioni del mouse: DPI, frequenza di polling, altezza di distacco, sospensione e altro, secondo il tuo mouse. La maggior parte dei modelli non è ancora stata provata sul dispositivo.
+Tasti e illuminazione per le tastiere PMO Wave 75 e MCHOSE G75 PRO V2.
+Cancellazione del rumore, suono ambientale o spento per le cuffie Sony.
+Test per mouse, tastiera e gamepad.
+Un promemoria serale di ricarica che aspetta la fine del gioco o del film, un avviso a carica completa e nuovi avvisi al 10% e al 5%.
+Un ritardo prima che la scheda si apra al passaggio del mouse.
+I controller Bluetooth inattivi possono essere scollegati dopo 10–60 minuti.
+Prova a leggere dispositivi sconosciuti: un esperimento, disattivato di norma.
+Invia un parere dal menu Aiuto.
+Un’installazione per Windows su ARM, non ancora provata su un computer del genere.
+La prima versione firmata. Il certificato è nuovo, quindi SmartScreen può ancora chiedere.
+La 3.0 fa di più e usa più memoria: circa 1,5 MB senza componenti e circa 4 MB con tutti e tre.
+Una cuffia poteva tenere sveglio il PC.
+L’avvio automatico dice perché non fa nulla quando BatteryHub deve girare come amministratore.
+Giapponese migliore, e corretti un arresto all’avvio e un blocco durante la lettura.
+Il widget non trema più sulla barra di Windows 10 quando un’icona lampeggia accanto all’orologio.
+I livelli di Collegamento al telefono sono letti in ogni lingua di Windows.
+@v2.9
+Una tua immagine dietro la scheda di ogni dispositivo.
+Dopo una nuova installazione BatteryHub chiede una volta se gli aggiornamenti vanno installati in silenzio.
+Il menu del widget si apre sopra un gioco a schermo intero.
+Il widget poteva mancare fino al riavvio di Esplora risorse.
+Mostrare il widget su un solo monitor funziona anche quando due monitor condividono una scheda.
+Gli aggiornamenti funzionano anche quando GitHub limita le richieste.
+La velocità di rete segue il colore delle icone.
+I valori salvati per i nuovi dispositivi si possono di nuovo togliere.
+@v2.8
+Le opzioni di visualizzazione di un dispositivo sono raggruppate, e puoi impostare valori per i nuovi dispositivi di ogni tipo.
+Bordi più morbidi sulla scheda.
+Una scheda aperta con un clic si chiude quando la barra si nasconde.
+@v2.7
+La scheda grafica mostra la sua memoria video: usata, libera e totale.
+Logitech G522, PRO X 2 e A20 X potevano mostrare un livello errato con G HUB attivo.
+@v2.6
+La velocità di rete occupa meno spazio: invio sopra ricezione.
+La scheda di rete mostra il traffico degli ultimi cinque minuti, e il suo menu apre un test di velocità nel browser.
+Un dispositivo sospeso o scollegato può restare, attenuato, con l’ultimo livello da 1 ora a 7 giorni.
+È evidenziato solo il dispositivo sotto il puntatore.
+I dati JSON per gli script dicono quando è stato misurato ogni livello.
+A volte il widget non appariva dopo l’accesso a Windows.
+La cronologia sopravvive a un file bloccato all’avvio, un monitor salvato è seguito quando diventa principale, e sono corretti diversi difetti dell’installazione.
+@v2.5
+Velocità di rete su una riga di larghezza fissa, così il widget non salta, e una curva per direzione sulla scheda.
+I grafici sono curve morbide invece di gradini.
+I DPI dei mouse Logitech sulla scheda.
+La temperatura del processore spariva dopo un riavvio.
+La temperatura della scheda grafica funziona con le schede AMD.
+Con la barra piena il widget controlla prima che gli anelli ci stiano, e l’avviso di spazio insufficiente appare una sola volta.
+Le voci del menu del widget si scelgono solo con il tasto sinistro.
+I pulsanti del pannello sono allineati e contengono i loro nomi.
+Due controller Xbox identici appaiono come due.
+La cronologia resta quando l’orologio viene portato indietro, e l’installazione controlla la propria versione.
+@v2.4
+Temperatura del processore sui PC fissi. Richiede un driver firmato e il tuo permesso una volta; entrambi si possono rimuovere.
+Scegli se una temperatura appare accanto al suo anello e da quale valore diventa rossa.
+Velocità di rete nel widget, disattivata di norma.
+Etichette per i dispositivi dello stesso tipo, per distinguere due mouse.
+Un suono al 20% e al 10%, anche da un tuo file.
+Una barra della batteria, e un interruttore e una dimensione per la percentuale.
+Le letture possono fermarsi durante un gioco a schermo intero.
+Molta meno memoria e meno processore, perché la temperatura della scheda grafica ora viene da Windows.
+Ogni disposizione per auricolari corrisponde al suo nome nello stile ad anelli, e gli anelli delle temperature non coprono più le etichette.
+La disinstallazione non lascia più aperta una finestra di console.
+@v2.3.1
+Nello stile ad anelli una temperatura ha un anello proprio accanto a quello del carico.
+La temperatura del processore segnava sempre 17 °C su alcuni PC. Un sensore che non cambia mai non viene più usato.
+@v2.3
+Mouse Razer: i livelli di DPI sulla scheda. Clic per cambiare, clic destro per modificare il valore.
+Temperature del processore e delle schede NVIDIA, in °C o °F.
+Bengalese, e così le lingue sono 22.
+I dispositivi scollegati sono segnati nel pannello.
+Stile ad anelli: la tua icona non sta più su un quadrato colorato.
+Il rapporto diagnostico viene scritto anche se un dispositivo non risponde.
+Le tastiere AULA e MCHOSE possono andare in sospensione quando nessuno usa il PC.
+Windows 10: il widget sta a sinistra di «Notizie e interessi» invece che sopra.
+I livelli di Collegamento al telefono e l’eliminare, ignorare e unire dispositivi sono più affidabili.
+@v2.2
+Cuffie collegate tramite BlueCaster.
+La scheda mostra quanto è vecchia una lettura.
+Dati JSON di tutti i dispositivi per script e altri programmi.
+Sugli altri monitor i widget non vengono toccati mentre la barra è nascosta.
+Le traduzioni più lunghe stanno nelle informazioni del dispositivo.
+La finestra dello strumento diagnostico si apre davanti e non dietro.
+Meno di 1 MB di memoria in Gestione attività, perché BatteryHub restituisce ciò che non gli serve.
+Il carico della scheda grafica viene da Windows, e questo risparmia memoria e processore.
+Le cuffie Bluetooth lette da BatteryHub stesso sono interrogate ogni 5 minuti invece che ogni minuto.
+Una Razer Barracuda X (2022) che non risponde è interrogata meno spesso, quindi può metterci fino a 5 minuti ad apparire.
+@v2.1.1
+Un’opzione per mostrare il livello dei controller PlayStation via Bluetooth. Alcuni giochi poi ignorano il controller finché non lo spegni e riaccendi.
+Un avviso prima di unire dispositivi di tipo diverso.
+Il menu contestuale era vuoto se aperto da un’icona accanto all’orologio.
+I controller PlayStation via Bluetooth non smettono più di funzionare in alcuni giochi.
+Una barra nascosta può di nuovo uscire dal bordo dove sta il widget.
+Separare connessioni unite riporta le loro impostazioni e la cronologia precedenti.
+I controller PlayStation via Bluetooth mostrano ?, a meno che quell’opzione, Steam o un gioco non li abbia cambiati.
+@v2.1
+Il livello della batteria del telefono da Collegamento al telefono di Microsoft.
+Disposizioni per auricolari: sinistro e destro separati, con barre, su due righe o una sola percentuale.
+Livelli in verde, giallo o rosso.
+Una scheda grigia, se la preferisci.
+Fino a 8 posti nell’area accanto all’orologio.
+L’installazione e il resto dei menu sono tradotti in tutte le 22 lingue.
+La barra viene controllata molto meno, le animazioni costano molto meno e la memoria è intorno a 1–1,5 MB.
+Con poco spazio il widget poteva passare senza fine da uno stile all’altro e occupare un intero core del processore.
+Il widget sta a sinistra del meteo e dei widget di altri programmi invece di nascondersi.
+Le icone accanto all’orologio sostituiscono il widget solo dopo circa 15 secondi senza spazio.
+Il widget con processore, scheda grafica e memoria si nasconde e torna con la barra.
+Le connessioni separate si possono unire di nuovo.
+La cronologia resta corretta quando l’orologio viene portato indietro o due salvataggi si incrociano.
+Download degli aggiornamenti più sicuri.
+Le false letture del 100% dei controller sono ignorate.
+@v2.0
+Processore, scheda grafica e memoria sulla barra, con una scheda degli ultimi cinque minuti.
+Avvisi di batteria per ogni dispositivo: un livello tuo, e la vibrazione per i controller.
+Un dispositivo può restare sulla barra quando si scollega.
+Ogni monitor può avere il suo widget, con stile e dispositivi propri.
+I livelli scorrono, gli anelli crescono e si restringono, e gli stili cambiano con un’animazione.
+Icone per il resto del menu contestuale.
+Il widget può stare nell’area accanto all’orologio.
+La finestra per chiedere il supporto di un dispositivo è tradotta.
+Senza spazio il widget passa prima agli anelli, e alle icone accanto all’orologio solo se nemmeno quelli ci stanno.
+Il widget non resta più invisibile su un secondo monitor finché non ci passa il mouse.
+Le icone di altri programmi non causano più un falso «senza spazio».
+StartAllBack: il dispositivo all’estremità non è più tagliato.
+Disposizione compatta: i livelli stanno su una riga.
+La scheda segue il colore della barra.
+Una connessione spenta può essere unita a un’altra.
+@v1.9.2
+Stile ad anelli: un livello sconosciuto mostra «?» invece di sembrare 0%.
+Una scheda fissata con un clic resta con il suo dispositivo.
+Le connessioni unite non vengono più dimenticate, e una spenta non sostituisce più quella mostrata.
+Le tue icone brillano nella forma dell’immagine, e un file non caricato si può scegliere di nuovo.
+«Elimina dispositivo» non sparisce più in una finestra stretta.
+@v1.9.1
+Rumeno, scelto da solo su un Windows in rumeno.
+BatteryHub propone una volta di unire due connessioni con lo stesso nome.
+La separazione resta sul dispositivo che conserva le letture, e l’elenco si aggiorna subito.
+Scheda al clic: il passaggio del mouse funziona di nuovo, e scegli come si chiude la scheda.
+Basta falsi «spazio insufficiente» con due monitor o quando Windows mostra la sua icona di microfono, posizione o fotocamera.
+@v1.9
+Il widget è disegnato per ogni monitor nella misura e direzione giuste.
+Ogni barra può avere posizione, altezza e ordine dei dispositivi propri.
+Il widget può stare prima delle icone, o dove lo sposti con il mouse.
+Stile ad anelli, animazione di ricarica, icona luminosa e posizioni bloccate.
+Una tua icona per ogni dispositivo, da un file immagine.
+Piccole icone mostrano come è collegato un dispositivo: Wi-Fi, Bluetooth o USB.
+Nello stile ad anelli un fulmine verde prende posto nell’anello durante la ricarica.
+La scheda può aprirsi con un clic.
+Due connessioni di un dispositivo si possono unire, con una cronologia e un livello.
+L’elenco dei dispositivi non supportati dice perché non si possono leggere.
+Telefoni: «in carica» finisce se il livello resta uguale per 10 minuti.
+Le richieste per i dispositivi ora vanno nel forum su Discord.
+Una Logitech G435 che non risponde è lasciata in pace per 15 minuti, così può andare in sospensione.
+Il widget resta visibile su una seconda barra con StartAllBack, e i brevi cambi accanto all’orologio non lo spostano più.
+Il widget non sparisce più mentre il suo menu è aperto.
+@v1.8
+BatteryHub è gratis e lo resterà. Se l’hai pagato, chiedi il rimborso al venditore.
+Al passaggio del mouse scegli la scheda, un breve suggerimento o nulla; il grafico e il tempo rimasto si possono togliere.
+«Solo batteria» mostra il livello e non registra nulla per quel dispositivo.
+I dispositivi non collegati si possono eliminare nel pannello.
+Telefoni via Bluetooth, come esperimento. Provato su un iPhone 16.
+Per i telefoni che non lo dicono, un livello che sale può valere come ricarica.
+Il widget può stare a sinistra, accanto alle icone o a destra.
+Con la barra piena il widget si nasconde, o i livelli passano a icone accanto all’orologio finché c’è spazio.
+Disposizione compatta: icone sopra le percentuali.
+Funziona con Stardock Start11.
+L’icona accanto all’orologio può nascondersi quando nulla è collegato.
+Un menu contestuale più breve, con aggiornamenti, versioni precedenti e link in Aiuto.
+Il widget non sparisce più fino a un minuto dopo essersi allargato.
+Gli aggiornamenti vengono solo dalla pagina di BatteryHub su GitHub.
+@v1.7.6
+Una tastiera o un mouse sospesi su un ricevitore Logi Bolt restano nell’elenco.
+Un colore per l’icona di ogni dispositivo: quello della barra, del marchio o il tuo.
+Entrambi gli auricolari nel menu contestuale, ognuno rosso per conto suo.
+Il menu contestuale resta aperto su una barra nascosta anche con StartAllBack.
+@v1.7.5
+I numeri sono scritti come nella tua lingua.
+Il menu appartiene al widget cliccato, quindi resta aperto sulle barre nascoste.
+Il tempo rimasto non è più troppo lungo dopo la ricarica.
+@v1.7.4
+Il widget non sparisce più su un altro monitor dietro una finestra senza bordi come Wallpaper Engine.
+@v1.7.3
+Il pannello è in cima al menu ed elenca ogni dispositivo con una cronologia, anche se non collegato.
+I livelli di entrambi gli auricolari sulla barra e nella scheda, e della custodia per gli AirPods.
+Il widget funziona su barre verticali e nascoste e su quelle di altri monitor.
+La scheda diventa rossa a livello basso, e il passaggio tra dispositivi è più fluido.
+@v1.7.2
+I nomi dei ricevitori e il lato di uno schermo sono tradotti.
+@v1.7.1
+I dispositivi entrano ed escono dalla barra con un salto, e gli altri fanno loro posto.
+Portoghese migliore per il Brasile.
+@v1.7
+21 lingue, scelte in base alla lingua di Windows.
+Trascina i dispositivi sulla barra nell’ordine che vuoi.
+Nascondi un dispositivo dalla barra.
+Gli auricolari hanno la loro icona, e ognuno il suo grafico nella scheda.
+Un nuovo aspetto per il pannello, e una previsione per ogni ora nel grafico della scheda.
+I dispositivi non visti per 7 giorni sono dimenticati, e gli orari seguono il tuo fuso.
+@v1.6.1
+L’aggiornamento ogni 1 o 5 minuti funziona di nuovo.
+@v1.6
+Una nuova installazione: installa, aggiorna, torna a una versione precedente o disinstalla, tenendo impostazioni e cronologia.
+Un pannello per ogni dispositivo: grafico di 7 giorni, ricariche, durata della batteria e tempo rimasto.
+La cronologia resta per 7 giorni, anche dopo i riavvii.
+Dai un tuo nome a un dispositivo e ricevi un avviso al 5%.
+Funziona con la barra a sinistra o a destra.
+La scheda richiede circa un decimo del tempo di processore.
+Un aggiornamento si installa solo se la sua somma di controllo corrisponde.
+@v1.5
+I ricevitori Logitech funzionano senza G HUB.
+Sugli altri monitor il widget sta proprio accanto all’orologio.
+I livelli possono essere icone accanto all’orologio.
+Una scheda al passaggio del mouse, con il livello e un grafico delle ultime 24 ore.
+Il widget lascia spazio ai widget di altri programmi sulla barra.
+Può girare una sola copia, e usa ancora meno memoria.
+@v1.4.1
+Realizzato con gli strumenti più recenti. Nel funzionamento non cambia nulla.
+@v1.4
+Gli aggiornamenti possono installarsi in silenzio in background.
+@v1.3.3
+Uno strumento diagnostico che registra ciò che un dispositivo invia, per le richieste.
+@v1.3.1
+Le richieste per un dispositivo indicano la versione giusta.
+@v1.3
+Una nuova icona in bianco e nero.
+Il widget si sposta lungo la barra a passi più fini, e anche su o giù.
+BatteryHub è tra le app installate di Windows e si può disinstallare da lì.
+Si avvia su un Windows pulito, senza altro da installare.
+La ricerca automatica di aggiornamenti arriva 2 secondi dopo l’avvio invece di 20.
+@v1.2.2
+Dopo un aggiornamento BatteryHub dice una volta quale versione avevi e quale hai ora.
+Il widget non lampeggia più sulla barra principale quando va su un altro monitor.
+@v1.2.1
+Scegli il monitor su cui appare il widget.
+Il widget può stare più lontano dall’orologio, per lasciare spazio ad altri.
+Uno sfondo dietro il testo, per le barre trasparenti.
+@v1.2
+Chiedi il supporto per un dispositivo dal menu. La richiesta la invii tu; l’app non invia nulla.
+L’avvio con Windows si attiva e disattiva nel menu.
+BatteryHub può cercare aggiornamenti all’avvio.
+Un suggerimento più breve.
+@v1.1
+Cerca aggiornamenti dal menu. Il download è controllato prima dell’installazione.
+Circa 0,2 MB di memoria a riposo, invece di 1,1 MB.
+L’installazione ringrazia e si chiude da sola dopo 5 secondi.
+@v1.0.1.1
+Dopo un riavvio di Esplora risorse potevano esserci due widget uno sull’altro.
+Nessuna icona lampeggia più accanto all’orologio mentre la barra si prepara.
+L’installazione capisce i numeri di versione in quattro parti.
+@v1.0.1
+Quando il widget non si può collocare, BatteryHub mostra un’icona per ogni dispositivo accanto all’orologio.
+Test automatici controllano la lettura dei dispositivi a ogni modifica.
+Quando stacchi un ricevitore o un cavo, il suo dispositivo sparisce subito.
+I dispositivi Bluetooth appaiono e spariscono appena si collegano e scollegano.
+Un cambio di dispositivi durante una lettura non va più perso.
+Cuffie e mouse dietro un ricevitore appaiono circa 10 secondi dopo l’accensione.
+Gli AirPods sono mostrati solo mentre sono collegati a questo PC.
+Il widget è disegnato correttamente dopo lo schermo intero, un cambio di tema e un riavvio di Esplora risorse.
+@v1.0
+La prima versione.
+Un’icona e una percentuale sulla barra per ogni dispositivo, con nome e stato di carica al passaggio del mouse.
+Un menu contestuale con un livello di avviso per ogni dispositivo e la frequenza di aggiornamento.
+Un fulmine verde in carica, uno blu al 100% e numeri rossi a livello basso.
+Collegamenti, e l’avvio con Windows se lo vuoi.
+Molto più leggero del programma originale su cui si basa.
+Il menu e il suggerimento seguono la barra chiara o scura.

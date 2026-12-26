@@ -1,0 +1,322 @@
+mice = Chuột
+kbd = Bàn phím
+head = Tai nghe và loa
+pads = Tay cầm
+more = và nhiều nữa
+untried = Nhiều thiết bị trong số đó chưa được thử trực tiếp.
+unc = chưa được xác nhận
+flevel = Đã sửa mức pin
+fcharge = Hiển thị đúng trạng thái sạc
+flink = Đã sửa nhận diện và kết nối
+@v3.1
+Sửa những gì bạn báo sau bản 3.0, thêm thiết bị mới và những điều bạn yêu cầu. Cảm ơn mọi báo cáo!
+Tiện ích có thể hỗ trợ thiết bị: BatteryHub hiển thị chúng như thiết bị của mình, với thẻ, lịch sử và cảnh báo.
+Ping, một tiện ích chính thức mới: ping của tối đa tám máy chủ trên thanh tác vụ.
+Mức tải và nhiệt độ ổ đĩa trong tiện ích Components, cho từng ổ bạn chọn.
+Mức tải và nhiệt độ có thể chung một widget, ví dụ 6% 44 °C.
+Giá trị mới mỗi 2, 5, 10 hoặc 30 giây, để thanh tác vụ yên tĩnh hơn.
+Biểu tượng nhiệt độ cho biết đó là bộ xử lý, card đồ họa hay ổ đĩa; biểu tượng giống nhau được đánh số.
+Giá trị của tiện ích cũng có thể là một thanh, hoặc biểu tượng không có số.
+Widget chỉ rộng bằng nội dung của nó, và co giãn mượt mà.
+Vòng tròn của tiện ích chuyển động và đổi màu mượt mà.
+“Không đọc thiết bị này” để yên một thiết bị, ví dụ bàn phím cứ bị đánh thức mỗi lần.
+Bạn có thể chọn thư mục cài đặt.
+Đường nét đứt trong biểu đồ ở những chỗ không có số đo.
+Ảnh bìa sắc nét hơn cả trên thẻ lớn của tiện ích Nhạc.
+Mỗi ổ đĩa và mỗi widget tiện ích khác có một dòng riêng trong “Thanh tác vụ của tôi”.
+Kết quả kiểm tra cập nhật tiện ích hiện ngay trong danh sách, và các phiên bản cũ có trang riêng.
+Cài đặt của tiện ích có thể chứa một danh sách để thêm và bớt mục.
+Một tiện ích mẫu hoàn chỉnh cho chuột, để bạn bắt đầu tiện ích của mình.
+Ít việc hơn mỗi giây: chỉ widget thay đổi mới được vẽ lại.
+Trình cập nhật đã biết tên tương lai của các tệp cài đặt.
+Hơn 400 đầu thu và cáp được biết từ các dự án mở khác. Danh sách đầy đủ có trong DEVICES.md.
+Bảng điều khiển hiện thiết bị ngay; trước đây có thể trống tới mười giây.
+Widget không còn trôi sang bên hay chồng lên nhau trên thanh tác vụ tự ẩn.
+Windows 10: widget lại có thể nằm bên trái, cạnh Start và tìm kiếm.
+Mức tải của vài card NVIDIA từng quá thấp, và mức tải bộ xử lý nay khớp với Trình quản lý Tác vụ.
+Windows trên ARM: trình cài đặt và chương trình không còn cần Visual C++ Runtime.
+Thiết bị không có chỗ trên thanh tác vụ hiện thành biểu tượng cạnh đồng hồ thay vì biến mất.
+Cài đặt tiện ích có nhiều giá trị sẽ mở một danh sách.
+Thiết bị bị gỡ không để lại khoảng trống, và widget biến mất hẳn trước khi các widget khác di chuyển.
+Tiện ích không chính thức đã sửa hoạt động ngay, không cần khởi động lại BatteryHub.
+Ẩn ký hiệu % không còn để lại khoảng trống.
+ATK X1 Ultimate 2.0: DPI từng hiện cao gấp năm lần.
+Menu chuột phải ngắn hơn: thiết bị, widget, tiện ích và làm mới mở ra bên cạnh.
+Trang web nay là batteryhub.dev, có nút trong phần cài đặt.
+Hiệu ứng động luôn bật; công tắc của chúng đã được bỏ.
+@v3.0
+Bản cập nhật lớn nhất đến nay: cửa sổ mới cho mọi thứ, widget đặt ở bất cứ đâu, tiện ích, và cài đặt chuột, bàn phím.
+Cửa sổ mới với mọi thiết bị, lịch sử và thống kê, cài đặt, phần giới thiệu ngắn và 28 chủ đề màu.
+Lịch sử pin 30 ngày thay vì 7.
+Mỗi thiết bị là một widget riêng: kéo trên thanh tác vụ hoặc ra màn hình nền, ghép nhiều cái, khóa lại hoặc ẩn khi toàn màn hình.
+Các tiện ích, mỗi cái được cài, cập nhật và gỡ riêng.
+Tiện ích Components: bộ xử lý, card đồ họa, bộ nhớ, nhiệt độ và tốc độ mạng trên thanh tác vụ.
+Tiện ích Nhạc: bài đang phát, các nút, bốn kiểu, chế độ toàn màn hình và lời bài hát nếu muốn.
+Tiện ích Micrô: một lần bấm để tắt và bật tiếng.
+Bạn có thể viết tiện ích của mình bằng bất kỳ ngôn ngữ nào. BatteryHub không kiểm tra tiện ích không chính thức, nên chỉ dùng cái bạn tin tưởng.
+Cài đặt chuột: DPI, tần số gửi tín hiệu, độ cao nhấc chuột, chế độ ngủ và nhiều nữa, tùy chuột cho phép. Hầu hết các mẫu chưa được thử trực tiếp.
+Gán phím và đèn cho bàn phím PMO Wave 75 và MCHOSE G75 PRO V2.
+Chống ồn, âm thanh xung quanh hoặc tắt cho tai nghe Sony.
+Kiểm tra chuột, bàn phím và tay cầm.
+Nhắc sạc buổi tối, chờ trò chơi hoặc phim kết thúc, thông báo khi sạc đầy, và cảnh báo lại ở 10% và 5%.
+Độ trễ trước khi thẻ mở ra khi rê chuột.
+Tay cầm Bluetooth không dùng có thể ngắt kết nối sau 10 đến 60 phút.
+Thử đọc thiết bị không rõ: tính năng thử nghiệm, mặc định tắt.
+Gửi góp ý từ menu Trợ giúp.
+Trình cài đặt cho Windows trên ARM, chưa được thử trên máy như vậy.
+Bản phát hành đầu tiên có chữ ký. Chứng chỉ còn mới nên SmartScreen vẫn có thể hỏi.
+Bản 3.0 làm được nhiều hơn và dùng nhiều bộ nhớ hơn: khoảng 1,5 MB khi không có tiện ích, khoảng 4 MB với cả ba.
+Tai nghe có thể khiến máy tính không ngủ được.
+Tự khởi động cho biết vì sao nó không làm gì khi BatteryHub phải chạy với quyền quản trị viên.
+Tiếng Nhật tốt hơn, và sửa lỗi sập khi khởi động cùng lỗi treo khi đọc.
+Widget không còn rung trên thanh tác vụ Windows 10 khi một biểu tượng cạnh đồng hồ nhấp nháy.
+Mức pin từ Liên kết Điện thoại được đọc trong mọi ngôn ngữ Windows.
+@v2.9
+Ảnh của riêng bạn phía sau thẻ của từng thiết bị.
+Sau khi cài mới, BatteryHub hỏi một lần có nên cài cập nhật âm thầm không.
+Menu của widget mở được bên trên trò chơi toàn màn hình.
+Widget có thể không hiện cho đến khi khởi động lại Explorer.
+Hiện widget chỉ trên một màn hình vẫn hoạt động khi hai màn hình dùng chung một card.
+Cập nhật vẫn hoạt động khi GitHub giới hạn số yêu cầu.
+Tốc độ mạng theo màu biểu tượng.
+Mặc định đã lưu cho thiết bị mới có thể được gỡ lại.
+@v2.8
+Tùy chọn hiển thị của thiết bị được gom nhóm, và bạn có thể đặt mặc định cho thiết bị mới của từng loại.
+Các cạnh trên thẻ mượt hơn.
+Thẻ mở bằng cách bấm sẽ đóng khi thanh tác vụ ẩn đi.
+@v2.7
+Thẻ của card đồ họa hiện bộ nhớ video: đã dùng, còn trống và tổng.
+Logitech G522, PRO X 2 và A20 X có thể hiện sai mức pin khi G HUB đang chạy.
+@v2.6
+Tốc độ mạng chiếm ít chỗ hơn: tải lên nằm trên tải xuống.
+Thẻ mạng hiện lưu lượng năm phút qua, và menu của nó mở phép đo tốc độ trong trình duyệt.
+Thiết bị đang ngủ hoặc đã ngắt có thể ở lại, mờ đi, với mức pin cuối từ 1 giờ đến 7 ngày.
+Chỉ thiết bị dưới con trỏ được làm nổi bật.
+Dữ liệu JSON cho tập lệnh cho biết mỗi mức pin được đo khi nào.
+Đôi khi widget không hiện sau khi đăng nhập Windows.
+Lịch sử pin vẫn còn khi tệp bị khóa lúc khởi động, màn hình đã lưu vẫn được theo khi nó thành màn hình chính, và vài lỗi cài đặt đã được sửa.
+@v2.5
+Tốc độ mạng trên một dòng có chiều rộng cố định để widget không nhảy, và mỗi hướng một đường cong trên thẻ.
+Biểu đồ là đường cong mượt thay vì bậc thang.
+DPI của chuột Logitech trên thẻ.
+Nhiệt độ bộ xử lý từng biến mất sau khi khởi động lại.
+Nhiệt độ card đồ họa hoạt động trên card AMD.
+Khi thanh tác vụ đầy, widget kiểm tra trước xem vòng tròn có vừa không, và thông báo hết chỗ chỉ đến một lần.
+Các mục trong menu của widget chỉ được chọn bằng nút trái.
+Các nút trong bảng điều khiển thẳng hàng và vừa tên.
+Hai tay cầm Xbox giống nhau hiện thành hai.
+Lịch sử được giữ khi chỉnh lùi đồng hồ, và trình cài đặt kiểm tra phiên bản của chính nó.
+@v2.4
+Nhiệt độ bộ xử lý trên máy tính để bàn. Cần một trình điều khiển có chữ ký và sự cho phép của bạn một lần; cả hai đều gỡ được.
+Bạn chọn nhiệt độ có hiện cạnh vòng tròn không và chuyển đỏ từ mức nào.
+Tốc độ mạng trong widget, mặc định tắt.
+Nhãn cho các thiết bị cùng loại, để phân biệt hai con chuột.
+Âm thanh ở 20% và 10%, dùng cả tệp của bạn.
+Thanh pin, cùng công tắc và cỡ chữ cho phần trăm.
+Việc đọc có thể tạm dừng khi trò chơi toàn màn hình.
+Ít bộ nhớ và bộ xử lý hơn nhiều, vì nhiệt độ card đồ họa nay lấy thẳng từ Windows.
+Mỗi bố cục tai nghe nhét tai trông đúng như tên ở kiểu vòng tròn, và vòng nhiệt độ không còn che nhãn.
+Gỡ cài đặt không còn để lại cửa sổ dòng lệnh.
+@v2.3.1
+Ở kiểu vòng tròn, nhiệt độ có vòng riêng cạnh vòng mức tải.
+Nhiệt độ bộ xử lý luôn là 17 °C trên một số máy. Cảm biến không bao giờ đổi sẽ không được dùng nữa.
+@v2.3
+Chuột Razer: các nấc DPI trên thẻ. Bấm để đổi, chuột phải để sửa giá trị.
+Nhiệt độ bộ xử lý và card đồ họa NVIDIA, theo °C hoặc °F.
+Tiếng Bengal, tổng cộng 22 ngôn ngữ.
+Thiết bị đã ngắt được đánh dấu trong bảng điều khiển.
+Kiểu vòng tròn: biểu tượng của bạn không còn nằm trên ô vuông màu.
+Báo cáo chẩn đoán vẫn được ghi khi một thiết bị không trả lời.
+Bàn phím AULA và MCHOSE có thể ngủ khi không ai dùng máy.
+Windows 10: widget nằm bên trái “Tin tức và mối quan tâm” thay vì đè lên.
+Mức pin từ Liên kết Điện thoại, và việc xóa, bỏ qua, ghép thiết bị đáng tin cậy hơn.
+@v2.2
+Tai nghe kết nối qua BlueCaster.
+Thẻ cho biết giá trị đã cũ bao lâu.
+Dữ liệu JSON của mọi thiết bị cho tập lệnh và chương trình khác.
+Trên màn hình khác, widget không bị động tới khi thanh tác vụ đang ẩn.
+Bản dịch dài hơn vừa trong thông tin thiết bị.
+Cửa sổ công cụ chẩn đoán mở ở phía trước thay vì phía sau.
+Dưới 1 MB bộ nhớ trong Trình quản lý Tác vụ, vì BatteryHub trả lại phần không cần.
+Mức tải card đồ họa lấy thẳng từ Windows, tiết kiệm bộ nhớ và bộ xử lý.
+Tai nghe Bluetooth do BatteryHub tự đọc được hỏi mỗi 5 phút thay vì mỗi phút.
+Razer Barracuda X (2022) không trả lời sẽ được hỏi thưa hơn, nên có thể mất tới 5 phút mới hiện.
+@v2.1.1
+Tùy chọn hiện mức pin tay cầm PlayStation qua Bluetooth. Một số trò chơi sau đó bỏ qua tay cầm cho đến khi tắt và bật lại.
+Cảnh báo trước khi ghép thiết bị khác loại.
+Menu chuột phải từng trống khi mở từ biểu tượng cạnh đồng hồ.
+Tay cầm PlayStation qua Bluetooth không còn ngừng hoạt động trong một số trò chơi.
+Thanh tác vụ ẩn lại có thể trượt ra ở cạnh có widget.
+Tách các kết nối đã ghép sẽ khôi phục cài đặt và lịch sử trước đó.
+Tay cầm PlayStation qua Bluetooth hiện ?, trừ khi tùy chọn đó, Steam hoặc một trò chơi đã chuyển chế độ.
+@v2.1
+Mức pin điện thoại từ Liên kết Điện thoại của Microsoft.
+Bố cục tai nghe nhét tai: trái và phải riêng, có thanh, hai dòng, hoặc một phần trăm.
+Mức pin màu xanh, vàng hoặc đỏ.
+Thẻ màu xám, nếu bạn muốn.
+Tối đa 8 chỗ trong vùng cạnh đồng hồ.
+Trình cài đặt và các menu còn lại được dịch sang cả 22 ngôn ngữ.
+Thanh tác vụ được kiểm tra ít hơn nhiều, hiệu ứng nhẹ hơn nhiều, và bộ nhớ khoảng 1 đến 1,5 MB.
+Khi ít chỗ, widget có thể chuyển mãi giữa hai kiểu và chiếm trọn một lõi bộ xử lý.
+Widget nằm bên trái phần thời tiết và widget của chương trình khác thay vì ẩn đi.
+Biểu tượng cạnh đồng hồ chỉ thay widget sau khoảng 15 giây không có chỗ.
+Widget bộ xử lý, card đồ họa và bộ nhớ ẩn và hiện cùng thanh tác vụ.
+Các kết nối đã tách có thể ghép lại.
+Lịch sử pin vẫn đúng khi chỉnh lùi đồng hồ hoặc hai lần lưu trùng nhau.
+Tải cập nhật an toàn hơn.
+Giá trị 100% sai của tay cầm bị bỏ qua.
+@v2.0
+Bộ xử lý, card đồ họa và bộ nhớ trên thanh tác vụ, với thẻ của năm phút qua.
+Cảnh báo pin cho từng thiết bị: mức của riêng bạn, và rung ở tay cầm.
+Thiết bị có thể ở lại thanh tác vụ khi ngắt kết nối.
+Mỗi màn hình có thể có widget riêng, với kiểu và thiết bị riêng.
+Mức pin trượt, vòng tròn to nhỏ dần, và kiểu thay đổi kèm hiệu ứng.
+Biểu tượng cho phần còn lại của menu chuột phải.
+Widget có thể nằm trong vùng cạnh đồng hồ.
+Cửa sổ yêu cầu hỗ trợ thiết bị đã được dịch.
+Khi hết chỗ, widget chuyển sang vòng tròn trước, và chỉ thành biểu tượng cạnh đồng hồ khi vòng tròn cũng không vừa.
+Widget không còn vô hình trên màn hình thứ hai cho đến khi chuột đi qua.
+Biểu tượng của chương trình khác không còn gây báo nhầm “hết chỗ”.
+StartAllBack: thiết bị ngoài cùng không còn bị cắt.
+Bố cục gọn: các mức pin nằm trên một hàng.
+Thẻ theo màu của thanh tác vụ.
+Kết nối đã tắt có thể ghép với kết nối khác.
+@v1.9.2
+Kiểu vòng tròn: mức chưa rõ hiện “?” thay vì trông như 0%.
+Thẻ ghim bằng cách bấm ở lại với thiết bị của nó.
+Kết nối đã ghép không còn bị quên, và kết nối đã tắt không còn thay cho kết nối đang hiện.
+Biểu tượng của bạn phát sáng theo hình ảnh, và tệp không tải được có thể chọn lại.
+“Xóa thiết bị” không còn biến mất trong cửa sổ hẹp.
+@v1.9.1
+Tiếng Romania, tự chọn trên Windows tiếng Romania.
+BatteryHub đề nghị một lần việc ghép hai kết nối trùng tên.
+Khi tách, bạn ở lại với thiết bị giữ các giá trị, và danh sách làm mới ngay.
+Thẻ khi bấm: rê chuột hoạt động trở lại, và bạn chọn cách thẻ đóng.
+Không còn báo nhầm “không đủ chỗ” với hai màn hình hoặc khi Windows hiện biểu tượng micrô, vị trí hay camera.
+@v1.9
+Widget được vẽ đúng cỡ và hướng cho từng màn hình.
+Mỗi thanh tác vụ có thể có vị trí, chiều cao và thứ tự thiết bị riêng.
+Widget có thể nằm trước các biểu tượng, hoặc nơi bạn dời nó bằng chuột.
+Kiểu vòng tròn, hiệu ứng sạc, biểu tượng phát sáng và khóa vị trí.
+Biểu tượng riêng cho từng thiết bị, từ một tệp ảnh.
+Biểu tượng nhỏ cho biết thiết bị kết nối thế nào: Wi-Fi, Bluetooth hay USB.
+Ở kiểu vòng tròn, tia chớp xanh nằm trong vòng khi sạc.
+Thẻ có thể mở khi bấm.
+Hai kết nối của một thiết bị có thể ghép lại, với một lịch sử và một mức pin.
+Danh sách thiết bị không được hỗ trợ cho biết vì sao không đọc được.
+Điện thoại: “đang sạc” kết thúc khi mức pin không đổi trong 10 phút.
+Yêu cầu thiết bị nay được gửi tới diễn đàn trên Discord.
+Logitech G435 không trả lời được để yên 15 phút để nó có thể ngủ.
+Widget vẫn hiện trên thanh tác vụ thứ hai với StartAllBack, và thay đổi ngắn cạnh đồng hồ không còn dời nó.
+Widget không còn biến mất khi menu của nó đang mở.
+@v1.8
+BatteryHub miễn phí và sẽ luôn như vậy. Nếu bạn đã trả tiền, hãy đòi người bán hoàn lại.
+Khi rê chuột, bạn chọn thẻ, gợi ý ngắn hoặc không gì cả; biểu đồ và thời gian còn lại có thể tắt.
+“Chỉ pin” chỉ hiện mức pin và không ghi lại gì về thiết bị đó.
+Thiết bị không kết nối có thể xóa trong bảng điều khiển.
+Điện thoại qua Bluetooth, dạng thử nghiệm. Đã thử trên iPhone 16.
+Với điện thoại không báo sạc, mức pin tăng có thể được coi là đang sạc.
+Widget có thể nằm bên trái, cạnh các biểu tượng hoặc bên phải.
+Khi thanh tác vụ đầy, widget ẩn đi, hoặc mức pin chuyển vào biểu tượng cạnh đồng hồ cho đến khi có chỗ.
+Bố cục gọn: biểu tượng nằm trên phần trăm.
+Hoạt động với Stardock Start11.
+Biểu tượng cạnh đồng hồ có thể ẩn khi không có gì kết nối.
+Menu chuột phải ngắn hơn, với cập nhật, phiên bản cũ và liên kết trong Trợ giúp.
+Widget không còn biến mất tới một phút sau khi rộng ra.
+Cập nhật chỉ đến từ trang GitHub của chính BatteryHub.
+@v1.7.6
+Bàn phím hoặc chuột đang ngủ trên đầu thu Logi Bolt vẫn ở trong danh sách.
+Màu cho biểu tượng từng thiết bị: màu thanh tác vụ, màu thương hiệu hoặc màu của bạn.
+Cả hai tai nghe trong menu chuột phải, mỗi bên chuyển đỏ riêng.
+Menu chuột phải vẫn mở trên thanh tác vụ ẩn cả với StartAllBack.
+@v1.7.5
+Số được viết theo cách của ngôn ngữ bạn.
+Menu thuộc về widget bạn đã bấm, nên vẫn mở trên thanh tác vụ ẩn.
+Thời gian còn lại không còn quá dài sau khi sạc.
+@v1.7.4
+Widget không còn biến mất trên màn hình khác sau một cửa sổ không viền như Wallpaper Engine.
+@v1.7.3
+Bảng điều khiển nằm đầu menu và liệt kê mọi thiết bị có lịch sử, cả khi không kết nối.
+Mức pin của cả hai tai nghe trên thanh tác vụ và thẻ, với AirPods cả hộp sạc.
+Widget hoạt động trên thanh tác vụ dọc, thanh ẩn và trên các màn hình khác.
+Thẻ chuyển đỏ khi pin yếu, và việc chuyển giữa các thiết bị mượt hơn.
+@v1.7.2
+Tên đầu thu và phía của màn hình đã được dịch.
+@v1.7.1
+Thiết bị nhảy vào và ra khỏi thanh tác vụ, các thiết bị khác nhường chỗ.
+Tiếng Bồ Đào Nha cho Brazil tốt hơn.
+@v1.7
+21 ngôn ngữ, chọn theo ngôn ngữ Windows.
+Kéo các thiết bị trên thanh tác vụ theo thứ tự bạn thích.
+Ẩn một thiết bị khỏi thanh tác vụ.
+Tai nghe nhét tai có biểu tượng riêng, và mỗi bên có biểu đồ riêng trên thẻ.
+Diện mạo mới cho bảng điều khiển, và dự báo từng giờ trong biểu đồ của thẻ.
+Thiết bị không thấy trong 7 ngày sẽ bị quên, và giờ theo múi giờ của bạn.
+@v1.6.1
+Làm mới mỗi 1 hoặc 5 phút hoạt động trở lại.
+@v1.6
+Trình cài đặt mới: cài, cập nhật, quay về bản cũ hoặc gỡ, và giữ cài đặt cùng lịch sử.
+Bảng điều khiển cho từng thiết bị: biểu đồ 7 ngày, lần sạc, thời lượng pin và thời gian còn lại.
+Lịch sử pin được giữ 7 ngày, kể cả sau khi khởi động lại.
+Đặt tên riêng cho thiết bị và nhận thông báo ở 5%.
+Hoạt động với thanh tác vụ bên trái hoặc bên phải.
+Thẻ cần khoảng một phần mười thời gian bộ xử lý.
+Bản cập nhật chỉ được cài khi mã kiểm tra khớp.
+@v1.5
+Đầu thu Logitech hoạt động không cần G HUB.
+Trên màn hình khác, widget nằm ngay cạnh đồng hồ.
+Mức pin có thể là biểu tượng cạnh đồng hồ.
+Thẻ khi rê chuột, với mức pin và biểu đồ 24 giờ qua.
+Widget nhường chỗ trên thanh tác vụ cho widget của chương trình khác.
+Chỉ một bản có thể chạy, và cần còn ít bộ nhớ hơn.
+@v1.4.1
+Được dựng bằng công cụ mới nhất. Cách hoạt động không đổi.
+@v1.4
+Cập nhật có thể được cài âm thầm trong nền.
+@v1.3.3
+Công cụ chẩn đoán ghi lại những gì thiết bị gửi, dùng cho yêu cầu thiết bị.
+@v1.3.1
+Yêu cầu thiết bị ghi đúng phiên bản.
+@v1.3
+Biểu tượng đen trắng mới.
+Widget di chuyển trên thanh tác vụ theo bước nhỏ hơn, và cả lên hoặc xuống.
+BatteryHub có trong danh sách ứng dụng đã cài của Windows và có thể gỡ từ đó.
+Chạy được trên Windows sạch, không cần cài gì thêm.
+Việc tự kiểm tra cập nhật diễn ra 2 giây sau khi khởi động thay vì 20.
+@v1.2.2
+Sau khi cập nhật, BatteryHub cho biết một lần bạn đã có phiên bản nào và nay là phiên bản nào.
+Widget không còn nháy lên trên thanh tác vụ chính khi nó thuộc màn hình khác.
+@v1.2.1
+Chọn màn hình hiện widget.
+Widget có thể nằm xa đồng hồ hơn, để chừa chỗ cho thứ khác.
+Nền phía sau chữ, cho thanh tác vụ trong suốt.
+@v1.2
+Yêu cầu hỗ trợ thiết bị từ menu. Bạn tự gửi yêu cầu; ứng dụng không gửi gì.
+Khởi động cùng Windows có thể bật và tắt trong menu.
+BatteryHub có thể kiểm tra cập nhật khi khởi động.
+Gợi ý ngắn hơn.
+@v1.1
+Kiểm tra cập nhật từ menu. Tệp tải về được kiểm tra trước khi cài.
+Khoảng 0,2 MB bộ nhớ khi rảnh, thay vì 1,1 MB.
+Trình cài đặt cảm ơn bạn và tự đóng sau 5 giây.
+@v1.0.1.1
+Sau khi khởi động lại Explorer có thể có hai widget chồng lên nhau.
+Không còn biểu tượng nháy cạnh đồng hồ khi thanh tác vụ đang chuẩn bị.
+Trình cài đặt hiểu số phiên bản có bốn phần.
+@v1.0.1
+Khi không đặt được widget, BatteryHub hiện một biểu tượng cho mỗi thiết bị cạnh đồng hồ.
+Kiểm thử tự động kiểm tra việc đọc thiết bị ở mỗi thay đổi.
+Khi rút đầu thu hoặc cáp, thiết bị của nó biến mất ngay.
+Thiết bị Bluetooth hiện ra và biến mất ngay khi kết nối và ngắt.
+Thay đổi thiết bị trong lúc đọc không còn bị mất.
+Tai nghe và chuột qua đầu thu hiện ra trong khoảng 10 giây sau khi bật.
+AirPods chỉ hiện khi đang kết nối với máy tính này.
+Widget được vẽ đúng sau khi toàn màn hình, đổi chủ đề và khởi động lại Explorer.
+@v1.0
+Phiên bản đầu tiên.
+Biểu tượng và phần trăm trên thanh tác vụ cho mỗi thiết bị, cùng tên và trạng thái sạc khi rê chuột.
+Menu chuột phải với mức cảnh báo cho từng thiết bị và tần suất làm mới.
+Tia chớp xanh lá khi sạc, xanh dương ở 100%, và số màu đỏ khi pin yếu.
+Lối tắt, và khởi động cùng Windows nếu bạn muốn.
+Nhẹ hơn nhiều so với chương trình gốc mà nó dựa trên.
+Menu và gợi ý theo thanh tác vụ sáng hoặc tối.

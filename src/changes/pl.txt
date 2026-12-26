@@ -1,0 +1,322 @@
+mice = Myszy
+kbd = Klawiatury
+head = Słuchawki i głośniki
+pads = Kontrolery
+more = i inne
+untried = Wielu z nich nie sprawdzono jeszcze na samym urządzeniu.
+unc = jeszcze niepotwierdzone
+flevel = Poprawiony poziom baterii
+fcharge = Ładowanie pokazywane poprawnie
+flink = Poprawione wykrywanie i połączenie
+@v3.1
+Poprawki tego, co zgłosiliście po 3.0, nowe urządzenia i rzeczy, o które prosiliście. Dzięki za wszystkie zgłoszenia!
+Dodatki mogą obsługiwać urządzenia: BatteryHub pokazuje je jak własne, z kartą, historią i ostrzeżeniami.
+Ping, nowy oficjalny dodatek: ping nawet ośmiu serwerów na pasku zadań.
+Obciążenie i temperatura dysku w dodatku Components, dla każdego wybranego dysku.
+Obciążenie i temperatura mogą być w jednym widżecie, na przykład 6% 44 °C.
+Nowe odczyty co 2, 5, 10 lub 30 sekund, żeby pasek był spokojniejszy.
+Ikony temperatur pokazują, czy chodzi o procesor, kartę graficzną czy dysk, a takie same ikony dostają numer.
+Odczyty dodatków mogą być też paskiem albo samą ikoną bez liczby.
+Widżety są tylko tak szerokie, jak to, co pokazują, i płynnie rosną oraz maleją.
+Pierścienie dodatków płynnie się przesuwają i zmieniają kolor.
+„Nie odczytuj tego urządzenia” sprawia, że BatteryHub zostawia je w spokoju, na przykład klawiaturę, która za każdym razem się budzi.
+Można wybrać folder instalacji.
+Przerywana linia na wykresach tam, gdzie nic nie zmierzono.
+Ostrzejsze okładki także na dużych kartach dodatku Muzyka.
+Każdy dysk i każdy inny widżet dodatku ma własny wiersz w „Moim pasku zadań”.
+Wynik sprawdzania aktualizacji dodatków widać od razu na liście, a starsze wersje mają osobną stronę.
+Ustawienia dodatku mogą zawierać listę, do której się dodaje i z której się usuwa.
+Gotowy przykładowy dodatek dla myszy, od którego można zacząć własny.
+Mniej pracy co sekundę: na nowo rysowany jest tylko widżet, który się zmienił.
+Aktualizator zna już przyszłe nazwy plików instalatora.
+Ponad 400 odbiorników i kabli znanych z innych otwartych projektów. Cała lista jest w DEVICES.md.
+Panel od razu pokazuje urządzenia, a potrafił być pusty nawet dziesięć sekund.
+Widżety nie przesuwają się już w bok ani nie nachodzą na siebie na pasku, który sam się chowa.
+Windows 10: widżet znów może stać po lewej, obok Startu i wyszukiwania.
+Obciążenie karty graficznej było o wiele za niskie na części kart NVIDIA, a obciążenie procesora zgadza się teraz z Menedżerem zadań.
+Windows na ARM: instalator i program nie potrzebują już Visual C++ Runtime.
+Urządzenie, dla którego brakuje miejsca na pasku, pokazuje się jako ikona obok zegara, zamiast znikać.
+Ustawienia dodatków z kilkoma wartościami otwierają listę.
+Usunięte urządzenie nie zostawia luki, a widżet znika do końca, zanim inne się przesuną.
+Zmieniony nieoficjalny dodatek działa od razu, bez ponownego uruchamiania BatteryHub.
+Ukrycie znaku % nie zostawia już luki.
+ATK X1 Ultimate 2.0: DPI było pokazywane pięć razy za wysokie.
+Krótsze menu pod prawym przyciskiem: urządzenia, widżety, dodatki i odświeżanie otwierają się na bok.
+Strona ma teraz adres batteryhub.dev, z przyciskiem w ustawieniach.
+Animacje są zawsze włączone, a ich przełącznik zniknął.
+@v3.0
+Największa aktualizacja do tej pory: nowe okno do wszystkiego, widżety, które postawisz gdzie chcesz, dodatki oraz ustawienia myszy i klawiatury.
+Nowe okno ze wszystkimi urządzeniami, ich historią i statystykami, ustawieniami, krótkim przewodnikiem i 28 motywami kolorów.
+Historia baterii z 30 dni zamiast 7.
+Każde urządzenie to osobny widżet: przeciągnij go wzdłuż paska albo na pulpit, połącz kilka, zablokuj lub ukryj na pełnym ekranie.
+Dodatki, każdy instalowany, aktualizowany i usuwany osobno.
+Dodatek Components: procesor, karta graficzna, pamięć, temperatury i prędkość sieci na pasku zadań.
+Dodatek Muzyka: co teraz gra, z przyciskami, czterema wyglądami, widokiem na cały ekran i tekstem piosenki, jeśli chcesz.
+Dodatek Mikrofon: jedno kliknięcie wycisza go i włącza z powrotem.
+Możesz napisać własny dodatek w dowolnym języku. BatteryHub nie sprawdza nieoficjalnych, więc używaj tylko tych, którym ufasz.
+Ustawienia myszy: DPI, częstotliwość raportowania, wysokość odrywania, usypianie i inne, na ile pozwala mysz. Większości modeli nie sprawdzono jeszcze na urządzeniu.
+Przypisywanie klawiszy i podświetlenie w klawiaturach PMO Wave 75 i MCHOSE G75 PRO V2.
+Redukcja hałasu, dźwięki otoczenia albo wyłączone w słuchawkach Sony.
+Testy myszy, klawiatury i pada.
+Wieczorne przypomnienie o ładowaniu, które czeka na koniec gry lub filmu, powiadomienie o pełnej baterii i kolejne ostrzeżenia przy 10% i 5%.
+Opóźnienie, zanim po najechaniu otworzy się karta.
+Bezczynne kontrolery Bluetooth mogą się rozłączać po 10 do 60 minutach.
+Próba odczytu nieznanych urządzeń: eksperyment, domyślnie wyłączony.
+Wysyłanie opinii z menu Pomoc.
+Instalator dla Windows na ARM, jeszcze nie sprawdzony na takim komputerze.
+Pierwsze podpisane wydanie. Certyfikat jest nowy, więc SmartScreen może jeszcze pytać.
+3.0 robi więcej, więc zużywa więcej pamięci: około 1,5 MB bez dodatków i około 4 MB ze wszystkimi trzema.
+Słuchawki potrafiły nie dać komputerowi zasnąć.
+Autostart mówi, dlaczego nic nie robi, gdy BatteryHub ma się uruchamiać jako administrator.
+Lepszy japoński oraz naprawiona awaria przy starcie i zawieszenie podczas odczytu.
+Widżet nie drga już na pasku Windows 10, gdy miga ikona obok zegara.
+Poziomy z Łącza z telefonem są odczytywane w każdym języku Windows.
+@v2.9
+Własny obrazek w tle karty każdego urządzenia.
+Po nowej instalacji BatteryHub pyta raz, czy aktualizacje mają się instalować po cichu.
+Menu widżetu otwiera się nad grą na pełnym ekranie.
+Widżetu mogło nie być aż do ponownego uruchomienia Eksploratora.
+Pokazywanie widżetu tylko na jednym monitorze działa, gdy dwa monitory są na jednej karcie.
+Aktualizacje działają także wtedy, gdy GitHub ogranicza liczbę zapytań.
+Prędkość sieci ma kolor ikon.
+Zapisane ustawienia domyślne dla nowych urządzeń można znów usunąć.
+@v2.8
+Opcje wyświetlania urządzenia są pogrupowane i można ustawić domyślne dla nowych urządzeń każdego rodzaju.
+Gładsze krawędzie na karcie.
+Karta otwarta kliknięciem zamyka się, gdy pasek zadań się chowa.
+@v2.7
+Karta układu graficznego pokazuje pamięć wideo: użytą, wolną i całą.
+Logitech G522, PRO X 2 i A20 X mogły pokazywać zły poziom, gdy działał G HUB.
+@v2.6
+Prędkość sieci zajmuje mniej miejsca: wysyłanie nad pobieraniem.
+Karta sieci pokazuje ruch z ostatnich pięciu minut, a jej menu otwiera test prędkości w przeglądarce.
+Uśpione lub rozłączone urządzenie może zostać przygaszone z ostatnim poziomem od 1 godziny do 7 dni.
+Podświetla się tylko urządzenie pod wskaźnikiem.
+Dane JSON dla skryptów podają, kiedy zmierzono każdy poziom.
+Widżet czasem nie pojawiał się po zalogowaniu do Windows.
+Historia baterii przetrwa zablokowany plik przy starcie, zapisany monitor jest pamiętany, gdy staje się głównym, i naprawiono kilka błędów instalatora.
+@v2.5
+Prędkość sieci w jednej linii o stałej szerokości, więc widżet nie skacze, i osobny wykres dla każdego kierunku na karcie.
+Wykresy są gładkimi krzywymi zamiast schodków.
+DPI myszy Logitech na karcie.
+Temperatura procesora znikała po ponownym uruchomieniu.
+Temperatura karty graficznej działa na kartach AMD.
+Na pełnym pasku widżet najpierw sprawdza, czy pierścienie się zmieszczą, a powiadomienie o braku miejsca pojawia się tylko raz.
+Pozycje w menu widżetu wybiera się tylko lewym przyciskiem.
+Przyciski w panelu są wyrównane i mieszczą swoje nazwy.
+Dwa takie same kontrolery Xbox są pokazywane jako dwa.
+Historia zostaje po cofnięciu zegara, a instalator sprawdza swoją wersję.
+@v2.4
+Temperatura procesora na komputerach stacjonarnych. Wymaga podpisanego sterownika i jednorazowej zgody; jedno i drugie da się usunąć.
+Wybierasz, czy temperatura jest obok pierścienia i od jakiej wartości robi się czerwona.
+Prędkość sieci w widżecie, domyślnie wyłączona.
+Podpisy urządzeń tego samego rodzaju, żeby odróżnić dwie myszy.
+Dźwięk przy 20% i 10%, także z własnego pliku.
+Pasek baterii oraz przełącznik i rozmiar procentów.
+Odczyty mogą się wstrzymać, gdy gra jest na pełnym ekranie.
+Dużo mniej pamięci i pracy procesora, bo temperaturę karty graficznej podaje teraz sam Windows.
+Każdy układ słuchawek dousznych wygląda w stylu pierścieni tak, jak się nazywa, a pierścienie temperatur nie zasłaniają podpisów.
+Odinstalowanie nie zostawia już otwartego okna konsoli.
+@v2.3.1
+W stylu pierścieni temperatura ma własny pierścień obok pierścienia obciążenia.
+Na części komputerów temperatura procesora stale pokazywała 17 °C. Czujnik, który się nie zmienia, nie jest już używany.
+@v2.3
+Myszy Razer: stopnie DPI na karcie. Kliknij, żeby przełączyć, a prawym, żeby zmienić wartość.
+Temperatury procesora i kart NVIDIA, w °C lub °F.
+Bengalski, czyli razem 22 języki.
+Rozłączone urządzenia są oznaczone w panelu.
+Styl pierścieni: własna ikona nie stoi już na kolorowym kwadracie.
+Raport diagnostyczny zapisuje się także wtedy, gdy urządzenie nie odpowiada.
+Klawiatury AULA i MCHOSE mogą zasnąć, gdy nikt nie używa komputera.
+Windows 10: widżet stoi na lewo od „Wiadomości i zainteresowań”, a nie na nich.
+Poziomy z Łącza z telefonem oraz usuwanie, ignorowanie i łączenie urządzeń działają pewniej.
+@v2.2
+Słuchawki połączone przez BlueCaster.
+Karta pokazuje, jak stary jest odczyt.
+Dane JSON o wszystkich urządzeniach dla skryptów i innych programów.
+Na innych monitorach widżety nie są ruszane, gdy pasek jest schowany.
+Dłuższe tłumaczenia mieszczą się w informacjach o urządzeniu.
+Okno narzędzia diagnostycznego otwiera się na wierzchu, a nie z tyłu.
+Poniżej 1 MB pamięci w Menedżerze zadań, bo BatteryHub oddaje to, czego nie potrzebuje.
+Obciążenie karty graficznej podaje sam Windows, co oszczędza pamięć i procesor.
+Słuchawki Bluetooth, które BatteryHub odczytuje sam, są pytane co 5 minut zamiast co minutę.
+Razer Barracuda X (2022), która nie odpowiada, jest pytana rzadziej, więc może pojawić się dopiero po 5 minutach.
+@v2.1.1
+Opcja pokazywania poziomu kontrolerów PlayStation przez Bluetooth. Część gier ignoruje potem kontroler, aż się go wyłączy i włączy.
+Ostrzeżenie przed połączeniem urządzeń różnego rodzaju.
+Menu pod prawym przyciskiem otwierało się puste z ikony obok zegara.
+Kontrolery PlayStation przez Bluetooth nie przestają już działać w części gier.
+Schowany pasek znów może wysunąć się przy krawędzi, przy której stoi widżet.
+Rozdzielenie połączeń przywraca ich dawne ustawienia i historię.
+Kontrolery PlayStation przez Bluetooth pokazują ?, chyba że przełączyła je ta opcja, Steam lub gra.
+@v2.1
+Poziom baterii telefonu z Łącza z telefonem Microsoftu.
+Układy dla słuchawek dousznych: lewa i prawa osobno, z paskami, w dwóch wierszach albo jeden procent.
+Poziomy w kolorze zielonym, żółtym lub czerwonym.
+Szara karta, jeśli wolisz.
+Do 8 miejsc w obszarze obok zegara.
+Instalator i reszta menu są przetłumaczone na wszystkie 22 języki.
+Pasek jest sprawdzany dużo rzadziej, animacje kosztują dużo mniej, a pamięć to około 1 do 1,5 MB.
+Przy małej ilości miejsca widżet mógł bez końca przełączać się między dwoma stylami i zajmować cały rdzeń procesora.
+Widżet staje na lewo od pogody i widżetów innych programów, zamiast się chować.
+Ikony obok zegara zastępują widżet dopiero po około 15 sekundach bez miejsca.
+Widżet z procesorem, kartą graficzną i pamięcią chowa się i wraca razem z paskiem.
+Rozdzielone połączenia można znów połączyć.
+Historia baterii jest poprawna po cofnięciu zegara i gdy trafią na siebie dwa zapisy.
+Bezpieczniejsze pobieranie aktualizacji.
+Fałszywe odczyty 100% z kontrolerów są pomijane.
+@v2.0
+Procesor, karta graficzna i pamięć na pasku zadań, z kartą ostatnich pięciu minut.
+Alerty baterii dla każdego urządzenia: własny poziom i wibracje kontrolerów.
+Urządzenie może zostać na pasku po rozłączeniu.
+Każdy monitor może mieć własny widżet z własnym stylem i urządzeniami.
+Poziomy się przesuwają, pierścienie rosną i maleją, a style zmieniają się z animacją.
+Ikony dla reszty menu pod prawym przyciskiem.
+Widżet może stać w obszarze obok zegara.
+Okno prośby o obsługę urządzenia jest przetłumaczone.
+Gdy brakuje miejsca, widżet najpierw przechodzi na pierścienie, a na ikony obok zegara dopiero, gdy i one się nie mieszczą.
+Widżet nie jest już niewidoczny na drugim monitorze, dopóki nie najedzie na niego mysz.
+Ikony innych programów nie wywołują już fałszywego „braku miejsca”.
+StartAllBack: skrajne urządzenie nie jest już ucięte.
+Układ kompaktowy: poziomy stoją w jednej linii.
+Karta ma kolor paska zadań.
+Wyłączone połączenie można połączyć z innym.
+@v1.9.2
+Styl pierścieni: nieznany poziom pokazuje „?”, zamiast wyglądać jak 0%.
+Karta przypięta kliknięciem zostaje przy swoim urządzeniu.
+Połączenia nie są już zapominane, a wyłączone nie zastępuje pokazywanego.
+Własne ikony świecą w kształcie obrazka, a plik, którego nie udało się wczytać, można wybrać ponownie.
+„Usuń urządzenie” nie znika już w wąskim oknie.
+@v1.9.1
+Rumuński, wybierany sam na rumuńskim Windowsie.
+BatteryHub raz proponuje połączenie dwóch połączeń o tej samej nazwie.
+Rozdzielenie zostaje przy urządzeniu, które zachowuje odczyty, a lista odświeża się od razu.
+Karta po kliknięciu: najeżdżanie znów działa i wybierasz, jak karta się zamyka.
+Koniec z fałszywym „brakiem miejsca” przy dwóch monitorach lub gdy Windows pokazuje ikonę mikrofonu, lokalizacji albo kamery.
+@v1.9
+Widżet jest rysowany osobno dla każdego monitora, w dobrym rozmiarze i kierunku.
+Każdy pasek zadań może mieć własne miejsce, wysokość i kolejność urządzeń.
+Widżet może stać przed ikonami albo tam, gdzie przesuniesz go myszą.
+Styl pierścieni, animacja ładowania, świecąca ikona i zablokowane pozycje.
+Własna ikona dla każdego urządzenia, z pliku z obrazkiem.
+Małe ikony pokazują, jak połączone jest urządzenie: Wi-Fi, Bluetooth czy USB.
+W stylu pierścieni zielona błyskawica zajmuje miejsce w pierścieniu podczas ładowania.
+Karta może otwierać się po kliknięciu.
+Dwa połączenia jednego urządzenia można połączyć, z jedną historią i jednym poziomem.
+Lista nieobsługiwanych urządzeń mówi, dlaczego nie da się ich odczytać.
+Telefony: „ładowanie” kończy się, gdy poziom nie zmienia się przez 10 minut.
+Prośby o urządzenia trafiają teraz na forum na Discordzie.
+Logitech G435, który nie odpowiada, ma 15 minut spokoju, żeby mógł zasnąć.
+Widżet zostaje widoczny na drugim pasku ze StartAllBack, a krótkie zmiany obok zegara już go nie przesuwają.
+Widżet nie znika już, gdy otwarte jest jego menu.
+@v1.8
+BatteryHub jest i zostanie darmowy. Jeśli za niego zapłaciłeś, poproś sprzedawcę o zwrot pieniędzy.
+Po najechaniu wybierasz kartę, krótką podpowiedź albo nic, a wykres i pozostały czas na karcie można wyłączyć.
+„Tylko bateria” pokazuje sam poziom i nic nie zapisuje dla tego urządzenia.
+Niepołączone urządzenia można usunąć w panelu.
+Telefony przez Bluetooth, na próbę. Sprawdzone na iPhonie 16.
+W telefonach, które tego nie podają, rosnący poziom może oznaczać ładowanie.
+Widżet może stać po lewej, obok ikon albo po prawej.
+Na pełnym pasku widżet się chowa albo poziomy przechodzą do ikon obok zegara, aż znajdzie się miejsce.
+Układ kompaktowy: ikony nad procentami.
+Działa ze Stardock Start11.
+Ikona obok zegara może się chować, gdy nic nie jest połączone.
+Krótsze menu pod prawym przyciskiem, z aktualizacjami, starszymi wersjami i linkami w Pomocy.
+Widżet nie znika już nawet na minutę po tym, jak się poszerzy.
+Aktualizacje pochodzą tylko z własnej strony BatteryHub na GitHubie.
+@v1.7.6
+Uśpiona klawiatura lub mysz na odbiorniku Logi Bolt zostaje na liście.
+Kolor ikony każdego urządzenia: jak pasek, jak marka albo własny.
+Obie słuchawki w menu pod prawym przyciskiem, a każda czerwieni się osobno.
+Menu pod prawym przyciskiem zostaje otwarte na schowanym pasku także ze StartAllBack.
+@v1.7.5
+Liczby są zapisywane jak w Twoim języku.
+Menu należy do klikniętego widżetu, więc zostaje otwarte na chowających się paskach.
+Pozostały czas nie jest już o wiele za długi po ładowaniu.
+@v1.7.4
+Widżet nie znika już na innym monitorze za oknem bez ramki, takim jak Wallpaper Engine.
+@v1.7.3
+Panel jest na górze menu i pokazuje każde urządzenie z historią, także niepołączone.
+Poziomy obu słuchawek na pasku i na karcie, a w AirPodsach też etui.
+Widżet działa na pionowych i chowanych paskach oraz na paskach innych monitorów.
+Karta czerwieni się przy niskim poziomie, a przechodzenie między urządzeniami jest płynniejsze.
+@v1.7.2
+Nazwy odbiorników i strona monitora są przetłumaczone.
+@v1.7.1
+Urządzenia wskakują na pasek i z niego wyskakują, a inne robią im miejsce.
+Lepszy portugalski dla Brazylii.
+@v1.7
+21 języków, wybieranych według języka Windows.
+Przeciągaj urządzenia na pasku w dowolną kolejność.
+Ukryj urządzenie na pasku.
+Słuchawki douszne mają własną ikonę, a każda ma swój wykres na karcie.
+Nowy wygląd panelu i prognoza na każdą godzinę na wykresie karty.
+Urządzenia niewidziane od 7 dni są zapominane, a godziny trzymają się Twojej strefy czasowej.
+@v1.6.1
+Odświeżanie co 1 lub 5 minut znów działa.
+@v1.6
+Nowy instalator: instaluj, aktualizuj, wracaj do starszej wersji lub odinstaluj, a ustawienia i historia zostają.
+Panel każdego urządzenia: wykres z 7 dni, ładowania, żywotność baterii i pozostały czas.
+Historia baterii zostaje przez 7 dni, także po ponownym uruchomieniu.
+Nadaj urządzeniu własną nazwę i dostawaj powiadomienie przy 5%.
+Działa z paskiem zadań po lewej lub prawej.
+Karta potrzebuje około jednej dziesiątej dawnej pracy procesora.
+Aktualizacja instaluje się tylko, gdy zgadza się jej suma kontrolna.
+@v1.5
+Odbiorniki Logitech działają bez G HUB.
+Na innych monitorach widżet stoi tuż obok zegara.
+Poziomy mogą być ikonami obok zegara.
+Karta po najechaniu, z poziomem i wykresem ostatnich 24 godzin.
+Widżet robi miejsce widżetom innych programów na pasku.
+Działa tylko jedna kopia i potrzebuje jeszcze mniej pamięci.
+@v1.4.1
+Zbudowany najnowszymi narzędziami. W działaniu nic się nie zmienia.
+@v1.4
+Aktualizacje mogą instalować się po cichu w tle.
+@v1.3.3
+Narzędzie diagnostyczne, które zapisuje, co wysyła urządzenie, do próśb o obsługę.
+@v1.3.1
+Prośby o urządzenie poprawnie podają wersję.
+@v1.3
+Nowa czarno-biała ikona.
+Widżet przesuwa się wzdłuż paska drobniejszymi krokami, a także w górę i w dół.
+BatteryHub jest na liście zainstalowanych aplikacji w Windows i można go tam odinstalować.
+Uruchamia się na czystym Windowsie, bez instalowania czegokolwiek więcej.
+Automatyczne sprawdzanie aktualizacji rusza 2 sekundy po starcie zamiast 20.
+@v1.2.2
+Po aktualizacji BatteryHub mówi raz, z której wersji na którą przeszedł.
+Widżet nie miga już na głównym pasku, gdy ma być na innym monitorze.
+@v1.2.1
+Wybierz monitor, na którym jest widżet.
+Widżet może stać dalej od zegara, żeby zostawić miejsce innym.
+Tło za tekstem, dla przezroczystych pasków.
+@v1.2
+Poproś o obsługę urządzenia z menu. Zgłoszenie wysyłasz sam, aplikacja nic nie wysyła.
+Start razem z Windows można włączać i wyłączać w menu.
+BatteryHub może sprawdzać aktualizacje przy starcie.
+Krótsza podpowiedź.
+@v1.1
+Sprawdzanie aktualizacji z menu. Pobrany plik jest sprawdzany przed instalacją.
+Około 0,2 MB pamięci, gdy nic nie robi, zamiast 1,1 MB.
+Instalator dziękuje i zamyka się sam po 5 sekundach.
+@v1.0.1.1
+Po ponownym uruchomieniu Eksploratora mogły być dwa widżety jeden na drugim.
+Ikony obok zegara nie migają już, gdy pasek dopiero się przygotowuje.
+Instalator rozumie numery wersji z czterech części.
+@v1.0.1
+Gdy widżetu nie da się umieścić, BatteryHub pokazuje obok zegara ikonę każdego urządzenia.
+Automatyczne testy sprawdzają odczyt urządzeń przy każdej zmianie.
+Po odłączeniu odbiornika lub kabla jego urządzenie znika od razu.
+Urządzenia Bluetooth pojawiają się i znikają zaraz po połączeniu i rozłączeniu.
+Zmiana urządzeń w trakcie odczytu nie jest już gubiona.
+Słuchawki i myszy na odbiorniku pokazują się w około 10 sekund po włączeniu.
+AirPodsy są pokazywane tylko, gdy są połączone z tym komputerem.
+Widżet rysuje się poprawnie po pełnym ekranie, zmianie motywu i ponownym uruchomieniu Eksploratora.
+@v1.0
+Pierwsza wersja.
+Ikona i procent na pasku zadań dla każdego urządzenia, a po najechaniu nazwa i stan ładowania.
+Menu pod prawym przyciskiem z poziomem ostrzeżenia dla każdego urządzenia i częstotliwością odświeżania.
+Zielona błyskawica podczas ładowania, niebieska przy 100% i czerwone liczby przy niskim poziomie.
+Skróty i start razem z Windows, jeśli chcesz.
+Dużo lżejszy niż oryginalny program, na którym się opiera.
+Menu i podpowiedź dopasowują się do jasnego lub ciemnego paska.

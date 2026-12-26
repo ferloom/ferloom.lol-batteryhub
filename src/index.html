@@ -1,14 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{LANG}}">
 <head>
 {{head}}
-<title data-t="title"></title>
-<meta name="description" content="Free, tiny, open-source battery monitor for wireless mice, headsets, keyboards and controllers on Windows.">
 </head>
 <body class="home">
 <nav class="nav">
 <a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
-<div class="links"><a class="wide" href="#features" data-t="feat"></a><a class="wide" href="#music" data-t="music"></a><a class="wide" href="#github" data-t="stats"></a><a href="devices-list.html" data-t="devices"></a><a href="{{GH}}">GitHub</a><a href="{{DC}}">Discord</a><a class="btn small" href="{{DONATE}}" data-t="donate"></a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language"><i class="flag"></i></button></div>
+<div class="links"><a class="wide" href="#features" data-t="feat"></a><a class="wide" href="#music" data-t="music"></a><a class="wide" href="#github" data-t="stats"></a><a href="devices-list.html" data-t="devices"></a><a href="changelog.html" data-t="chh"></a><a href="{{GH}}">GitHub</a><a href="{{DC}}">Discord</a><a class="btn small" href="{{DONATE}}" data-t="donate"></a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language"><i class="flag" style="--f:{{FLAG}}"></i></button></div>
 <div popover id="langs" class="langs">{{LANGS}}</div>
 </nav>
 
@@ -17,7 +15,7 @@
 <canvas id="liquid" aria-hidden="true"></canvas>
 <output class="pct" id="pct" aria-hidden="true">82%</output>
 <div class="intro" id="intro">
-<h1 data-t="h1"></h1>
+<h1>{{H1}}</h1>
 <p class="lead" data-t="lead"></p>
 <div class="actions"><a class="btn" href="{{GH}}/releases/latest" data-t="dl"></a><a class="btn ghost" href="devices-list.html" data-t="issup"></a></div>
 <p class="fine" data-t="req"></p>
@@ -31,6 +29,44 @@
 </header>
 
 <main>
+<section class="most wrap" id="most"{{MOST}}>
+<h2 data-t="mosth"></h2>
+<p class="sub" data-t="mosti"></p>
+<dl class="nums"><div><dt data-t="devices"></dt><dd>{{SUP}}</dd></div><div><dt data-t="mbr"></dt><dd>{{NB}}</dd></div><div><dt data-t="r1"></dt><dd>2.18 MB</dd></div><div><dt data-t="r3"></dt><dd>0.22 s</dd></div><div><dt data-t="mthm"></dt><dd>28</dd></div><div><dt data-t="mlang"></dt><dd>23</dd></div><div><dt data-t="mday"></dt><dd>30</dd></div><div><dt data-t="mads"></dt><dd>0</dd></div></dl>
+<p class="claim" data-t="mostp"></p>
+<p class="fine" data-t="mosta"></p>
+</section>
+
+<section class="news wrap" id="new">
+<h2 data-t="newh"></h2>
+<p class="sub" data-t="newp"></p>
+<div class="bento">
+<article class="t big"><h3>Ping</h3><p data-t="n1p"></p><div class="pings" aria-hidden="true"><i style="--h:0.3"></i><i style="--h:0.34"></i><i style="--h:0.28"></i><i style="--h:0.31"></i><i style="--h:0.4"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.36"></i><i style="--h:0.9"></i><i style="--h:0.42"></i><i style="--h:0.31"></i><i style="--h:0.3"></i><i style="--h:0.35"></i><i style="--h:0.27"></i><i style="--h:0.32"></i><i style="--h:0.38"></i><i style="--h:0.3"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.31"></i></div></article>
+<article class="t big"><h3 data-t="n2h"></h3><p data-t="n2p"></p><div class="both" aria-hidden="true"><i></i><b>6%</b><b>44 °C</b></div></article>
+<article class="t"><h3 data-t="n3h"></h3><p data-t="n3p"></p></article>
+<article class="t"><h3 data-t="n4h"></h3><p data-t="n4p"></p></article>
+<article class="t"><h3 data-t="n5h"></h3><p data-t="n5p"></p></article>
+<article class="t"><h3 data-t="n6h"></h3><p data-t="n6p"></p></article>
+<article class="t"><h3 data-t="n7h"></h3><p data-t="n7p"></p></article>
+<article class="t"><h3 data-t="n8h"></h3><p data-t="n8p"></p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html" data-t="chh"></a></div>
+<h3 class="was" data-t="v0h"></h3>
+<p class="sub" data-t="v0p"></p>
+<div class="bento">
+<article class="t"><h4 data-t="v1h"></h4><p data-t="v1p"></p></article>
+<article class="t"><h4 data-t="v2h"></h4><p data-t="v2p"></p></article>
+<article class="t"><h4 data-t="v3h"></h4><p data-t="v3p"></p></article>
+<article class="t"><h4 data-t="v4h"></h4><p data-t="v4p"></p></article>
+<article class="t"><h4 data-t="v5h"></h4><p data-t="v5p"></p></article>
+<article class="t"><h4 data-t="v6h"></h4><p data-t="v6p"></p></article>
+<article class="t"><h4 data-t="v7h"></h4><p data-t="v7p"></p></article>
+<article class="t"><h4 data-t="v8h"></h4><p data-t="v8p"></p></article>
+<article class="t"><h4 data-t="v9h"></h4><p data-t="v9p"></p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html#v3.0" data-t="v0a"></a></div>
+</section>
+
 <section class="bar-demo" id="taskbar">
 <h2 data-t="barh"></h2>
 <p class="sub" data-t="barp"></p>
@@ -98,7 +134,7 @@
 <section class="tiny"><div class="wrap">
 <h2 data-t="memh"></h2>
 <p class="sub" data-t="memp"></p>
-<div class="dots"><figure><div class="us">{{DOTS_US}}</div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div>{{DOTS_OLD}}</div><figcaption><strong>2.79 MB</strong data-t="old"></figcaption></figure></div>
+<div class="dots"><figure><div class="us">{{DOTS_US}}</div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div>{{DOTS_OLD}}</div><figcaption><strong>2.79 MB</strong><span data-t="old"></span></figcaption></figure></div>
 <table><thead><tr><th scope="col" data-t="in2"></th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd"></th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
 <tr><th scope="row" data-t="r1"></th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2"></th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3"></th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4"></th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
 <p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="{{GH}}/blob/main/bench/RESULTS.md" data-t="method"></a></p>

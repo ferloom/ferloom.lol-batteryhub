@@ -1,0 +1,322 @@
+mice = Möss
+kbd = Tangentbord
+head = Headset och högtalare
+pads = Handkontroller
+more = med flera
+untried = Många av dem har ännu inte provats på själva enheten.
+unc = ännu inte bekräftat
+flevel = Batterinivån rättad
+fcharge = Laddning visas rätt
+flink = Upptäckt och anslutning rättade
+@v3.1
+Rättningar av det ni rapporterade efter 3.0, nya enheter och sådant ni bad om. Tack för alla rapporter!
+Tillägg kan ge stöd för enheter: BatteryHub visar dem som sina egna, med kort, historik och varningar.
+Ping, ett nytt officiellt tillägg: ping till upp till åtta servrar i aktivitetsfältet.
+Belastning och temperatur för diskar i tillägget Components, för varje disk du väljer.
+Belastning och temperatur kan dela en widget, till exempel 6% 44 °C.
+Nya värden var 2:a, 5:e, 10:e eller 30:e sekund, för ett lugnare aktivitetsfält.
+Temperaturikonerna visar om det är processorn, grafikkortet eller en disk; likadana ikoner får en siffra.
+Tilläggens värden kan också vara en stapel, eller en ikon utan siffra.
+Widgetar är bara så breda som det de visar, och växer och krymper mjukt.
+Tilläggens ringar rör sig och byter färg mjukt.
+”Läs inte den här enheten” lämnar en enhet i fred, till exempel ett tangentbord som vaknar varje gång.
+Du kan välja installationsmapp.
+En streckad linje i diagrammen där inget har mätts.
+Skarpare omslag även på de stora korten i musiktillägget.
+Varje disk och varje annan tilläggswidget har en egen rad under ”Mitt aktivitetsfält”.
+Resultatet av en uppdateringssökning för tillägg visas direkt i listan, och äldre versioner har en egen sida.
+Ett tilläggs inställningar kan ha en lista som du lägger till i och tar bort från.
+Ett färdigt exempeltillägg för en mus, att börja ditt eget från.
+Mindre arbete varje sekund: bara en widget som har ändrats ritas om.
+Uppdateraren känner redan till installationsfilernas framtida namn.
+Över 400 mottagare och kablar som är kända från andra öppna projekt. Hela listan finns i DEVICES.md.
+Översikten visar dina enheter direkt; den kunde vara tom i upp till tio sekunder.
+Widgetar glider inte längre åt sidan eller hamnar på hög i ett aktivitetsfält som döljs automatiskt.
+Windows 10: en widget kan stå till vänster igen, bredvid Start och sök.
+Belastningen var alldeles för låg på vissa NVIDIA-kort, och processorns stämmer nu med Aktivitetshanteraren.
+Windows på ARM: installationen och programmet behöver inte längre Visual C++ Runtime.
+En enhet utan plats i aktivitetsfältet visas som en ikon bredvid klockan i stället för att försvinna.
+Tilläggsinställningar med flera värden öppnar en lista.
+En borttagen enhet lämnar ingen lucka, och en widget försvinner helt innan de andra flyttar sig.
+Ett ändrat inofficiellt tillägg fungerar direkt, utan att BatteryHub startas om.
+Att dölja %-tecknet lämnar inte längre en lucka.
+ATK X1 Ultimate 2.0: DPI visades fem gånger för högt.
+En kortare högerklicksmeny: enheter, widgetar, tillägg och uppdatera öppnas åt sidan.
+Webbplatsen är nu batteryhub.dev, med en knapp i inställningarna.
+Animationer är alltid på; deras reglage är borta.
+@v3.0
+Den största uppdateringen hittills: ett nytt fönster för allt, widgetar var du vill, tillägg och inställningar för mus och tangentbord.
+Ett nytt fönster med alla enheter, deras historik och statistik, inställningarna, en snabb rundtur och 28 färgteman.
+Batterihistorik för 30 dagar i stället för 7.
+Varje enhet är en egen widget: dra den längs aktivitetsfältet eller ut på skrivbordet, slå ihop flera, lås dem eller dölj dem i helskärm.
+Tillägg, som vart och ett installeras, uppdateras och tas bort för sig.
+Tillägget Components: processor, grafikkort, minne, temperaturer och nätverkshastighet i aktivitetsfältet.
+Musiktillägget: vad som spelas, med knappar, fyra utseenden, helskärm och låttexter om du vill.
+Mikrofontillägget: ett klick stänger av och sätter på ljudet.
+Du kan skriva ett eget tillägg i vilket språk som helst. Inofficiella granskas inte av BatteryHub, så använd bara dem du litar på.
+Musinställningar: DPI, avfrågningsfrekvens, lyfthöjd, viloläge med mera, så långt din mus tillåter. De flesta modeller har inte provats på enheten än.
+Tangenter och belysning för tangentborden PMO Wave 75 och MCHOSE G75 PRO V2.
+Brusreducering, omgivningsljud eller av för Sony-hörlurar.
+Tester för mus, tangentbord och handkontroll.
+En laddningspåminnelse på kvällen som väntar tills spelet eller filmen är slut, ett meddelande vid fullt batteri och nya varningar vid 10% och 5%.
+En fördröjning innan kortet öppnas när du håller över.
+Overksamma Bluetooth-handkontroller kan kopplas från efter 10 till 60 minuter.
+Försök läsa okända enheter: ett experiment, av som standard.
+Skicka synpunkter från hjälpmenyn.
+En installation för Windows på ARM, ännu inte testad på en sådan dator.
+Den första signerade versionen. Certifikatet är nytt, så SmartScreen kan fortfarande fråga.
+3.0 gör mer och använder mer minne: omkring 1,5 MB utan tillägg och omkring 4 MB med alla tre.
+Ett headset kunde hålla datorn vaken.
+Autostarten säger varför den inte gör något när BatteryHub ska köras som administratör.
+Bättre japanska, och en krasch vid start och en låsning vid läsning är rättade.
+Widgeten darrar inte längre i Windows 10:s aktivitetsfält när en ikon vid klockan blinkar.
+Nivåer från Telefonlänk läses på alla Windows-språk.
+@v2.9
+En egen bild bakom varje enhets kort.
+Efter en ny installation frågar BatteryHub en gång om uppdateringar ska installeras i tysthet.
+Widgetens meny öppnas ovanpå ett spel i helskärm.
+Widgeten kunde saknas tills Utforskaren startades om.
+Att visa widgeten på bara en skärm fungerar när två skärmar delar ett kort.
+Uppdateringar fungerar även när GitHub begränsar antalet förfrågningar.
+Nätverkshastigheten följer ikonernas färg.
+Sparade standardvärden för nya enheter kan tas bort igen.
+@v2.8
+En enhets visningsval är grupperade, och du kan ange standardvärden för nya enheter av varje slag.
+Mjukare kanter på kortet.
+Ett kort som öppnats med ett klick stängs när aktivitetsfältet döljs.
+@v2.7
+Grafikkortets kort visar videominnet: använt, ledigt och totalt.
+Logitech G522, PRO X 2 och A20 X kunde visa fel nivå medan G HUB kördes.
+@v2.6
+Nätverkshastigheten tar mindre plats: uppladdning ovanför nedladdning.
+Nätverkskortet visar trafiken de senaste fem minuterna, och dess meny öppnar ett hastighetstest i webbläsaren.
+En sovande eller frånkopplad enhet kan stå kvar, nedtonad, med sin senaste nivå i 1 timme till 7 dagar.
+Bara enheten under pekaren markeras.
+JSON-data för skript säger när varje nivå mättes.
+Widgeten dök ibland inte upp efter inloggning i Windows.
+Batterihistoriken klarar en låst fil vid start, en sparad skärm följs när den blir huvudskärm, och flera fel i installationen är rättade.
+@v2.5
+Nätverkshastighet på en rad med fast bredd, så att widgeten inte hoppar, och en kurva per riktning på kortet.
+Diagrammen är mjuka kurvor i stället för trappsteg.
+DPI för Logitech-möss på kortet.
+Processortemperaturen försvann efter en omstart.
+Grafikkortets temperatur fungerar på AMD-kort.
+I ett fullt aktivitetsfält kontrollerar widgeten först att ringarna får plats, och meddelandet om platsbrist kommer bara en gång.
+Val i widgetens meny görs bara med vänsterknappen.
+Knapparna i översikten är i linje och rymmer sina namn.
+Två likadana Xbox-handkontroller visas som två.
+Historiken finns kvar när klockan ställs tillbaka, och installationen kontrollerar sin egen version.
+@v2.4
+Processortemperatur på stationära datorer. Den kräver en signerad drivrutin och ditt tillstånd en gång; båda kan tas bort igen.
+Du väljer om en temperatur visas bredvid sin ring och från vilket värde den blir röd.
+Nätverkshastighet i widgeten, av som standard.
+Etiketter för enheter av samma slag, så att två möss kan skiljas åt.
+Ett ljud vid 20% och 10%, även från din egen fil.
+En batteristapel, samt ett reglage och en storlek för procenttalet.
+Läsningarna kan pausas medan ett spel är i helskärm.
+Mycket mindre minne och processortid, eftersom grafikkortets temperatur nu kommer från Windows självt.
+Varje layout för öronsnäckor ser ut som den heter i ringstilen, och temperaturringar täcker inte längre sina etiketter.
+Avinstallationen lämnar inte längre ett konsolfönster öppet.
+@v2.3.1
+I ringstilen får en temperatur en egen ring bredvid den för belastning.
+Processortemperaturen visade ständigt 17 °C på vissa datorer. En sensor som aldrig ändras används inte längre.
+@v2.3
+Razer-möss: DPI-stegen på kortet. Klicka för att byta, högerklicka för att ändra värdet.
+Temperaturer för processorn och NVIDIA-grafikkort, i °C eller °F.
+Bengali, vilket ger 22 språk.
+Frånkopplade enheter är markerade i översikten.
+Ringstil: din egen ikon står inte längre på en färgad fyrkant.
+Diagnosrapporten skrivs även när en enhet inte svarar.
+Tangentbord från AULA och MCHOSE kan somna när ingen använder datorn.
+Windows 10: widgeten står till vänster om ”Nyheter och intressen” i stället för ovanpå.
+Nivåer från Telefonlänk samt att ta bort, ignorera och slå ihop enheter fungerar säkrare.
+@v2.2
+Hörlurar anslutna via BlueCaster.
+Kortet visar hur gammalt ett värde är.
+JSON-data om alla enheter för skript och andra program.
+På andra skärmar lämnas widgetarna i fred medan aktivitetsfältet är dolt.
+Längre översättningar får plats i enhetsinformationen.
+Diagnosverktygets fönster öppnas längst fram i stället för bakom.
+Under 1 MB minne i Aktivitetshanteraren, eftersom BatteryHub lämnar tillbaka det som inte behövs.
+Grafikkortets belastning kommer från Windows självt, vilket sparar minne och processortid.
+Bluetooth-hörlurar som BatteryHub läser själv tillfrågas var femte minut i stället för varje minut.
+En Razer Barracuda X (2022) som inte svarar tillfrågas mer sällan, så det kan ta upp till 5 minuter innan den visas.
+@v2.1.1
+Ett val för att visa nivån på PlayStation-handkontroller över Bluetooth. Vissa spel ignorerar då handkontrollen tills den stängs av och sätts på.
+En varning innan enheter av olika slag slås ihop.
+Högerklicksmenyn var tom när den öppnades från en ikon bredvid klockan.
+PlayStation-handkontroller över Bluetooth slutar inte längre fungera i vissa spel.
+Ett dolt aktivitetsfält kan komma fram igen vid kanten där widgeten står.
+Att dela på ihopslagna anslutningar ger tillbaka deras tidigare inställningar och historik.
+PlayStation-handkontroller över Bluetooth visar ?, om inte det valet, Steam eller ett spel har ställt om dem.
+@v2.1
+Telefonens batterinivå från Microsofts Telefonlänk.
+Layouter för öronsnäckor: vänster och höger för sig, med staplar, på två rader eller ett procenttal.
+Nivåer i grönt, gult eller rött.
+Ett grått kort, om du vill.
+Upp till 8 platser i området bredvid klockan.
+Installationen och resten av menyerna är översatta till alla 22 språk.
+Aktivitetsfältet kontrolleras mycket mer sällan, animationer kostar mycket mindre och minnet ligger på omkring 1 till 1,5 MB.
+Med lite plats kunde widgeten växla mellan två stilar utan slut och ta en hel processorkärna.
+Widgeten står till vänster om vädret och andra programs widgetar i stället för att gömma sig.
+Ikoner bredvid klockan ersätter widgeten först efter omkring 15 sekunder utan plats.
+Widgeten med processor, grafikkort och minne döljs och kommer tillbaka med aktivitetsfältet.
+Delade anslutningar kan slås ihop igen.
+Batterihistoriken stämmer när klockan ställs tillbaka eller två sparningar möts.
+Säkrare nedladdning av uppdateringar.
+Falska värden på 100% från handkontroller ignoreras.
+@v2.0
+Processor, grafikkort och minne i aktivitetsfältet, med ett kort över de senaste fem minuterna.
+Batterivarningar för varje enhet: din egen nivå, och vibration för handkontroller.
+En enhet kan stanna i aktivitetsfältet när den kopplas från.
+Varje skärm kan ha en egen widget med egen stil och egna enheter.
+Nivåer glider, ringar växer och krymper, och stilar byts med en animation.
+Ikoner för resten av högerklicksmenyn.
+Widgeten kan stå i området bredvid klockan.
+Fönstret för att be om stöd för en enhet är översatt.
+Utan plats byter widgeten först till ringar, och till ikoner bredvid klockan bara när inte ens de får plats.
+Widgeten är inte längre osynlig på en andra skärm tills musen går över den.
+Andra programs ikoner ger inte längre ett falskt ”ingen plats”.
+StartAllBack: den yttersta enheten är inte längre avskuren.
+Kompakt layout: nivåerna står på en rad.
+Kortet följer aktivitetsfältets färg.
+En anslutning som är av kan slås ihop med en annan.
+@v1.9.2
+Ringstil: en okänd nivå visar ”?” i stället för att se ut som 0%.
+Ett kort du fäst med ett klick stannar hos sin enhet.
+Ihopslagna anslutningar glöms inte längre, och en som är av ersätter inte längre den som visas.
+Dina egna ikoner lyser i bildens form, och en fil som inte gick att läsa in kan väljas igen.
+”Ta bort enhet” försvinner inte längre i ett smalt fönster.
+@v1.9.1
+Rumänska, som väljs automatiskt i ett rumänskt Windows.
+BatteryHub erbjuder en gång att slå ihop två anslutningar med samma namn.
+När du delar på dem stannar du hos enheten som behåller värdena, och listan uppdateras direkt.
+Kort vid klick: att hålla över fungerar igen, och du väljer hur kortet stängs.
+Inget falskt ”inte tillräckligt med plats” längre med två skärmar eller när Windows visar sin ikon för mikrofon, plats eller kamera.
+@v1.9
+Widgeten ritas för varje skärm i rätt storlek och riktning.
+Varje aktivitetsfält kan ha egen plats, höjd och ordning på enheterna.
+Widgeten kan stå före ikonerna, eller där du flyttar den med musen.
+Ringstil, en laddningsanimation, en lysande ikon och låsta positioner.
+En egen ikon för varje enhet, från en bildfil.
+Små ikoner visar hur en enhet är ansluten: Wi-Fi, Bluetooth eller USB.
+I ringstilen tar en grön blixt plats i ringen under laddning.
+Kortet kan öppnas med ett klick.
+Två anslutningar till en enhet kan slås ihop, med en historik och en nivå.
+Listan över enheter utan stöd säger varför de inte kan läsas.
+Telefoner: ”laddar” upphör när nivån är oförändrad i 10 minuter.
+Önskemål om enheter går nu till forumet på Discord.
+Ett Logitech G435 som inte svarar lämnas i fred i 15 minuter så att det kan somna.
+Widgeten syns fortfarande i ett andra aktivitetsfält med StartAllBack, och korta ändringar vid klockan flyttar den inte längre.
+Widgeten försvinner inte längre medan dess meny är öppen.
+@v1.8
+BatteryHub är gratis och förblir gratis. Om du har betalat för det, be säljaren om pengarna tillbaka.
+När du håller över väljer du kortet, ett kort tips eller inget; diagrammet och återstående tid kan stängas av.
+”Bara batteri” visar endast nivån och sparar inget för den enheten.
+Enheter som inte är anslutna kan tas bort i översikten.
+Telefoner över Bluetooth, som ett experiment. Testat på en iPhone 16.
+För telefoner som inte säger det kan en stigande nivå räknas som laddning.
+Widgeten kan stå till vänster, bredvid ikonerna eller till höger.
+I ett fullt aktivitetsfält döljs widgeten, eller så flyttar nivåerna till ikoner bredvid klockan tills det finns plats.
+Kompakt layout: ikoner ovanför procenttalen.
+Fungerar med Stardock Start11.
+Ikonen bredvid klockan kan döljas när ingen enhet är ansluten.
+En kortare högerklicksmeny, med uppdateringar, äldre versioner och länkar under Hjälp.
+Widgeten försvinner inte längre i upp till en minut efter att den blivit bredare.
+Uppdateringar kommer bara från BatteryHubs egen sida på GitHub.
+@v1.7.6
+Ett sovande tangentbord eller en sovande mus på en Logi Bolt-mottagare stannar i listan.
+En färg för varje enhets ikon: aktivitetsfältets, märkets eller din egen.
+Båda öronsnäckorna i högerklicksmenyn, som blir röda var för sig.
+Högerklicksmenyn förblir öppen i ett dolt aktivitetsfält även med StartAllBack.
+@v1.7.5
+Tal skrivs som på ditt språk.
+Menyn hör till widgeten du klickade på, så den förblir öppen i dolda aktivitetsfält.
+Återstående tid är inte längre alldeles för lång efter laddning.
+@v1.7.4
+Widgeten försvinner inte längre på en annan skärm bakom ett kantlöst fönster som Wallpaper Engine.
+@v1.7.3
+Översikten ligger överst i menyn och listar varje enhet med historik, även de som inte är anslutna.
+Nivåerna för båda öronsnäckorna i aktivitetsfältet och på kortet, och för fodralet till AirPods.
+Widgeten fungerar i lodräta och dolda aktivitetsfält och på andra skärmar.
+Kortet blir rött vid låg nivå, och bytet mellan enheter är mjukare.
+@v1.7.2
+Mottagarnas namn och skärmens sida är översatta.
+@v1.7.1
+Enheter hoppar in i och ut ur aktivitetsfältet, och de andra gör plats.
+Bättre portugisiska för Brasilien.
+@v1.7
+21 språk, valda efter språket i Windows.
+Dra enheterna i aktivitetsfältet till den ordning du vill ha.
+Dölj en enhet från aktivitetsfältet.
+Öronsnäckor har en egen ikon, och var och en har ett eget diagram på kortet.
+Ett nytt utseende på översikten, och en prognos för varje timme i kortets diagram.
+Enheter som inte setts på 7 dagar glöms, och tider följer din tidszon.
+@v1.6.1
+Uppdatering varje eller var femte minut fungerar igen.
+@v1.6
+En ny installation: installera, uppdatera, gå tillbaka till en äldre version eller avinstallera, och behåll inställningar och historik.
+En översikt för varje enhet: diagram för 7 dagar, laddningar, batteritid och återstående tid.
+Batterihistoriken sparas i 7 dagar, även efter omstarter.
+Ge en enhet ett eget namn och få ett meddelande vid 5%.
+Fungerar med aktivitetsfältet till vänster eller höger.
+Kortet behöver omkring en tiondel av processortiden.
+En uppdatering installeras bara när dess kontrollsumma stämmer.
+@v1.5
+Logitech-mottagare fungerar utan G HUB.
+På andra skärmar står widgeten precis bredvid klockan.
+Nivåer kan visas som ikoner bredvid klockan.
+Ett kort när du håller över, med nivån och ett diagram för de senaste 24 timmarna.
+Widgeten gör plats för andra programs widgetar i aktivitetsfältet.
+Bara en kopia kan köras, och den behöver ännu mindre minne.
+@v1.4.1
+Byggd med de nyaste verktygen. Inget ändras i hur det fungerar.
+@v1.4
+Uppdateringar kan installeras i tysthet i bakgrunden.
+@v1.3.3
+Ett diagnosverktyg som registrerar vad en enhet skickar, för önskemål om enheter.
+@v1.3.1
+Önskemål om en enhet anger rätt version.
+@v1.3
+En ny svartvit ikon.
+Widgeten flyttas längs aktivitetsfältet i finare steg, och även uppåt eller nedåt.
+BatteryHub finns bland installerade appar i Windows och kan avinstalleras där.
+Det startar på ett rent Windows, utan att något annat behöver installeras.
+Den automatiska uppdateringssökningen kommer 2 sekunder efter start i stället för 20.
+@v1.2.2
+Efter en uppdatering säger BatteryHub en gång vilken version du hade och vilken du har nu.
+Widgeten blinkar inte längre till i huvudaktivitetsfältet när den hör hemma på en annan skärm.
+@v1.2.1
+Välj vilken skärm widgeten visas på.
+Widgeten kan stå längre från klockan, för att lämna plats åt andra.
+En bakgrund bakom texten, för genomskinliga aktivitetsfält.
+@v1.2
+Be om stöd för en enhet från menyn. Du skickar önskemålet själv; appen skickar inget.
+Start med Windows kan slås på och av i menyn.
+BatteryHub kan söka efter uppdateringar när det startar.
+Ett kortare tips.
+@v1.1
+Sök efter uppdateringar från menyn. Filen kontrolleras innan den installeras.
+Omkring 0,2 MB minne när det inte har något att göra, i stället för 1,1 MB.
+Installationen tackar och stänger sig själv efter 5 sekunder.
+@v1.0.1.1
+Efter en omstart av Utforskaren kunde två widgetar ligga på varandra.
+Inga ikoner blinkar längre till bredvid klockan medan aktivitetsfältet gör sig redo.
+Installationen förstår versionsnummer med fyra delar.
+@v1.0.1
+När widgeten inte kan placeras visar BatteryHub en ikon för varje enhet bredvid klockan.
+Automatiska tester kontrollerar läsningen av enheter vid varje ändring.
+När du drar ur en mottagare eller kabel försvinner enheten direkt.
+Bluetooth-enheter dyker upp och försvinner så snart de ansluts och kopplas från.
+Ett byte av enheter under en läsning går inte längre förlorat.
+Headset och möss bakom en mottagare visas omkring 10 sekunder efter att de slagits på.
+AirPods visas bara medan de är anslutna till den här datorn.
+Widgeten ritas rätt efter helskärm, temabyte och en omstart av Utforskaren.
+@v1.0
+Den första versionen.
+En ikon och ett procenttal i aktivitetsfältet för varje enhet, och namn och laddning när du håller över.
+En högerklicksmeny med en varningsnivå för varje enhet och hur ofta det uppdateras.
+En grön blixt vid laddning, en blå vid 100% och röda siffror vid låg nivå.
+Genvägar, och start med Windows om du vill.
+Mycket lättare än originalprogrammet som det bygger på.
+Menyn och tipset följer det ljusa eller mörka aktivitetsfältet.

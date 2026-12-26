@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="../img/batteryhub.ico">
+<title>BatteryHub: kablosuz fare ve kulaklığın pili Windows görev çubuğunda</title>
+<meta name="description" content="BatteryHub; kablosuz farenin, kulaklığın, klavyenin ve oyun kumandasının pil düzeyini Windows görev çubuğunda gösterir.">
+<link rel="canonical" href="https://batteryhub.dev/tr/">
+<link rel="alternate" hreflang="bn" href="https://batteryhub.dev/bn/">
+<link rel="alternate" hreflang="cs" href="https://batteryhub.dev/cs/">
+<link rel="alternate" hreflang="de" href="https://batteryhub.dev/de/">
+<link rel="alternate" hreflang="en" href="https://batteryhub.dev/">
+<link rel="alternate" hreflang="es" href="https://batteryhub.dev/es/">
+<link rel="alternate" hreflang="fr" href="https://batteryhub.dev/fr/">
+<link rel="alternate" hreflang="hu" href="https://batteryhub.dev/hu/">
+<link rel="alternate" hreflang="id" href="https://batteryhub.dev/id/">
+<link rel="alternate" hreflang="it" href="https://batteryhub.dev/it/">
+<link rel="alternate" hreflang="ja" href="https://batteryhub.dev/ja/">
+<link rel="alternate" hreflang="ko" href="https://batteryhub.dev/ko/">
+<link rel="alternate" hreflang="nl" href="https://batteryhub.dev/nl/">
+<link rel="alternate" hreflang="pl" href="https://batteryhub.dev/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://batteryhub.dev/pt-br/">
+<link rel="alternate" hreflang="ro" href="https://batteryhub.dev/ro/">
+<link rel="alternate" hreflang="ru" href="https://batteryhub.dev/ru/">
+<link rel="alternate" hreflang="sv" href="https://batteryhub.dev/sv/">
+<link rel="alternate" hreflang="th" href="https://batteryhub.dev/th/">
+<link rel="alternate" hreflang="tr" href="https://batteryhub.dev/tr/">
+<link rel="alternate" hreflang="uk" href="https://batteryhub.dev/uk/">
+<link rel="alternate" hreflang="vi" href="https://batteryhub.dev/vi/">
+<link rel="alternate" hreflang="zh-CN" href="https://batteryhub.dev/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://batteryhub.dev/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://batteryhub.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BatteryHub">
+<meta property="og:url" content="https://batteryhub.dev/tr/">
+<meta property="og:title" content="BatteryHub: kablosuz fare ve kulaklığın pili Windows görev çubuğunda">
+<meta property="og:description" content="BatteryHub; kablosuz farenin, kulaklığın, klavyenin ve oyun kumandasının pil düzeyini Windows görev çubuğunda gösterir.">
+<meta property="og:image" content="https://batteryhub.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BatteryHub">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "BatteryHub", "url": "https://batteryhub.dev/tr/", "description": "BatteryHub; kablosuz farenin, kulaklığın, klavyenin ve oyun kumandasının pil düzeyini Windows görev çubuğunda gösterir.", "inLanguage": "tr", "image": "https://batteryhub.dev/img/og.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "processorRequirements": "x64, ARM64", "softwareVersion": "3.1", "downloadUrl": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest", "license": "https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE", "sameAs": "https://github.com/ferloom/Wireless-Device-Battery-Monitor", "author": {"@type": "Person", "name": "ferloom", "url": "https://github.com/ferloom"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script>const LANG = 'tr', UP = '../', V = '?v=1d409c43', T = {"recharge": "%0. Şarj için tıkla.", "mouse": "Fare", "headset": "Kulaklık", "keyboard": "Klavye", "controller": "Oyun kumandası", "earbuds": "Kulak içi kulaklık", "now": "Şimdi", "ago": "{time} önce", "in": "{t} sonra", "fam": "Hiçbir kayıt tam olarak bu modeli anmıyor. Bir kayıt çoğu zaman bütün bir aileyi kapsar, bu yüzden \"{q}\" için her şey burada.", "sup": "Desteklenen", "uns": "Desteklenmeyen"};</script>
+<link rel="stylesheet" href="../style.css?v=1d409c43">
+
+</head>
+<body class="home">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a class="wide" href="#features" data-t="feat">Özellikler</a><a class="wide" href="#music" data-t="music">Müzik</a><a class="wide" href="#github" data-t="stats">Sayılar</a><a href="devices-list.html" data-t="devices">Cihazlar</a><a href="changelog.html" data-t="chh">Değişiklik günlüğü</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">GitHub</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a class="btn small" href="https://ferloom.lol/tr/donate/" data-t="donate">Bağış yap</a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language" aria-label="Dil"><i class="flag" style="--f:18"></i></button></div>
+<div popover id="langs" class="langs"><a href="../index.html" lang="en" hreflang="en" data-offer="Your browser is set to English. Show this page in English?|Yes, in English|No, keep it"><i class="flag" style="--f:3"></i>English</a><a href="../bn/index.html" lang="bn" hreflang="bn" data-offer="আপনার ব্রাউজারের ভাষা বাংলা। পৃষ্ঠাটি বাংলায় দেখাব?|বাংলায় দেখান|না, থাক"><i class="flag" style="--f:0"></i>বাংলা</a><a href="../cs/index.html" lang="cs" hreflang="cs" data-offer="Zjistili jsme, že váš prohlížeč je v češtině. Zobrazit stránku česky?|Ano, česky|Ne, nechat"><i class="flag" style="--f:1"></i>Čeština</a><a href="../de/index.html" lang="de" hreflang="de" data-offer="Dein Browser ist auf Deutsch eingestellt. Seite auf Deutsch anzeigen?|Ja, auf Deutsch|Nein, so lassen"><i class="flag" style="--f:2"></i>Deutsch</a><a href="../es/index.html" lang="es" hreflang="es" data-offer="Tu navegador está en español. ¿Mostrar la página en español?|Sí, en español|No, dejarla así"><i class="flag" style="--f:4"></i>Español</a><a href="../fr/index.html" lang="fr" hreflang="fr" data-offer="Votre navigateur est en français. Afficher la page en français ?|Oui, en français|Non, laisser ainsi"><i class="flag" style="--f:5"></i>Français</a><a href="../hu/index.html" lang="hu" hreflang="hu" data-offer="A böngésződ nyelve magyar. Megjelenítsük az oldalt magyarul?|Igen, magyarul|Nem, maradjon így"><i class="flag" style="--f:6"></i>Magyar</a><a href="../id/index.html" lang="id" hreflang="id" data-offer="Bahasa browser Anda Indonesia. Tampilkan halaman ini dalam bahasa Indonesia?|Ya, tampilkan|Tidak, biarkan"><i class="flag" style="--f:7"></i>Bahasa Indonesia</a><a href="../it/index.html" lang="it" hreflang="it" data-offer="Il tuo browser è in italiano. Mostrare la pagina in italiano?|Sì, in italiano|No, lascia così"><i class="flag" style="--f:8"></i>Italiano</a><a href="../ja/index.html" lang="ja" hreflang="ja" data-offer="ブラウザーの言語は日本語です。このページを日本語で表示しますか?|日本語で表示|このまま"><i class="flag" style="--f:9"></i>日本語</a><a href="../ko/index.html" lang="ko" hreflang="ko" data-offer="브라우저 언어가 한국어입니다. 이 페이지를 한국어로 볼까요?|한국어로 보기|그대로 두기"><i class="flag" style="--f:10"></i>한국어</a><a href="../nl/index.html" lang="nl" hreflang="nl" data-offer="Je browser staat op Nederlands. Deze pagina in het Nederlands tonen?|Ja, in het Nederlands|Nee, laat zo"><i class="flag" style="--f:11"></i>Nederlands</a><a href="../pl/index.html" lang="pl" hreflang="pl" data-offer="Wykryliśmy, że Twoja przeglądarka jest po polsku. Pokazać stronę po polsku?|Tak, po polsku|Nie, zostaw"><i class="flag" style="--f:12"></i>Polski</a><a href="../pt-br/index.html" lang="pt-BR" hreflang="pt-BR" data-offer="Seu navegador está em português. Mostrar a página em português?|Sim, em português|Não, deixar assim"><i class="flag" style="--f:13"></i>Português (Brasil)</a><a href="../ro/index.html" lang="ro" hreflang="ro" data-offer="Browserul tău este în română. Afișăm pagina în română?|Da, în română|Nu, las-o așa"><i class="flag" style="--f:14"></i>Română</a><a href="../ru/index.html" lang="ru" hreflang="ru" data-offer="Язык вашего браузера: русский. Показать страницу на русском?|Да, на русском|Нет, оставить"><i class="flag" style="--f:15"></i>Русский</a><a href="../sv/index.html" lang="sv" hreflang="sv" data-offer="Din webbläsare är på svenska. Visa sidan på svenska?|Ja, på svenska|Nej, låt vara"><i class="flag" style="--f:16"></i>Svenska</a><a href="../th/index.html" lang="th" hreflang="th" data-offer="เบราว์เซอร์ของคุณเป็นภาษาไทย แสดงหน้านี้เป็นภาษาไทยไหม|แสดงภาษาไทย|ไม่ ใช้แบบเดิม"><i class="flag" style="--f:17"></i>ไทย</a><a href="../tr/index.html" lang="tr" hreflang="tr" data-offer="Tarayıcının dili Türkçe. Sayfayı Türkçe gösterelim mi?|Evet, Türkçe|Hayır, kalsın" aria-current=true><i class="flag" style="--f:18"></i>Türkçe</a><a href="../uk/index.html" lang="uk" hreflang="uk" data-offer="Мова вашого браузера: українська. Показати сторінку українською?|Так, українською|Ні, залишити"><i class="flag" style="--f:19"></i>Українська</a><a href="../vi/index.html" lang="vi" hreflang="vi" data-offer="Trình duyệt của bạn dùng tiếng Việt. Hiển thị trang này bằng tiếng Việt?|Có, tiếng Việt|Không, giữ nguyên"><i class="flag" style="--f:20"></i>Tiếng Việt</a><a href="../zh-cn/index.html" lang="zh-CN" hreflang="zh-CN" data-offer="你的浏览器语言是简体中文。要用简体中文显示此页面吗？|用简体中文显示|保持不变"><i class="flag" style="--f:21"></i>简体中文</a><a href="../zh-tw/index.html" lang="zh-TW" hreflang="zh-TW" data-offer="你的瀏覽器語言是繁體中文。要用繁體中文顯示此頁面嗎？|用繁體中文顯示|維持不變"><i class="flag" style="--f:22"></i>繁體中文</a></div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="cell">
+<canvas id="liquid" aria-hidden="true"></canvas>
+<output class="pct" id="pct" aria-hidden="true">82%</output>
+<div class="intro" id="intro">
+<h1><span><b style="animation-delay:0.00s">Bitmeden</b></span> <span><b style="animation-delay:0.08s">haberin</b></span> <span><b style="animation-delay:0.16s">olsun.</b></span></h1>
+<p class="lead" data-t="lead">BatteryHub; kablosuz farenin, kulaklığın, klavyenin ve oyun kumandasının pil düzeyini Windows görev çubuğunda gösterir.</p>
+<div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl"><span data-stat="version">v3.1</span> indir</a><a class="btn ghost" href="devices-list.html" data-t="issup">Cihazım destekleniyor mu?</a></div>
+<p class="fine" data-t="req">Ücretsiz ve açık kaynaklı. Windows 10 ve 11, 64 bit. Yönetici izni gerekmez.</p>
+</div>
+<div class="float" id="float" aria-hidden="true"><video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label=""></video></div>
+<div class="warn" id="warn">
+<video id="drain" muted playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" data-src="../vid/pad-scrub.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<p data-t="warn">Yüzde on bir.<br>Geldiğini gördün.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="most wrap" id="most">
+<h2 data-t="mosth">En çok cihaz<br>tek küçük widget’ta</h2>
+<p class="sub" data-t="mosti">Farklı markalardan fare, klavye, kulaklık, kulak içi kulaklık ve oyun kolu mu? Her marka için ayrı program yerine görev çubuğundaki tek widget hepsini gösterir.</p>
+<dl class="nums"><div><dt data-t="devices">Cihazlar</dt><dd>1027</dd></div><div><dt data-t="mbr">Marka</dt><dd>176</dd></div><div><dt data-t="r1">Bellek, ortanca</dt><dd>2.18 MB</dd></div><div><dt data-t="r3">Dakika başına CPU süresi</dt><dd>0.22 s</dd></div><div><dt data-t="mthm">Renk teması</dt><dd>28</dd></div><div><dt data-t="mlang">Dil</dt><dd>23</dd></div><div><dt data-t="mday">Günlük geçmiş</dt><dd>30</dd></div><div><dt data-t="mads">Reklam, hesap, telemetri</dt><dd>0</dd></div></dl>
+<p class="claim" data-t="mostp">BatteryHub v3.1 listesinde desteklenen 1027 cihaz var. 26 Aralık 2026’da 8 benzer Windows uygulamasının herkese açık listelerini karşılaştırdık; hiçbiri bu kadarını saymıyor.</p>
+<p class="fine" data-t="mosta">Ücretsiz ve açık kaynak, x64 ve ARM64 için. Bellek ve işlemci süresi: eklentisiz 3.1 sürümü. Resmî eklentiler: müzik, mikrofon, CPU, GPU, RAM, diskler ve ping.</p>
+</section>
+
+<section class="news wrap" id="new">
+<h2 data-t="newh">3.1’deki yenilikler</h2>
+<p class="sub" data-t="newp">400’den fazla yeni alıcı ve kablo, ayrıca istediğiniz fareler, klavyeler, kulaklıklar ve oyun kolları. Çoğu henüz gerçek cihazda denenmedi; seviye yanlışsa bize söyle.</p>
+<div class="bento">
+<article class="t big"><h3>Ping</h3><p data-t="n1p">KimberlyWay’den resmî bir eklenti: görev çubuğunda 8 sunucuya kadar ve her yanıt için bir çubuk gösteren bir kart.</p><div class="pings" aria-hidden="true"><i style="--h:0.3"></i><i style="--h:0.34"></i><i style="--h:0.28"></i><i style="--h:0.31"></i><i style="--h:0.4"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.36"></i><i style="--h:0.9"></i><i style="--h:0.42"></i><i style="--h:0.31"></i><i style="--h:0.3"></i><i style="--h:0.35"></i><i style="--h:0.27"></i><i style="--h:0.32"></i><i style="--h:0.38"></i><i style="--h:0.3"></i><i style="--h:0.33"></i><i style="--h:0.29"></i><i style="--h:0.31"></i></div></article>
+<article class="t big"><h3 data-t="n2h">Yük ve sıcaklık tek widget’ta</h3><p data-t="n2p">İşlemci, ekran kartı ve diskler için. Halkanın neyi göstereceğini sen seçersin, kartta her zaman iki grafik de vardır.</p><div class="both" aria-hidden="true"><i></i><b>6%</b><b>44 °C</b></div></article>
+<article class="t"><h3 data-t="n3h">Her disk</h3><p data-t="n3p">Her diskin ne kadar meşgul ve ne kadar sıcak olduğu, her biri kendi widget’ında.</p></article>
+<article class="t"><h3 data-t="n4h">Yeni sıcaklık simgeleri</h3><p data-t="n4p">İşlemci mi, ekran kartı mı, yoksa disk mi, hemen görürsün.</p></article>
+<article class="t"><h3 data-t="n5h">Bu cihazı okuma</h3><p data-t="n5p">Her sorulduğunda uyanan veya tuş kaçıran bir cihazı rahat bırakır.</p></article>
+<article class="t"><h3 data-t="n6h">Cihazlar için eklentiler</h3><p data-t="n6p">Bir eklenti kendi cihazını getirebilir: pil, DPI ve yoklama hızıyla.</p></article>
+<article class="t"><h3 data-t="n7h">Kendi kurulum klasörün</h3><p data-t="n7p">BatteryHub’ın nereye kurulacağını kurulumda seçersin.</p></article>
+<article class="t"><h3 data-t="n8h">Arka planda daha az iş</h3><p data-t="n8p">Ayarlar bellekte kalır, böylece her saniye yapılacak iş azalır.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html" data-t="chh">Değişiklik günlüğü</a></div>
+<h3 class="was" data-t="v0h">Bunların hepsi de 3.0 ile geldi</h3>
+<p class="sub" data-t="v0p">BatteryHub’ın bugüne kadarki en büyük güncellemesi.</p>
+<div class="bento">
+<article class="t"><h4 data-t="v1h">Kendi penceresi</h4><p data-t="v1p">Cihazlar, görev çubuğu, eklentiler, testler ve ayarlar tek yerde; geçmiş de 7 yerine 30 gün.</p></article>
+<article class="t"><h4 data-t="v2h">Widget’lar istediğin yerde</h4><p data-t="v2p">Her cihaz ayrı bir widget. Görev çubuğunda sürükle ya da masaüstüne çıkar, birkaçını birleştir, kilitle.</p></article>
+<article class="t"><h4 data-t="v3h">Eklentiler</h4><p data-t="v3p">Müzik, mikrofon, işlemci ve ekran kartı: yalnızca istediğini kur. Ya da istediğin programlama dilinde kendi eklentini yaz.</p></article>
+<article class="t"><h4 data-t="v4h">Fare ayarları</h4><p data-t="v4p">Üreticinin yazılımı olmadan DPI, yoklama hızı, kaldırma mesafesi ve uyku; modelin izin verdiği kadar. Modellerin çoğu henüz denenmedi.</p></article>
+<article class="t"><h4 data-t="v5h">Klavye ayarları</h4><p data-t="v5p">PMO Wave 75 ve MCHOSE G75 PRO V2’de tuşlar ve aydınlatma.</p></article>
+<article class="t"><h4 data-t="v6h">Testler</h4><p data-t="v6p">Farenin çift tıklamaları, klavyenin her tuşu, oyun kumandasının çubuk kayması ve titreşimi.</p></article>
+<article class="t"><h4 data-t="v7h">Daha iyi hatırlatmalar</h4><p data-t="v7p">Bir cihaz dolunca bildirim, %10 ve %5’te yeni uyarılar.</p></article>
+<article class="t"><h4 data-t="v8h">Görev çubuğundan ses</h4><p data-t="v8p">Bir tuşu basılı tut ve müzik ya da mikrofon widget’ının üzerinde tekerleği çevir.</p></article>
+<article class="t"><h4 data-t="v9h">Kumandalar uykuya dalar</h4><p data-t="v9p">10 ila 60 dakika kimsenin dokunmadığı Bluetooth kumandanın bağlantısını keser.</p></article>
+</div>
+<div class="actions"><a class="btn ghost" href="changelog.html#v3.0" data-t="v0a">3.0’daki tüm değişiklikler</a></div>
+</section>
+
+<section class="bar-demo" id="taskbar">
+<h2 data-t="barh">Saatin hemen yanında</h2>
+<p class="sub" data-t="barp">Bir cihazın üzerine gel. Öğrenecek başka bir şey yok.</p>
+<div class="stage">
+<div class="cards" id="cards">
+<video class="v " muted loop playsinline preload="none" width="350" height="270" poster="../vid/card-mouse.webp?v=1d409c43" src="../vid/card-mouse.mp4?v=1d409c43" aria-label="Logitech G PRO X SUPERLIGHT, 91%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR, 84%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-kb.webp?v=1d409c43" src="../vid/card-kb.mp4?v=1d409c43" aria-label="Wave 75, 100%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="225" poster="../vid/card-pad.webp?v=1d409c43" src="../vid/card-pad.mp4?v=1d409c43" aria-label="DualSense, 11%"></video>
+<video class="v " muted loop playsinline preload="none" width="324" height="303" poster="../vid/card-buds.webp?v=1d409c43" src="../vid/card-buds.mp4?v=1d409c43" aria-label="Buds Mini: L, R"></video>
+</div>
+<div class="taskbar"><div class="strip" id="strip"><video id="stripvid" class="v" muted loop playsinline preload="none" poster="../vid/strip-line.webp?v=1d409c43" src="../vid/strip-line.mp4?v=1d409c43" aria-label="BatteryHub"></video></div><time id="clock">12:00<br>1/1/2026</time></div>
+</div>
+<div class="seg" id="styles" role="group" data-ta="aria-label=style" aria-label="Widget stili"><button type="button" aria-pressed="true" data-s="line" data-t="line">Yan yana</button><button type="button" aria-pressed="false" data-s="ring" data-t="ring">Halkalar</button><button type="button" aria-pressed="false" data-s="bar" data-t="bar">Çubuklar</button><button type="button" aria-pressed="false" data-s="stack" data-t="stack">İki sıra</button></div>
+<p class="fine" data-t="mock">Maket değil: buradaki her görseli örnek verilerle BatteryHub 3.0’ın kendisi çizdi.</p>
+<p class="fine" data-t="shots">Uygulama da senin diline çevrildi. Bu sayfadaki tüm kayıtlar yalnızca İngilizce yapıldı.</p>
+</section>
+
+<section class="desk wrap">
+<h2 data-t="deskh">Bütün masan,<br>tek pencere</h2>
+<p class="sub" data-t="deskp">Tüm cihazlar yan yana, son günü veya ayı, bir şarjın gerçekte ne kadar dayandığı ve ne hızla düştüğü.</p>
+<div class="scene"><video class="v window" muted loop playsinline preload="none" width="1536" height="1220" poster="../vid/dashboard.webp?v=1d409c43" src="../vid/dashboard.mp4?v=1d409c43" aria-label="BatteryHub 3.0"></video></div>
+</section>
+
+<section class="brands">
+<div class="belt"><ul><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul><ul aria-hidden="true"><li>Logitech</li><li>Razer</li><li>SteelSeries</li><li>Corsair</li><li>HyperX</li><li>ASUS</li><li>Sony</li><li>Xbox</li><li>Apple</li><li>Samsung</li><li>Keychron</li><li>Pulsar</li><li>LAMZU</li><li>ATK</li><li>VXE</li></ul></div>
+<div class="belt back"><ul><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul><ul aria-hidden="true"><li>Rapoo</li><li>Glorious</li><li>8BitDo</li><li>GameSir</li><li>JBL</li><li>Jabra</li><li>ROCCAT</li><li>ZOWIE</li><li>MCHOSE</li><li>AULA</li><li>AJAZZ</li><li>Redragon</li><li>DAREU</li><li>Akko</li><li>NuPhy</li></ul></div>
+<p><a class="btn ghost" href="devices-list.html" data-t="all">Desteklenen 1027 cihazın hepsini gör</a></p>
+</section>
+
+<section class="themes" id="themes">
+<h2><span id="tname">Onyx</span></h2>
+<p class="sub" data-t="themep">14 koyu ve 14 açık, 28 temadan biri. Kartlar ve pencereler de uyar.</p>
+<div class="wheel" id="wheel"></div>
+<div class="dots28" id="dots28" role="group" data-ta="aria-label=theme" aria-label="Tema"></div>
+</section>
+
+<section class="music wrap" id="music">
+<h2 data-t="mush">Müziğin,<br>kelime kelime</h2>
+<p class="sub" data-t="musp">İsteğe bağlı bir eklenti: masaüstünde dört görünüm ya da tüm ekran, şarkıyla birlikte akan sözlerle.</p>
+<div class="player"><video class="v full" muted loop playsinline preload="none" width="1600" height="900" poster="../vid/music-full.webp?v=1d409c43" src="../vid/music-full.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<div class="looks"><div><video class="v " muted loop playsinline preload="none" width="268" height="386" poster="../vid/music-large.webp?v=1d409c43" src="../vid/music-large.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-standard.webp?v=1d409c43" src="../vid/music-standard.mp4?v=1d409c43" aria-label="BatteryHub Music"></video><video class="v round" muted loop playsinline preload="none" width="344" height="68" poster="../vid/music-compact.webp?v=1d409c43" src="../vid/music-compact.mp4?v=1d409c43" aria-label="BatteryHub Music"></video></div><div><video class="v " muted loop playsinline preload="none" width="340" height="128" poster="../vid/music-vinyl.webp?v=1d409c43" src="../vid/music-vinyl.mp4?v=1d409c43" aria-label="BatteryHub Music"></video>
+<p data-t="more">Bu modeller adıyla biliniyor. Aynı ailelerden diğerleri de genellikle çalışır.</p></div></div></div>
+</section>
+
+<section id="features" class="wrap">
+<h2 data-t="feath">Küçük widget.<br>Çok şey bilir.</h2>
+<div class="bento">
+<article class="t chart"><div><h3 data-t="foreh">Sadece bir sayı değil, tahmin</h3><p data-t="forep">Son 12 saat, sonraki 12 saat ve kalan süre. Her cihazı gerçekte nasıl kullandığından öğrenir.</p></div>
+<div class="plot" id="plot"><svg viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path class="area" d=""/><path class="past" d=""/><path class="ahead" d=""/></svg><i class="now"></i><i class="cur"></i><output></output></div></article>
+<article class="t noise"><h3 data-t="noise">Gürültü kontrolü</h3><p data-t="noisep">Sony kulaklıklar için gürültü engelleme, ortam sesi veya kapalı.</p><video class="v " muted loop playsinline preload="none" width="324" height="297" poster="../vid/card-noise.webp?v=1d409c43" src="../vid/card-noise.mp4?v=1d409c43" aria-label="Sony ULT WEAR"></video></article>
+<article class="t warnat"><h3 data-t="warnh">Senin sınırında uyarır</h3><p data-t="warnp">Her cihazın kendi sınırı var.</p><div class="demo"><strong id="wv">24%</strong><label><span data-t="redat"><b id="wl">15%</b> ve altında kırmızı</span><input type="range" id="wr" min="0" max="6" value="2" data-ta="aria-label=warnh" aria-label="Senin sınırında uyarır"></label></div></article>
+<article class="t dpi"><h3 data-t="dpih">Kartta DPI</h3><p data-t="dpip">Razer ve Logitech farelerde gör ve değiştir.</p><div class="chips" id="dpi"><button type="button">400</button><button type="button" aria-pressed="true">800</button><button type="button">1600</button><button type="button">3200</button></div></article>
+<article class="t lang"><h3 data-t="langh">Senin dilinde</h3><div class="roll" aria-hidden="true"><ul><li>English</li><li>Polski</li><li>Deutsch</li><li>日本語</li><li>Français</li><li>Українська</li><li>Español</li><li>한국어</li><li>Türkçe</li><li>বাংলা</li><li>Italiano</li><li>简体中文</li><li>English</li></ul></div><p data-t="langp">23 dil var, ya da menüden kendininkini yaz.</p></article>
+<article class="t screens"><h3 data-t="monh">Her monitör</h3><p data-t="monp">Tüm görev çubuklarında ya da yalnızca seçtiğinde.</p><div class="mons" aria-hidden="true"><i></i><i></i></div></article>
+<article class="t week"><h3 data-t="histh">30 günlük geçmiş</h3><p data-t="histp">Panel; şarjları, pil ömrünü ve saatlik hızları gösterir.</p><div class="days" aria-hidden="true"><i style="--h:0.90"></i><i style="--h:0.83"></i><i style="--h:0.71"></i><i style="--h:0.62"></i><i style="--h:0.55"></i><i style="--h:0.43"></i><i style="--h:0.34"></i><i style="--h:0.27"></i><i style="--h:0.15" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.93"></i><i style="--h:0.81"></i><i style="--h:0.72"></i><i style="--h:0.65"></i><i style="--h:0.53"></i><i style="--h:0.44"></i><i style="--h:0.37"></i><i style="--h:0.25"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i><i style="--h:0.88"></i><i style="--h:0.79"></i><i style="--h:0.72"></i><i style="--h:0.60"></i><i style="--h:0.51"></i><i style="--h:0.44"></i><i style="--h:0.32"></i><i style="--h:0.23"></i><i style="--h:0.16" class="low"></i><i style="--h:1.00" class="chg"></i></div></article>
+<article class="t sens"><h3 data-t="pch">Bilgisayarın da</h3><p data-t="pcp">İsteğe bağlı CPU, GPU, RAM, diskler, sıcaklıklar, ağ hızı ve ping.</p><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+<article class="t buds"><h3 data-t="budh">Sol ve sağ</h3><p data-t="budp">Her kulaklığın kendi düzeyi ve grafiği var.</p><div class="pair" aria-hidden="true"><i style="--l:.83"><b>L</b></i><i style="--l:.74"><b>R</b></i></div></article>
+<article class="t rem"><h3 data-t="rem">Akşam şarj hatırlatıcısı</h3><p data-t="remp">Seçtiğin saatte neyi şarj edeceğini söyler. Oyun veya film sırasında asla.</p><div class="night" aria-hidden="true"><i></i><b>20:00</b></div></article>
+<article class="t mine"><h3 data-t="mineh">Kendine göre yap</h3><p data-t="minep">Cihazları yeniden adlandır, simge ve renkleri değiştir, istediğin sıraya sürükle.</p><div class="sw" id="sw"><svg viewBox="0 0 24 32" aria-hidden="true"><rect x="3" y="2" width="18" height="28" rx="9"/><path d="M12 8v6"/></svg><div><button type="button" style="--c:#f4f5f2" data-ta="aria-label=white" aria-label="Beyaz"></button><button type="button" style="--c:#6ccb5f" data-ta="aria-label=green" aria-label="Yeşil"></button><button type="button" style="--c:#60cdff" data-ta="aria-label=blue" aria-label="Mavi"></button><button type="button" style="--c:#ff8fc7" data-ta="aria-label=pink" aria-label="Pembe"></button><button type="button" style="--c:#ffb454" data-ta="aria-label=orange" aria-label="Turuncu"></button></div></div></article>
+<article class="t priv"><div class="box" id="box" aria-hidden="true"></div><h3 data-t="privh">Telemetri yok. Hesap yok. Reklam yok.</h3><p data-t="privp">Pil geçmişin bilgisayarından asla çıkmaz.</p></article>
+</div>
+</section>
+
+<section class="tiny"><div class="wrap">
+<h2 data-t="memh">Neredeyse yarı yarıya bellek</h2>
+<p class="sub" data-t="memp">Bir nokta 10 KB. Aynı bilgisayarda, aynı cihazlarla, özgün C++ sürümüyle yan yana ölçüldü.</p>
+<div class="dots"><figure><div class="us"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>1.54 MB</strong>BatteryHub 3.0, Rust</figcaption></figure><figure><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption><strong>2.79 MB</strong><span data-t="old">Özgün 1.1.5, C++</span></figcaption></figure></div>
+<table><thead><tr><th scope="col" data-t="in2">2 dakikada</th><th scope="col">Rust 3.0</th><th scope="col" data-t="withadd">tüm eklentilerle</th><th scope="col">C++ 1.1.5</th></tr></thead><tbody>
+<tr><th scope="row" data-t="r1">Bellek, ortanca</th><td>1.54 MB</td><td>3.95 MB</td><td>2.79 MB</td></tr><tr><th scope="row" data-t="r2">Çalışma kümesi</th><td>5.32 MB</td><td>10.35 MB</td><td>10.55 MB</td></tr><tr><th scope="row" data-t="r3">Dakika başına CPU süresi</th><td>1.27 s</td><td>1.81 s</td><td>1.88 s</td></tr><tr><th scope="row" data-t="r4">Tüm işlemciden</th><td>0.18%</td><td>0.25%</td><td>0.26%</td></tr></tbody></table>
+<p class="fine">BatteryHub 3.0, <span id="measured">23 December 2026</span>. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md" data-t="method">Yöntem ve eski sonuçlar</a></p>
+</div></section>
+
+<section id="github" class="wrap gh">
+<p class="huge"><span class="odo" data-stat="downloads">238,411</span></p>
+<h2 data-t="dlh">indirme, şimdiye kadar</h2>
+<ol class="bars" id="bars" data-ta="aria-label=perrel" aria-label="Sürüm başına indirme"><li style="--v:0.0060" data-v="v1.0" data-n="48"></li><li style="--v:0.0060" data-v="v1.0.1" data-n="13"></li><li style="--v:0.0060" data-v="v1.0.1.1" data-n="20"></li><li style="--v:0.0060" data-v="v1.1" data-n="22"></li><li style="--v:0.0060" data-v="v1.2" data-n="114"></li><li style="--v:0.0060" data-v="v1.2.1" data-n="56"></li><li style="--v:0.0060" data-v="v1.2.2" data-n="25"></li><li style="--v:0.0060" data-v="v1.3" data-n="59"></li><li style="--v:0.0060" data-v="v1.3.1" data-n="42"></li><li style="--v:0.0060" data-v="v1.3.2" data-n="26"></li><li style="--v:0.0060" data-v="v1.3.3" data-n="30"></li><li style="--v:0.0060" data-v="v1.3.4" data-n="32"></li><li style="--v:0.0060" data-v="v1.4" data-n="127"></li><li style="--v:0.0243" data-v="v1.4.1" data-n="1,524"></li><li style="--v:0.0093" data-v="v1.5" data-n="586"></li><li style="--v:0.0095" data-v="v1.6" data-n="597"></li><li style="--v:0.0070" data-v="v1.6.1" data-n="441"></li><li style="--v:0.0072" data-v="v1.7" data-n="451"></li><li style="--v:0.0060" data-v="v1.7.1" data-n="202"></li><li style="--v:0.0060" data-v="v1.7.2" data-n="118"></li><li style="--v:0.0060" data-v="v1.7.3" data-n="61"></li><li style="--v:0.0253" data-v="v1.7.4" data-n="1,585"></li><li style="--v:0.0118" data-v="v1.7.5" data-n="742"></li><li style="--v:0.0378" data-v="v1.7.6" data-n="2,373"></li><li style="--v:0.1688" data-v="v1.8" data-n="10,596"></li><li style="--v:0.0245" data-v="v1.9" data-n="1,539"></li><li style="--v:0.0078" data-v="v1.9.1" data-n="491"></li><li style="--v:0.0673" data-v="v1.9.2" data-n="4,226"></li><li style="--v:0.1082" data-v="v2.0" data-n="6,789"></li><li style="--v:0.0360" data-v="v2.1" data-n="2,261"></li><li style="--v:0.1006" data-v="v2.1.1" data-n="6,313"></li><li style="--v:0.2670" data-v="v2.2" data-n="16,758"></li><li style="--v:0.0060" data-v="v2.3" data-n="310"></li><li style="--v:0.2613" data-v="v2.3.1" data-n="16,402"></li><li style="--v:0.2436" data-v="v2.4" data-n="15,289"></li><li style="--v:0.1787" data-v="v2.5" data-n="11,216"></li><li style="--v:0.1910" data-v="v2.6" data-n="11,988"></li><li style="--v:0.1766" data-v="v2.7" data-n="11,082"></li><li style="--v:0.2504" data-v="v2.8" data-n="15,714"></li><li style="--v:1.0000" data-v="v2.9" data-n="62,767"></li><li style="--v:0.5507" data-v="v3.0" data-n="34,568"></li><li style="--v:0.0129" data-v="v3.1" data-n="808"></li></ol>
+<p class="fine" id="barinfo"></p>
+<dl class="nums"><div><dt data-t="stars">Yıldız</dt><dd class="odo" data-stat="stars">2,515</dd></div><div><dt data-t="forks">Çatal</dt><dd class="odo" data-stat="forks">198</dd></div><div><dt data-t="rel">Sürüm</dt><dd class="odo" data-stat="releases">42</dd></div><div><dt data-t="latest">En yeni</dt><dd data-stat="version">v3.1</dd></div></dl>
+<div class="belt people"><ul id="people"></ul><ul id="people2" aria-hidden="true"></ul></div>
+<p><a class="btn ghost" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="repo">Depoyu aç</a></p>
+</section>
+
+<section class="wrap start">
+<h2 data-t="starth">Bir dakikada çalışır</h2>
+<ol><li><h3 data-t="s1h">Kurulumu indir</h3><p data-t="s1p">En yeni sürümden <code>BatteryHub-Taskbar-Setup-<span data-stat="version">v3.1</span>.exe</code> dosyasını al.</p></li>
+<li><h3 data-t="s2h">Yükle’ye tıkla</h3><p data-t="signed">Kurulum dijital olarak imzalı. Sertifika yeni olduğundan SmartScreen başlangıçta yine de sorabilir: <em>Ek bilgi</em>, ardından <em>Yine de çalıştır</em>.</p></li>
+<li><h3 data-t="s3h">Gerisi sağ tıkta</h3><p data-t="s3p">Cihazların saatin yanında belirir. Seçenekler, güncellemeler ve eski sürümler menüde.</p></li></ol>
+</section>
+
+<section class="end" id="end">
+<div class="plug" id="plug" aria-hidden="true"><i></i><svg viewBox="0 0 24 32"><path d="M14 1 3 18h8l-2 13 12-18h-8z"/></svg></div>
+<h2 data-t="tiph">BatteryHub bahşişle çalışır</h2>
+<p class="sub" data-t="tipp">Küçük bir ekip boş zamanında yapıyor. Her yeni cihaz saatlerce protokol okuma ve test demek.</p>
+<div class="actions"><a class="btn" id="donate" href="https://ferloom.lol/tr/donate/" data-t="plug">Bir bağış tak</a><a class="btn discord" href="https://discord.gg/aVp2E7a9tb" data-t="disc">Discord’a katıl</a><a class="btn ghost" href="https://github.com/ferloom" data-t="ongh">GitHub’da ferloom</a></div>
+</section>
+</main>
+<footer class="foot">
+<p><strong data-t="free">BatteryHub ücretsizdir. Asla para ödeme.</strong></p>
+<p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">Kaynak kodu</a><a href="https://github.com/ferloom" data-t="by">Yapan: ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/tr/donate/" data-t="donate">Bağış yap</a><a href="changelog.html" data-t="chh">Değişiklik günlüğü</a><a href="privacy.html" data-t="pvh">Gizlilik</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
+<p class="dim" data-t="dim">Özgün <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a> uygulamasının Rust ile yeniden yazımı. Ürün adları sahiplerine aittir.</p>
+</footer>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="../app.js?v=1d409c43"></script>
+
+</body></html>

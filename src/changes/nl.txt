@@ -1,0 +1,322 @@
+mice = Muizen
+kbd = Toetsenborden
+head = Headsets en luidsprekers
+pads = Controllers
+more = en meer
+untried = Veel hiervan zijn nog niet op het apparaat zelf geprobeerd.
+unc = nog niet bevestigd
+flevel = Batterijniveau gecorrigeerd
+fcharge = Opladen wordt goed getoond
+flink = Herkenning en verbinding verholpen
+@v3.1
+Oplossingen voor wat jullie na 3.0 meldden, nieuwe apparaten en dingen waar jullie om vroegen. Bedankt voor alle meldingen!
+Add-ons kunnen apparaten ondersteunen: BatteryHub toont ze als zijn eigen, met kaart, geschiedenis en waarschuwingen.
+Ping, een nieuwe officiële add-on: de ping van maximaal acht servers op de taakbalk.
+Belasting en temperatuur van schijven in de add-on Components, voor elke gekozen schijf.
+Belasting en temperatuur kunnen één widget delen, bijvoorbeeld 6% 44 °C.
+Nieuwe metingen elke 2, 5, 10 of 30 seconden, voor een rustigere taakbalk.
+Temperatuurpictogrammen tonen of het om de processor, videokaart of een schijf gaat; gelijke pictogrammen krijgen een nummer.
+Metingen van add-ons kunnen ook een balk zijn, of een pictogram zonder getal.
+Widgets zijn precies zo breed als wat ze tonen en groeien en krimpen vloeiend.
+De ringen van add-ons bewegen vloeiend en veranderen vloeiend van kleur.
+‘Dit apparaat niet uitlezen’ laat een apparaat met rust, bijvoorbeeld een toetsenbord dat elke keer wakker wordt.
+Je kunt de installatiemap kiezen.
+Een stippellijn in de grafieken waar niets is gemeten.
+Scherpere hoezen ook op de grote kaarten van de muziek-add-on.
+Elke schijf en elke andere add-onwidget heeft een eigen rij onder ‘Mijn taakbalk’.
+De uitkomst van een updatecontrole voor add-ons staat direct in de lijst, en oudere versies hebben een eigen pagina.
+De instellingen van een add-on kunnen een lijst bevatten die je aanvult en inkort.
+Een kant-en-klare voorbeeld-add-on voor een muis, als begin voor je eigen.
+Minder werk per seconde: alleen een widget dat is veranderd wordt opnieuw getekend.
+De updater kent de toekomstige namen van de installatiebestanden al.
+Meer dan 400 ontvangers en kabels die bekend zijn uit andere open projecten. De hele lijst staat in DEVICES.md.
+Het dashboard toont je apparaten meteen; het kon tot tien seconden leeg blijven.
+Widgets schuiven niet meer opzij en stapelen niet meer op een taakbalk die zichzelf verbergt.
+Windows 10: een widget kan weer links staan, naast Start en zoeken.
+De belasting was bij sommige NVIDIA-kaarten veel te laag, en die van de processor klopt nu met Taakbeheer.
+Windows op ARM: de installatie en het programma hebben Visual C++ Runtime niet meer nodig.
+Een apparaat zonder plek op de taakbalk verschijnt als pictogram naast de klok in plaats van te verdwijnen.
+Add-on-instellingen met meerdere waarden openen een lijst.
+Een verwijderd apparaat laat geen gat achter, en een widget verdwijnt helemaal voordat de andere opschuiven.
+Een gewijzigde onofficiële add-on werkt meteen, zonder BatteryHub opnieuw te starten.
+Het %-teken verbergen laat geen gat meer achter.
+ATK X1 Ultimate 2.0: de DPI werd vijf keer te hoog getoond.
+Een korter rechtsklikmenu: apparaten, widgets, add-ons en vernieuwen openen opzij.
+De website is nu batteryhub.dev, met een knop in de instellingen.
+Animaties staan altijd aan; de schakelaar is weg.
+@v3.0
+De grootste update tot nu toe: een nieuw venster voor alles, widgets waar je maar wilt, add-ons en instellingen voor je muis en toetsenbord.
+Een nieuw venster met alle apparaten, hun geschiedenis en statistieken, de instellingen, een korte rondleiding en 28 kleurthema’s.
+Batterijgeschiedenis van 30 dagen in plaats van 7.
+Elk apparaat is een eigen widget: sleep het langs de taakbalk of naar het bureaublad, voeg er meerdere samen, zet ze vast of verberg ze bij volledig scherm.
+Add-ons, elk apart geïnstalleerd, bijgewerkt en verwijderd.
+Add-on Components: processor, videokaart, geheugen, temperaturen en netwerksnelheid op de taakbalk.
+Muziek-add-on: wat er speelt, met knoppen, vier stijlen, een volledig scherm en songteksten als je wilt.
+Microfoon-add-on: één klik dempt hem en zet hem weer aan.
+Je kunt je eigen add-on schrijven in elke taal. BatteryHub controleert onofficiële niet, dus gebruik alleen wat je vertrouwt.
+Muisinstellingen: DPI, pollingsnelheid, lift-offafstand, slaapstand en meer, voor zover je muis dat kan. De meeste modellen zijn nog niet op het apparaat geprobeerd.
+Toetsen en verlichting voor de toetsenborden PMO Wave 75 en MCHOSE G75 PRO V2.
+Ruisonderdrukking, omgevingsgeluid of uit voor Sony-koptelefoons.
+Tests voor een muis, een toetsenbord en een gamepad.
+Een oplaadherinnering in de avond die wacht tot je spel of film klaar is, een melding bij een volle batterij en nieuwe waarschuwingen bij 10% en 5%.
+Een vertraging voordat de kaart opent als je erover beweegt.
+Ongebruikte Bluetooth-controllers kunnen na 10 tot 60 minuten worden losgekoppeld.
+Onbekende apparaten proberen te lezen: een experiment, standaard uit.
+Stuur je mening via het Help-menu.
+Een installatie voor Windows op ARM, nog niet getest op zo’n computer.
+De eerste ondertekende versie. Het certificaat is nieuw, dus SmartScreen kan nog vragen.
+3.0 doet meer en gebruikt dus meer geheugen: ongeveer 1,5 MB zonder add-ons en ongeveer 4 MB met alle drie.
+Een headset kon de pc wakker houden.
+Automatisch starten zegt waarom het niets doet als BatteryHub als administrator moet draaien.
+Beter Japans, en een crash bij het starten en een vastloper bij het lezen opgelost.
+Het widget trilt niet meer op de taakbalk van Windows 10 als een pictogram naast de klok knippert.
+Niveaus van Telefoonkoppeling worden gelezen in elke Windows-taal.
+@v2.9
+Een eigen afbeelding achter de kaart van elk apparaat.
+Na een nieuwe installatie vraagt BatteryHub één keer of updates stil mogen worden geïnstalleerd.
+Het menu van het widget opent boven een spel in volledig scherm.
+Het widget kon ontbreken tot Verkenner opnieuw was gestart.
+Het widget op maar één monitor tonen werkt ook als twee monitoren één kaart delen.
+Updates werken ook als GitHub het aantal verzoeken beperkt.
+De netwerksnelheid volgt de kleur van de pictogrammen.
+Opgeslagen standaarden voor nieuwe apparaten kunnen weer worden verwijderd.
+@v2.8
+De weergaveopties van een apparaat zijn gegroepeerd, en je kunt standaarden instellen voor nieuwe apparaten van elke soort.
+Gladdere randen op de kaart.
+Een kaart die je met een klik opende sluit als de taakbalk zich verbergt.
+@v2.7
+De videokaart toont het videogeheugen: gebruikt, vrij en totaal.
+Logitech G522, PRO X 2 en A20 X konden een verkeerd niveau tonen terwijl G HUB draaide.
+@v2.6
+Netwerksnelheid neemt minder ruimte in: uploaden boven downloaden.
+De netwerkkaart toont het verkeer van de laatste vijf minuten, en het menu opent een snelheidstest in de browser.
+Een slapend of losgekoppeld apparaat kan gedimd blijven staan met zijn laatste niveau, 1 uur tot 7 dagen.
+Alleen het apparaat onder de aanwijzer licht op.
+De JSON-uitvoer voor scripts zegt wanneer elk niveau is gemeten.
+Het widget verscheen soms niet na het aanmelden bij Windows.
+De geschiedenis overleeft een vergrendeld bestand bij het starten, een opgeslagen monitor wordt gevolgd als die de hoofdmonitor wordt, en meerdere fouten in de installatie zijn verholpen.
+@v2.5
+Netwerksnelheid op één regel met vaste breedte, zodat het widget niet springt, en een lijn per richting op de kaart.
+De grafieken zijn vloeiende lijnen in plaats van treden.
+De DPI van Logitech-muizen op de kaart.
+De processortemperatuur verdween na een herstart.
+De temperatuur van de videokaart werkt op AMD-kaarten.
+Op een volle taakbalk kijkt het widget eerst of de ringen passen, en de melding over te weinig ruimte komt maar één keer.
+Onderdelen in het menu van het widget kies je alleen met de linkerknop.
+De knoppen in het dashboard staan recht en passen bij hun namen.
+Twee gelijke Xbox-controllers verschijnen als twee.
+De geschiedenis blijft als de klok wordt teruggezet, en de installatie controleert zijn eigen versie.
+@v2.4
+Processortemperatuur op desktop-pc’s. Daarvoor is een ondertekend stuurprogramma en één keer je toestemming nodig; beide kun je weer verwijderen.
+Je kiest of een temperatuur naast de ring staat en vanaf welke waarde die rood wordt.
+Netwerksnelheid in het widget, standaard uit.
+Labels voor apparaten van dezelfde soort, om twee muizen uit elkaar te houden.
+Een geluid bij 20% en 10%, ook uit je eigen bestand.
+Een batterijbalk, en een schakelaar en grootte voor het percentage.
+Het lezen kan pauzeren zolang een spel op volledig scherm staat.
+Veel minder geheugen en processortijd, omdat de temperatuur van de videokaart nu van Windows zelf komt.
+Elke indeling voor oordopjes ziet er in de ringstijl uit zoals ze heet, en temperatuurringen bedekken hun labels niet meer.
+Verwijderen laat geen consolevenster meer open.
+@v2.3.1
+In de ringstijl krijgt een temperatuur een eigen ring naast die van de belasting.
+De processortemperatuur stond op sommige pc’s altijd op 17 °C. Een sensor die nooit verandert wordt niet meer gebruikt.
+@v2.3
+Razer-muizen: de DPI-stappen op de kaart. Klik om te wisselen, rechtsklik om de waarde te wijzigen.
+Temperaturen van de processor en NVIDIA-videokaarten, in °C of °F.
+Bengaals, en dat maakt 22 talen.
+Losgekoppelde apparaten zijn gemarkeerd in het dashboard.
+Ringstijl: je eigen pictogram staat niet meer op een gekleurd vierkant.
+Het diagnoserapport wordt ook geschreven als een apparaat niet antwoordt.
+Toetsenborden van AULA en MCHOSE kunnen slapen als niemand de pc gebruikt.
+Windows 10: het widget staat links van ‘Nieuws en interesses’ in plaats van eroverheen.
+Niveaus van Telefoonkoppeling en het verwijderen, negeren en samenvoegen van apparaten werken betrouwbaarder.
+@v2.2
+Koptelefoons die via BlueCaster zijn verbonden.
+De kaart toont hoe oud een meting is.
+JSON-uitvoer van alle apparaten voor scripts en andere programma’s.
+Op andere monitoren blijven de widgets met rust zolang de taakbalk verborgen is.
+Langere vertalingen passen in de apparaatinformatie.
+Het venster van het diagnosehulpmiddel opent vooraan in plaats van erachter.
+Minder dan 1 MB geheugen in Taakbeheer, omdat BatteryHub teruggeeft wat het niet nodig heeft.
+De belasting van de videokaart komt van Windows zelf, wat geheugen en processortijd scheelt.
+Bluetooth-koptelefoons die BatteryHub zelf leest worden elke 5 minuten gevraagd in plaats van elke minuut.
+Een Razer Barracuda X (2022) die niet antwoordt wordt minder vaak gevraagd, dus het kan tot 5 minuten duren voor hij verschijnt.
+@v2.1.1
+Een optie om het niveau van PlayStation-controllers via Bluetooth te tonen. Sommige spellen negeren de controller dan tot je hem uit- en aanzet.
+Een waarschuwing voordat apparaten van verschillende soort worden samengevoegd.
+Het rechtsklikmenu was leeg als je het opende via een pictogram naast de klok.
+PlayStation-controllers via Bluetooth vallen niet meer uit in sommige spellen.
+Een verborgen taakbalk kan weer tevoorschijn komen aan de rand waar het widget staat.
+Samengevoegde verbindingen scheiden geeft hun eerdere instellingen en geschiedenis terug.
+PlayStation-controllers via Bluetooth tonen ?, tenzij die optie, Steam of een spel ze heeft omgezet.
+@v2.1
+Het batterijniveau van je telefoon via Telefoonkoppeling van Microsoft.
+Indelingen voor oordopjes: links en rechts apart, met balken, op twee regels of één percentage.
+Niveaus in groen, geel of rood.
+Een grijze kaart, als je dat liever hebt.
+Tot 8 plekken in het gebied naast de klok.
+De installatie en de rest van de menu’s zijn vertaald in alle 22 talen.
+De taakbalk wordt veel minder vaak bekeken, animaties kosten veel minder en het geheugen ligt rond 1 tot 1,5 MB.
+Met weinig ruimte kon het widget eindeloos tussen twee stijlen wisselen en een hele processorkern gebruiken.
+Het widget staat links van het weer en van widgets van andere programma’s in plaats van zich te verbergen.
+Pictogrammen naast de klok vervangen het widget pas na ongeveer 15 seconden zonder ruimte.
+Het widget met processor, videokaart en geheugen verdwijnt en keert terug met de taakbalk.
+Gescheiden verbindingen kunnen weer worden samengevoegd.
+De geschiedenis blijft kloppen als de klok wordt teruggezet of twee opslagen elkaar kruisen.
+Veiliger downloaden van updates.
+Valse metingen van 100% bij controllers worden genegeerd.
+@v2.0
+Processor, videokaart en geheugen op de taakbalk, met een kaart van de laatste vijf minuten.
+Batterijwaarschuwingen per apparaat: je eigen niveau, en trillen bij controllers.
+Een apparaat kan op de taakbalk blijven als het wordt losgekoppeld.
+Elke monitor kan een eigen widget hebben, met eigen stijl en apparaten.
+Niveaus schuiven, ringen groeien en krimpen, en stijlen wisselen met een animatie.
+Pictogrammen voor de rest van het rechtsklikmenu.
+Het widget kan in het gebied naast de klok staan.
+Het venster om ondersteuning voor een apparaat te vragen is vertaald.
+Zonder ruimte gaat het widget eerst over op ringen, en pas op pictogrammen naast de klok als ook die niet passen.
+Het widget blijft op een tweede monitor niet meer onzichtbaar tot de muis eroverheen gaat.
+Pictogrammen van andere programma’s geven geen valse ‘geen ruimte’ meer.
+StartAllBack: het buitenste apparaat wordt niet meer afgesneden.
+Compacte indeling: de niveaus staan op één lijn.
+De kaart volgt de kleur van de taakbalk.
+Een verbinding die uit is kan met een andere worden samengevoegd.
+@v1.9.2
+Ringstijl: een onbekend niveau toont ‘?’ in plaats van op 0% te lijken.
+Een kaart die je met een klik vastzette blijft bij zijn apparaat.
+Samengevoegde verbindingen worden niet meer vergeten, en een die uit is vervangt niet meer de getoonde.
+Je eigen pictogrammen gloeien in de vorm van de afbeelding, en een bestand dat niet laadde kun je opnieuw kiezen.
+‘Apparaat verwijderen’ verdwijnt niet meer in een smal venster.
+@v1.9.1
+Roemeens, vanzelf gekozen op een Roemeense Windows.
+BatteryHub biedt één keer aan om twee verbindingen met dezelfde naam samen te voegen.
+Bij het scheiden blijf je bij het apparaat dat de metingen houdt, en de lijst wordt meteen vernieuwd.
+Kaart bij klik: erover bewegen werkt weer, en je kiest hoe de kaart sluit.
+Geen valse ‘niet genoeg ruimte’ meer met twee monitoren of als Windows zijn microfoon-, locatie- of camerapictogram toont.
+@v1.9
+Het widget wordt voor elke monitor in de juiste grootte en richting getekend.
+Elke taakbalk kan een eigen plek, hoogte en volgorde van apparaten hebben.
+Het widget kan vóór de pictogrammen staan, of waar je het met de muis heen sleept.
+Ringstijl, een oplaadanimatie, een gloeiend pictogram en vaste posities.
+Je eigen pictogram voor elk apparaat, uit een afbeeldingsbestand.
+Kleine pictogrammen tonen hoe een apparaat is verbonden: wifi, Bluetooth of USB.
+In de ringstijl neemt een groene bliksem tijdens het laden zijn plek in de ring in.
+De kaart kan met een klik openen.
+Twee verbindingen van één apparaat kunnen worden samengevoegd, met één geschiedenis en één niveau.
+De lijst met niet-ondersteunde apparaten zegt waarom ze niet te lezen zijn.
+Telefoons: ‘laadt op’ stopt als het niveau 10 minuten gelijk blijft.
+Verzoeken voor apparaten gaan nu naar het forum op Discord.
+Een Logitech G435 die niet antwoordt wordt 15 minuten met rust gelaten, zodat hij kan slapen.
+Het widget blijft zichtbaar op een tweede taakbalk met StartAllBack, en korte wijzigingen naast de klok verplaatsen het niet meer.
+Het widget verdwijnt niet meer terwijl zijn menu open is.
+@v1.8
+BatteryHub is gratis en blijft gratis. Heb je ervoor betaald, vraag je geld dan terug aan de verkoper.
+Bij erover bewegen kies je de kaart, een korte tip of niets; de grafiek en de resterende tijd kunnen uit.
+‘Alleen batterij’ toont enkel het niveau en slaat niets op voor dat apparaat.
+Apparaten die niet zijn verbonden kun je in het dashboard verwijderen.
+Telefoons via Bluetooth, als experiment. Getest op een iPhone 16.
+Bij telefoons die het niet melden kan een stijgend niveau als opladen tellen.
+Het widget kan links, naast de pictogrammen of rechts staan.
+Op een volle taakbalk verbergt het widget zich, of gaan de niveaus naar pictogrammen naast de klok tot er ruimte is.
+Compacte indeling: pictogrammen boven de percentages.
+Werkt met Stardock Start11.
+Het pictogram naast de klok kan zich verbergen als er niets is verbonden.
+Een korter rechtsklikmenu, met updates, oudere versies en links onder Help.
+Het widget verdwijnt niet meer tot een minuut nadat het breder wordt.
+Updates komen alleen van BatteryHubs eigen pagina op GitHub.
+@v1.7.6
+Een slapend toetsenbord of slapende muis op een Logi Bolt-ontvanger blijft in de lijst.
+Een kleur voor het pictogram van elk apparaat: die van de taakbalk, het merk of je eigen.
+Beide oordopjes in het rechtsklikmenu, elk apart rood.
+Het rechtsklikmenu blijft ook met StartAllBack open op een verborgen taakbalk.
+@v1.7.5
+Getallen worden geschreven zoals in je taal.
+Het menu hoort bij het widget waarop je klikte, dus het blijft open op verborgen taakbalken.
+De resterende tijd is na het laden niet meer veel te lang.
+@v1.7.4
+Het widget verdwijnt niet meer op een andere monitor achter een randloos venster zoals Wallpaper Engine.
+@v1.7.3
+Het dashboard staat boven in het menu en toont elk apparaat met een geschiedenis, ook als het niet is verbonden.
+De niveaus van beide oordopjes op de taakbalk en de kaart, en van het doosje bij AirPods.
+Het widget werkt op verticale en verborgen taakbalken en op die van andere monitoren.
+De kaart wordt rood bij een laag niveau, en wisselen tussen apparaten gaat vloeiender.
+@v1.7.2
+Namen van ontvangers en de kant van een scherm zijn vertaald.
+@v1.7.1
+Apparaten springen op en van de taakbalk, en de andere maken plaats.
+Beter Portugees voor Brazilië.
+@v1.7
+21 talen, gekozen op basis van de taal van Windows.
+Sleep apparaten op de taakbalk in de volgorde die je wilt.
+Verberg een apparaat op de taakbalk.
+Oordopjes hebben een eigen pictogram, en elk heeft zijn eigen grafiek op de kaart.
+Een nieuw uiterlijk voor het dashboard, en een voorspelling per uur in de grafiek van de kaart.
+Apparaten die 7 dagen niet zijn gezien worden vergeten, en tijden volgen je tijdzone.
+@v1.6.1
+Elke 1 of 5 minuten vernieuwen werkt weer.
+@v1.6
+Een nieuwe installatie: installeer, werk bij, ga terug naar een oudere versie of verwijder, en houd je instellingen en geschiedenis.
+Een dashboard per apparaat: een grafiek van 7 dagen, laadbeurten, batterijduur en resterende tijd.
+De geschiedenis blijft 7 dagen bewaard, ook na een herstart.
+Geef een apparaat een eigen naam en krijg een melding bij 5%.
+Werkt met een taakbalk links of rechts.
+De kaart kost ongeveer een tiende van de processortijd.
+Een update wordt alleen geïnstalleerd als de controlesom klopt.
+@v1.5
+Logitech-ontvangers werken zonder G HUB.
+Op andere monitoren staat het widget pal naast de klok.
+Niveaus kunnen pictogrammen naast de klok zijn.
+Een kaart als je erover beweegt, met het niveau en een grafiek van de laatste 24 uur.
+Het widget maakt plaats voor widgets van andere programma’s op de taakbalk.
+Er kan maar één exemplaar draaien, en het heeft nog minder geheugen nodig.
+@v1.4.1
+Gebouwd met de nieuwste hulpmiddelen. Aan de werking verandert niets.
+@v1.4
+Updates kunnen stil op de achtergrond worden geïnstalleerd.
+@v1.3.3
+Een diagnosehulpmiddel dat vastlegt wat een apparaat verstuurt, voor apparaatverzoeken.
+@v1.3.1
+Verzoeken voor een apparaat noemen de juiste versie.
+@v1.3
+Een nieuw zwart-wit pictogram.
+Het widget schuift in kleinere stappen langs de taakbalk, en ook omhoog of omlaag.
+BatteryHub staat in Windows bij de geïnstalleerde apps en is daar te verwijderen.
+Het start op een schone Windows, zonder iets anders te installeren.
+De automatische updatecontrole komt 2 seconden na het starten in plaats van 20.
+@v1.2.2
+Na een update zegt BatteryHub één keer welke versie je had en welke je nu hebt.
+Het widget flitst niet meer op de hoofdtaakbalk als het op een andere monitor hoort.
+@v1.2.1
+Kies op welke monitor het widget staat.
+Het widget kan verder van de klok staan, om ruimte te laten voor andere.
+Een achtergrond achter de tekst, voor doorzichtige taakbalken.
+@v1.2
+Vraag vanuit het menu om ondersteuning voor een apparaat. Jij verstuurt het verzoek zelf; de app verstuurt niets.
+Starten met Windows zet je aan en uit in het menu.
+BatteryHub kan bij het starten naar updates zoeken.
+Een kortere tip.
+@v1.1
+Zoek naar updates vanuit het menu. De download wordt gecontroleerd voor de installatie.
+Ongeveer 0,2 MB geheugen in rust, in plaats van 1,1 MB.
+De installatie bedankt je en sluit zichzelf na 5 seconden.
+@v1.0.1.1
+Na een herstart van Verkenner konden er twee widgets over elkaar staan.
+Er flitsen geen pictogrammen meer naast de klok terwijl de taakbalk nog start.
+De installatie begrijpt versienummers met vier delen.
+@v1.0.1
+Als het widget niet geplaatst kan worden, toont BatteryHub naast de klok een pictogram per apparaat.
+Automatische tests controleren het lezen van apparaten bij elke wijziging.
+Als je een ontvanger of kabel loshaalt, verdwijnt het apparaat meteen.
+Bluetooth-apparaten verschijnen en verdwijnen zodra ze verbinden en loskoppelen.
+Een wisseling van apparaten tijdens het lezen gaat niet meer verloren.
+Headsets en muizen achter een ontvanger verschijnen ongeveer 10 seconden na het aanzetten.
+AirPods worden alleen getoond zolang ze met deze pc zijn verbonden.
+Het widget wordt goed getekend na volledig scherm, een ander thema en een herstart van Verkenner.
+@v1.0
+De eerste versie.
+Een pictogram en percentage op de taakbalk voor elk apparaat, en naam en laadstatus als je erover beweegt.
+Een rechtsklikmenu met een waarschuwingsniveau per apparaat en hoe vaak er wordt vernieuwd.
+Een groene bliksem tijdens het laden, een blauwe bij 100% en rode cijfers bij een laag niveau.
+Snelkoppelingen, en starten met Windows als je dat wilt.
+Veel lichter dan het oorspronkelijke programma waarop het is gebaseerd.
+Het menu en de tip volgen de lichte of donkere taakbalk.

@@ -1,0 +1,322 @@
+mice = Mouse
+kbd = Keyboard
+head = Headset dan speaker
+pads = Kontroler
+more = dan lainnya
+untried = Banyak di antaranya belum dicoba langsung pada perangkatnya.
+unc = belum dikonfirmasi
+flevel = Level baterai diperbaiki
+fcharge = Pengisian daya ditampilkan dengan benar
+flink = Deteksi dan koneksi diperbaiki
+@v3.1
+Perbaikan untuk hal yang kamu laporkan setelah 3.0, perangkat baru, dan hal yang kamu minta. Terima kasih atas semua laporannya!
+Add-on dapat mendukung perangkat: BatteryHub menampilkannya seperti miliknya sendiri, dengan kartu, riwayat, dan peringatan.
+Ping, add-on resmi baru: ping hingga delapan server di bilah tugas.
+Beban dan suhu disk di add-on Components, untuk setiap disk yang kamu pilih.
+Beban dan suhu bisa berada dalam satu widget, misalnya 6% 44 °C.
+Nilai baru setiap 2, 5, 10, atau 30 detik, agar bilah tugas lebih tenang.
+Ikon suhu menunjukkan apakah itu prosesor, kartu grafis, atau disk; ikon yang sama mendapat nomor.
+Nilai add-on juga bisa berupa batang, atau ikon tanpa angka.
+Widget hanya selebar isinya, serta membesar dan mengecil dengan halus.
+Cincin add-on bergerak dan berganti warna dengan halus.
+“Jangan baca perangkat ini” membiarkan sebuah perangkat, misalnya keyboard yang selalu terbangun.
+Kamu bisa memilih folder pemasangan.
+Garis putus-putus di grafik pada bagian yang tidak diukur.
+Sampul lebih tajam, juga di kartu besar add-on Musik.
+Setiap disk dan setiap widget add-on lain punya baris sendiri di “Bilah tugas saya”.
+Hasil pemeriksaan pembaruan add-on langsung terlihat di daftar, dan versi lama punya halaman sendiri.
+Pengaturan add-on bisa berisi daftar yang dapat ditambah dan dikurangi.
+Contoh add-on jadi untuk mouse, sebagai awal untuk membuat milikmu.
+Lebih sedikit pekerjaan tiap detik: hanya widget yang berubah yang digambar ulang.
+Pembaru sudah mengenal nama berkas pemasangan di masa depan.
+Lebih dari 400 penerima dan kabel yang dikenal dari proyek terbuka lain. Daftar lengkapnya ada di DEVICES.md.
+Dasbor langsung menampilkan perangkatmu; sebelumnya bisa kosong hingga sepuluh detik.
+Widget tidak lagi bergeser ke samping atau menumpuk pada bilah tugas yang tersembunyi otomatis.
+Windows 10: widget bisa berada di kiri lagi, di samping Start dan pencarian.
+Beban beberapa kartu NVIDIA terlalu rendah, dan beban prosesor kini cocok dengan Pengelola Tugas.
+Windows di ARM: pemasang dan program tidak lagi memerlukan Visual C++ Runtime.
+Perangkat yang tidak mendapat tempat di bilah tugas muncul sebagai ikon di samping jam, bukan menghilang.
+Pengaturan add-on dengan beberapa nilai membuka daftar.
+Perangkat yang dihapus tidak meninggalkan celah, dan widget hilang sepenuhnya sebelum yang lain bergeser.
+Add-on tidak resmi yang diubah langsung berfungsi, tanpa memulai ulang BatteryHub.
+Menyembunyikan tanda % tidak lagi meninggalkan celah.
+ATK X1 Ultimate 2.0: DPI tampil lima kali lebih tinggi.
+Menu klik kanan lebih pendek: perangkat, widget, add-on, dan penyegaran terbuka ke samping.
+Situsnya kini batteryhub.dev, dengan tombol di pengaturan.
+Animasi selalu aktif; sakelarnya sudah dihapus.
+@v3.0
+Pembaruan terbesar sejauh ini: jendela baru untuk semuanya, widget di mana pun kamu mau, add-on, serta pengaturan mouse dan keyboard.
+Jendela baru dengan semua perangkat, riwayat dan statistiknya, pengaturan, tur singkat, dan 28 tema warna.
+Riwayat baterai 30 hari, bukan 7.
+Setiap perangkat adalah widget sendiri: seret di bilah tugas atau ke desktop, gabungkan beberapa, kunci, atau sembunyikan saat layar penuh.
+Add-on, masing-masing dipasang, diperbarui, dan dihapus sendiri-sendiri.
+Add-on Components: prosesor, kartu grafis, memori, suhu, dan kecepatan jaringan di bilah tugas.
+Add-on Musik: yang sedang diputar, dengan tombol, empat tampilan, layar penuh, dan lirik jika kamu mau.
+Add-on Mikrofon: satu klik untuk membisukan dan menyalakannya lagi.
+Kamu bisa menulis add-on sendiri dalam bahasa apa pun. Yang tidak resmi tidak diperiksa BatteryHub, jadi pakai hanya yang kamu percaya.
+Pengaturan mouse: DPI, polling rate, jarak angkat, tidur, dan lainnya, sejauh diizinkan mouse. Sebagian besar model belum dicoba langsung.
+Tombol dan lampu untuk keyboard PMO Wave 75 dan MCHOSE G75 PRO V2.
+Peredam bising, suara sekitar, atau mati untuk headphone Sony.
+Tes untuk mouse, keyboard, dan gamepad.
+Pengingat mengisi daya di malam hari yang menunggu game atau film selesai, pemberitahuan saat penuh, dan peringatan lagi di 10% dan 5%.
+Jeda sebelum kartu terbuka saat kursor diarahkan.
+Kontroler Bluetooth yang menganggur bisa diputus setelah 10 hingga 60 menit.
+Mencoba membaca perangkat tak dikenal: eksperimen, nonaktif secara bawaan.
+Kirim masukan dari menu Bantuan.
+Pemasang untuk Windows di ARM, belum dites di komputer semacam itu.
+Rilis pertama yang ditandatangani. Sertifikatnya baru, jadi SmartScreen mungkin masih bertanya.
+3.0 bisa lebih banyak dan memakai lebih banyak memori: sekitar 1,5 MB tanpa add-on dan sekitar 4 MB dengan ketiganya.
+Headset bisa membuat PC tetap terjaga.
+Mulai otomatis menjelaskan mengapa tidak bekerja bila BatteryHub harus berjalan sebagai administrator.
+Bahasa Jepang lebih baik, plus perbaikan macet saat mulai dan tersangkut saat membaca.
+Widget tidak lagi bergetar di bilah tugas Windows 10 ketika ikon di samping jam berkedip.
+Level dari Tautan Telepon terbaca di semua bahasa Windows.
+@v2.9
+Gambar sendiri di belakang kartu setiap perangkat.
+Setelah pemasangan baru, BatteryHub bertanya sekali apakah pembaruan boleh dipasang diam-diam.
+Menu widget terbuka di atas game layar penuh.
+Widget bisa hilang sampai Explorer dimulai ulang.
+Menampilkan widget di satu monitor saja berfungsi saat dua monitor berbagi satu kartu.
+Pembaruan berfungsi saat GitHub membatasi jumlah permintaan.
+Kecepatan jaringan mengikuti warna ikon.
+Setelan bawaan yang disimpan untuk perangkat baru bisa dihapus lagi.
+@v2.8
+Opsi tampilan perangkat dikelompokkan, dan kamu bisa mengatur bawaan untuk perangkat baru dari tiap jenis.
+Tepi kartu lebih halus.
+Kartu yang dibuka dengan klik menutup saat bilah tugas bersembunyi.
+@v2.7
+Kartu untuk kartu grafis menampilkan memori video: terpakai, bebas, dan total.
+Logitech G522, PRO X 2, dan A20 X bisa menampilkan level yang salah saat G HUB berjalan.
+@v2.6
+Kecepatan jaringan memakan lebih sedikit tempat: unggah di atas unduh.
+Kartu jaringan menampilkan lalu lintas lima menit terakhir, dan menunya membuka tes kecepatan di peramban.
+Perangkat yang tidur atau terputus bisa tetap ada, redup, dengan level terakhir selama 1 jam hingga 7 hari.
+Hanya perangkat di bawah penunjuk yang disorot.
+Keluaran JSON untuk skrip menyebut kapan setiap level diukur.
+Kadang widget tidak muncul setelah masuk ke Windows.
+Riwayat baterai bertahan saat berkas terkunci ketika mulai, monitor tersimpan tetap diikuti saat menjadi utama, dan beberapa kesalahan pemasang diperbaiki.
+@v2.5
+Kecepatan jaringan dalam satu baris selebar tetap agar widget tidak melompat, dan satu kurva untuk tiap arah di kartu.
+Grafik berupa kurva halus, bukan anak tangga.
+DPI mouse Logitech di kartu.
+Suhu prosesor hilang setelah komputer dimulai ulang.
+Suhu kartu grafis berfungsi di kartu AMD.
+Pada bilah tugas penuh, widget lebih dulu memeriksa apakah cincin muat, dan pemberitahuan kehabisan tempat hanya datang sekali.
+Item di menu widget hanya dipilih dengan tombol kiri.
+Tombol di dasbor sejajar dan namanya muat.
+Dua kontroler Xbox yang sama tampil sebagai dua.
+Riwayat tetap ada saat jam dimundurkan, dan pemasang memeriksa versinya sendiri.
+@v2.4
+Suhu prosesor di PC desktop. Perlu driver bertanda tangan dan izinmu sekali; keduanya bisa dihapus.
+Kamu memilih apakah suhu tampil di samping cincinnya dan mulai angka berapa menjadi merah.
+Kecepatan jaringan di widget, nonaktif secara bawaan.
+Label untuk perangkat sejenis, agar dua mouse bisa dibedakan.
+Suara di 20% dan 10%, juga dari berkasmu sendiri.
+Batang baterai, serta sakelar dan ukuran untuk persen.
+Pembacaan bisa dijeda selama game layar penuh.
+Jauh lebih sedikit memori dan prosesor, karena suhu kartu grafis kini langsung dari Windows.
+Setiap tata letak earbud terlihat seperti namanya pada gaya cincin, dan cincin suhu tidak lagi menutupi labelnya.
+Menghapus program tidak lagi meninggalkan jendela konsol terbuka.
+@v2.3.1
+Pada gaya cincin, suhu punya cincin sendiri di samping cincin beban.
+Suhu prosesor selalu 17 °C di beberapa PC. Sensor yang tidak pernah berubah tidak dipakai lagi.
+@v2.3
+Mouse Razer: tingkat DPI di kartu. Klik untuk berganti, klik kanan untuk mengubah nilainya.
+Suhu prosesor dan kartu grafis NVIDIA, dalam °C atau °F.
+Bahasa Bengali, jadi 22 bahasa.
+Perangkat yang terputus ditandai di dasbor.
+Gaya cincin: ikonmu sendiri tidak lagi berada di atas kotak berwarna.
+Laporan diagnostik tetap ditulis saat perangkat tidak menjawab.
+Keyboard AULA dan MCHOSE bisa tidur selama tidak ada yang memakai PC.
+Windows 10: widget berada di kiri “Berita dan minat”, bukan di atasnya.
+Level dari Tautan Telepon serta menghapus, mengabaikan, dan menggabungkan perangkat bekerja lebih andal.
+@v2.2
+Headphone yang terhubung lewat BlueCaster.
+Kartu menunjukkan seberapa lama sebuah nilai.
+Keluaran JSON semua perangkat untuk skrip dan program lain.
+Di monitor lain, widget tidak disentuh selama bilah tugas tersembunyi.
+Terjemahan yang panjang muat di info perangkat.
+Jendela alat diagnostik terbuka di depan, bukan di belakang.
+Kurang dari 1 MB memori di Pengelola Tugas, karena BatteryHub mengembalikan yang tidak diperlukan.
+Beban kartu grafis langsung dari Windows, menghemat memori dan prosesor.
+Headphone Bluetooth yang dibaca BatteryHub sendiri ditanya setiap 5 menit, bukan setiap menit.
+Razer Barracuda X (2022) yang tidak menjawab ditanya lebih jarang, jadi bisa butuh hingga 5 menit untuk muncul.
+@v2.1.1
+Opsi untuk menampilkan level kontroler PlayStation lewat Bluetooth. Beberapa game lalu mengabaikan kontroler sampai dimatikan dan dinyalakan lagi.
+Peringatan sebelum menggabungkan perangkat berbeda jenis.
+Menu klik kanan kosong bila dibuka dari ikon di samping jam.
+Kontroler PlayStation lewat Bluetooth tidak lagi berhenti bekerja di beberapa game.
+Bilah tugas tersembunyi bisa keluar lagi di tepi tempat widget berada.
+Memisahkan koneksi yang digabung mengembalikan pengaturan dan riwayat sebelumnya.
+Kontroler PlayStation lewat Bluetooth menampilkan ?, kecuali opsi itu, Steam, atau game telah mengalihkannya.
+@v2.1
+Level baterai ponselmu dari Tautan Telepon Microsoft.
+Tata letak earbud: kiri dan kanan terpisah, dengan batang, dua baris, atau satu persen.
+Level berwarna hijau, kuning, atau merah.
+Kartu abu-abu, jika kamu mau.
+Hingga 8 tempat di area samping jam.
+Pemasang dan sisa menu diterjemahkan ke semua 22 bahasa.
+Bilah tugas diperiksa jauh lebih jarang, animasi jauh lebih ringan, dan memori sekitar 1 hingga 1,5 MB.
+Saat tempat sempit, widget bisa terus berganti antara dua gaya dan memakai satu inti prosesor penuh.
+Widget berada di kiri cuaca dan widget program lain, bukan bersembunyi.
+Ikon di samping jam menggantikan widget hanya setelah sekitar 15 detik tanpa tempat.
+Widget prosesor, kartu grafis, dan memori bersembunyi dan kembali bersama bilah tugas.
+Koneksi yang dipisah bisa digabung lagi.
+Riwayat baterai tetap benar saat jam dimundurkan atau dua penyimpanan bertemu.
+Unduhan pembaruan lebih aman.
+Nilai 100% palsu dari kontroler diabaikan.
+@v2.0
+Prosesor, kartu grafis, dan memori di bilah tugas, dengan kartu lima menit terakhir.
+Peringatan baterai untuk tiap perangkat: level pilihanmu, dan getaran pada kontroler.
+Perangkat bisa tetap di bilah tugas saat terputus.
+Setiap monitor bisa punya widget sendiri, dengan gaya dan perangkatnya sendiri.
+Level bergeser, cincin membesar dan mengecil, dan gaya berganti dengan animasi.
+Ikon untuk sisa menu klik kanan.
+Widget bisa berada di area samping jam.
+Jendela permintaan dukungan perangkat sudah diterjemahkan.
+Tanpa tempat, widget lebih dulu beralih ke cincin, lalu ke ikon di samping jam hanya bila cincin juga tidak muat.
+Widget tidak lagi tak terlihat di monitor kedua sampai mouse melewatinya.
+Ikon program lain tidak lagi menyebabkan “tidak ada tempat” yang keliru.
+StartAllBack: perangkat paling ujung tidak lagi terpotong.
+Tata letak ringkas: level berada pada satu garis.
+Kartu mengikuti warna bilah tugas.
+Koneksi yang dimatikan bisa digabung dengan yang lain.
+@v1.9.2
+Gaya cincin: level yang tidak diketahui menampilkan “?”, bukan tampak seperti 0%.
+Kartu yang disematkan dengan klik tetap pada perangkatnya.
+Koneksi yang digabung tidak lagi terlupakan, dan yang dimatikan tidak lagi menggantikan yang ditampilkan.
+Ikon sendiri bersinar sesuai bentuk gambar, dan berkas yang gagal dimuat bisa dipilih lagi.
+“Hapus perangkat” tidak lagi hilang di jendela sempit.
+@v1.9.1
+Bahasa Rumania, terpilih sendiri di Windows berbahasa Rumania.
+BatteryHub sekali menawarkan untuk menggabungkan dua koneksi bernama sama.
+Saat memisahkan, kamu tetap di perangkat yang menyimpan nilainya, dan daftar langsung disegarkan.
+Kartu saat diklik: mengarahkan kursor berfungsi lagi, dan kamu memilih cara kartu menutup.
+Tidak ada lagi “tempat kurang” yang keliru dengan dua monitor atau saat Windows menampilkan ikon mikrofon, lokasi, atau kamera.
+@v1.9
+Widget digambar untuk tiap monitor dengan ukuran dan arah yang tepat.
+Setiap bilah tugas bisa punya tempat, tinggi, dan urutan perangkat sendiri.
+Widget bisa berada di depan ikon, atau di mana pun kamu memindahkannya dengan mouse.
+Gaya cincin, animasi pengisian, ikon bersinar, dan posisi terkunci.
+Ikon sendiri untuk setiap perangkat, dari berkas gambar.
+Ikon kecil menunjukkan cara perangkat terhubung: Wi-Fi, Bluetooth, atau USB.
+Pada gaya cincin, petir hijau menempati cincin saat mengisi daya.
+Kartu bisa dibuka dengan klik.
+Dua koneksi satu perangkat bisa digabung, dengan satu riwayat dan satu level.
+Daftar perangkat yang tidak didukung menjelaskan mengapa tidak bisa dibaca.
+Ponsel: “mengisi daya” berakhir saat level tetap sama selama 10 menit.
+Permintaan perangkat kini menuju forum di Discord.
+Logitech G435 yang tidak menjawab dibiarkan 15 menit, agar bisa tidur.
+Widget tetap terlihat di bilah tugas kedua dengan StartAllBack, dan perubahan singkat di samping jam tidak lagi menggesernya.
+Widget tidak lagi menghilang selama menunya terbuka.
+@v1.8
+BatteryHub gratis dan akan tetap gratis. Jika kamu membayarnya, minta uangmu kembali dari penjual.
+Saat kursor diarahkan, kamu memilih kartu, petunjuk singkat, atau tidak ada; grafik dan sisa waktu bisa dimatikan.
+“Hanya baterai” cuma menampilkan level dan tidak mencatat apa pun untuk perangkat itu.
+Perangkat yang tidak terhubung bisa dihapus di dasbor.
+Ponsel lewat Bluetooth, sebagai eksperimen. Dicoba di iPhone 16.
+Untuk ponsel yang tidak memberi tahu, level yang naik bisa dianggap mengisi daya.
+Widget bisa berada di kiri, di samping ikon, atau di kanan.
+Pada bilah tugas penuh, widget bersembunyi, atau level pindah ke ikon di samping jam sampai ada tempat.
+Tata letak ringkas: ikon di atas persen.
+Berfungsi dengan Stardock Start11.
+Ikon di samping jam bisa disembunyikan saat tidak ada yang terhubung.
+Menu klik kanan lebih pendek, dengan pembaruan, versi lama, dan tautan di Bantuan.
+Widget tidak lagi menghilang hingga satu menit setelah melebar.
+Pembaruan hanya datang dari halaman GitHub milik BatteryHub sendiri.
+@v1.7.6
+Keyboard atau mouse yang tidur pada penerima Logi Bolt tetap ada di daftar.
+Warna ikon tiap perangkat: warna bilah tugas, warna merek, atau milikmu.
+Kedua earbud ada di menu klik kanan, masing-masing memerah sendiri.
+Menu klik kanan tetap terbuka pada bilah tugas tersembunyi, juga dengan StartAllBack.
+@v1.7.5
+Angka ditulis seperti dalam bahasamu.
+Menu adalah milik widget yang kamu klik, jadi tetap terbuka pada bilah tugas tersembunyi.
+Sisa waktu tidak lagi terlalu lama setelah mengisi daya.
+@v1.7.4
+Widget tidak lagi hilang di monitor lain di balik jendela tanpa bingkai seperti Wallpaper Engine.
+@v1.7.3
+Dasbor berada di paling atas menu dan memuat setiap perangkat yang punya riwayat, juga yang tidak terhubung.
+Level kedua earbud di bilah tugas dan kartu, serta kotaknya untuk AirPods.
+Widget berfungsi pada bilah tugas vertikal, tersembunyi, dan di monitor lain.
+Kartu memerah saat level rendah, dan perpindahan antarperangkat lebih halus.
+@v1.7.2
+Nama penerima dan sisi layar sudah diterjemahkan.
+@v1.7.1
+Perangkat melompat masuk dan keluar bilah tugas, dan yang lain memberi tempat.
+Bahasa Portugis Brasil lebih baik.
+@v1.7
+21 bahasa, dipilih menurut bahasa Windows.
+Seret perangkat di bilah tugas ke urutan yang kamu mau.
+Sembunyikan perangkat dari bilah tugas.
+Earbud punya ikon sendiri, dan masing-masing punya grafik sendiri di kartu.
+Tampilan baru untuk dasbor, dan perkiraan tiap jam di grafik kartu.
+Perangkat yang tidak terlihat 7 hari dilupakan, dan waktu mengikuti zona waktumu.
+@v1.6.1
+Penyegaran setiap 1 atau 5 menit berfungsi lagi.
+@v1.6
+Pemasang baru: pasang, perbarui, kembali ke versi lama, atau hapus, dengan pengaturan dan riwayat tetap ada.
+Dasbor untuk tiap perangkat: grafik 7 hari, pengisian, daya tahan baterai, dan sisa waktu.
+Riwayat baterai disimpan 7 hari, juga setelah komputer dimulai ulang.
+Beri perangkat nama sendiri, dan dapatkan pemberitahuan di 5%.
+Berfungsi dengan bilah tugas di kiri atau kanan.
+Kartu memerlukan sekitar sepersepuluh waktu prosesor.
+Pembaruan hanya dipasang bila checksum-nya cocok.
+@v1.5
+Penerima Logitech berfungsi tanpa G HUB.
+Di monitor lain, widget berada tepat di samping jam.
+Level bisa berupa ikon di samping jam.
+Kartu saat kursor diarahkan, dengan level dan grafik 24 jam terakhir.
+Widget memberi tempat di bilah tugas untuk widget program lain.
+Hanya satu salinan yang bisa berjalan, dan perlu memori lebih sedikit lagi.
+@v1.4.1
+Dibuat dengan alat terbaru. Cara kerjanya tidak berubah.
+@v1.4
+Pembaruan bisa dipasang diam-diam di latar belakang.
+@v1.3.3
+Alat diagnostik yang mencatat apa yang dikirim perangkat, untuk permintaan perangkat.
+@v1.3.1
+Permintaan perangkat menyebut versi yang benar.
+@v1.3
+Ikon hitam putih baru.
+Widget bergerak di bilah tugas dengan langkah lebih halus, juga ke atas atau ke bawah.
+BatteryHub ada di daftar aplikasi terpasang Windows dan bisa dihapus dari sana.
+Berjalan di Windows yang bersih, tanpa memasang hal lain.
+Pemeriksaan pembaruan otomatis datang 2 detik setelah mulai, bukan 20.
+@v1.2.2
+Setelah pembaruan, BatteryHub memberi tahu sekali versi sebelumnya dan versimu sekarang.
+Widget tidak lagi berkedip di bilah tugas utama saat tempatnya di monitor lain.
+@v1.2.1
+Pilih monitor yang menampilkan widget.
+Widget bisa berada lebih jauh dari jam, agar ada tempat untuk yang lain.
+Latar di belakang teks, untuk bilah tugas transparan.
+@v1.2
+Minta dukungan untuk perangkat dari menu. Kamu sendiri yang mengirim permintaan; aplikasi tidak mengirim apa pun.
+Mulai bersama Windows bisa dinyalakan dan dimatikan di menu.
+BatteryHub bisa memeriksa pembaruan saat mulai.
+Petunjuk yang lebih pendek.
+@v1.1
+Periksa pembaruan dari menu. Berkas yang diunduh diperiksa sebelum dipasang.
+Sekitar 0,2 MB memori saat menganggur, bukan 1,1 MB.
+Pemasang berterima kasih dan menutup sendiri setelah 5 detik.
+@v1.0.1.1
+Setelah Explorer dimulai ulang, bisa ada dua widget yang bertumpuk.
+Ikon tidak lagi berkedip di samping jam saat bilah tugas sedang bersiap.
+Pemasang memahami nomor versi dengan empat bagian.
+@v1.0.1
+Bila widget tidak bisa ditempatkan, BatteryHub menampilkan ikon untuk tiap perangkat di samping jam.
+Tes otomatis memeriksa pembacaan perangkat pada setiap perubahan.
+Saat penerima atau kabel dicabut, perangkatnya langsung hilang.
+Perangkat Bluetooth muncul dan hilang begitu tersambung dan terputus.
+Perubahan perangkat selama pembacaan tidak lagi hilang.
+Headset dan mouse pada penerima muncul sekitar 10 detik setelah dinyalakan.
+AirPods hanya ditampilkan selama terhubung ke PC ini.
+Widget digambar dengan benar setelah layar penuh, pergantian tema, dan Explorer dimulai ulang.
+@v1.0
+Versi pertama.
+Ikon dan persen di bilah tugas untuk tiap perangkat, serta nama dan status pengisiannya saat kursor diarahkan.
+Menu klik kanan dengan level peringatan untuk tiap perangkat dan seberapa sering menyegarkan.
+Petir hijau saat mengisi daya, biru di 100%, dan angka merah saat level rendah.
+Pintasan, dan mulai bersama Windows jika kamu mau.
+Jauh lebih ringan daripada program asli yang menjadi dasarnya.
+Menu dan petunjuk mengikuti bilah tugas terang atau gelap.

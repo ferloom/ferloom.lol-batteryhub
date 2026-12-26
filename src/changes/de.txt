@@ -1,0 +1,322 @@
+mice = Mäuse
+kbd = Tastaturen
+head = Headsets und Lautsprecher
+pads = Controller
+more = und mehr
+untried = Viele davon wurden noch nicht am Gerät selbst ausprobiert.
+unc = noch nicht bestätigt
+flevel = Akkustand korrigiert
+fcharge = Laden wird richtig angezeigt
+flink = Erkennung und Verbindung behoben
+@v3.1
+Korrekturen für das, was ihr nach 3.0 gemeldet habt, neue Geräte und Wünsche von euch. Danke für alle Meldungen!
+Add-ons können Geräte unterstützen: BatteryHub zeigt sie wie eigene, mit Karte, Verlauf und Warnungen.
+Ping, ein neues offizielles Add-on: der Ping von bis zu acht Servern in der Taskleiste.
+Auslastung und Temperatur der Laufwerke im Add-on Components, für jedes gewählte Laufwerk.
+Auslastung und Temperatur passen in ein Widget, zum Beispiel 6% 44 °C.
+Neue Werte alle 2, 5, 10 oder 30 Sekunden, für eine ruhigere Taskleiste.
+Temperatursymbole zeigen, ob es Prozessor, Grafikkarte oder Laufwerk ist; gleiche Symbole bekommen eine Nummer.
+Werte von Add-ons gibt es auch als Balken oder als Symbol ohne Zahl.
+Widgets sind nur so breit wie ihr Inhalt und wachsen und schrumpfen fließend.
+Die Ringe der Add-ons bewegen sich fließend und wechseln fließend die Farbe.
+„Dieses Gerät nicht auslesen“ lässt ein Gerät in Ruhe, zum Beispiel eine Tastatur, die jedes Mal aufwacht.
+Der Installationsordner lässt sich wählen.
+Eine gestrichelte Linie in den Diagrammen, wo nichts gemessen wurde.
+Schärfere Cover auch auf den großen Karten des Musik-Add-ons.
+Jedes Laufwerk und jedes weitere Add-on-Widget hat eine eigene Zeile unter „Meine Taskleiste“.
+Das Ergebnis der Add-on-Updatesuche steht direkt in der Liste, und ältere Versionen haben eine eigene Seite.
+Die Einstellungen eines Add-ons können eine Liste enthalten, die man ergänzt und kürzt.
+Ein fertiges Beispiel-Add-on für eine Maus, als Anfang für ein eigenes.
+Weniger Arbeit pro Sekunde: Nur ein Widget, das sich geändert hat, wird neu gezeichnet.
+Der Updater kennt schon die künftigen Namen der Setup-Dateien.
+Über 400 Empfänger und Kabel, die aus anderen offenen Projekten bekannt sind. Die ganze Liste steht in DEVICES.md.
+Die Übersicht zeigt deine Geräte sofort; sie konnte bis zu zehn Sekunden leer bleiben.
+Widgets rutschen bei einer automatisch ausgeblendeten Taskleiste nicht mehr zur Seite oder übereinander.
+Windows 10: Ein Widget kann wieder links stehen, neben Start und Suche.
+Die Auslastung war bei manchen NVIDIA-Karten viel zu niedrig, und die des Prozessors stimmt jetzt mit dem Task-Manager überein.
+Windows auf ARM: Setup und Programm brauchen die Visual C++ Runtime nicht mehr.
+Ein Gerät ohne Platz in der Taskleiste erscheint als Symbol neben der Uhr, statt zu verschwinden.
+Add-on-Einstellungen mit mehreren Werten öffnen eine Liste.
+Ein entferntes Gerät hinterlässt keine Lücke, und ein Widget verschwindet ganz, bevor die anderen nachrücken.
+Ein geändertes inoffizielles Add-on wirkt sofort, ohne Neustart von BatteryHub.
+Ein ausgeblendetes %-Zeichen hinterlässt keine Lücke mehr.
+ATK X1 Ultimate 2.0: Die DPI wurden fünfmal zu hoch angezeigt.
+Ein kürzeres Rechtsklickmenü: Geräte, Widgets, Add-ons und Aktualisieren öffnen sich zur Seite.
+Die Website ist jetzt batteryhub.dev, mit einer Schaltfläche in den Einstellungen.
+Animationen sind immer an; ihr Schalter ist weg.
+@v3.0
+Das bisher größte Update: ein neues Fenster für alles, Widgets an jedem Ort, Add-ons und Einstellungen für Maus und Tastatur.
+Ein neues Fenster mit allen Geräten, Verlauf und Statistik, den Einstellungen, einer kurzen Tour und 28 Farbthemen.
+Akkuverlauf für 30 Tage statt 7.
+Jedes Gerät ist ein eigenes Widget: entlang der Taskleiste oder auf den Desktop ziehen, mehrere verbinden, sperren oder im Vollbild ausblenden.
+Add-ons, jedes für sich installiert, aktualisiert und entfernt.
+Add-on Components: Prozessor, Grafikkarte, Speicher, Temperaturen und Netzwerktempo in der Taskleiste.
+Musik-Add-on: was gerade läuft, mit Tasten, vier Designs, Vollbildansicht und auf Wunsch Liedtexten.
+Mikrofon-Add-on: Ein Klick schaltet es stumm und wieder ein.
+Du kannst ein eigenes Add-on in jeder Sprache schreiben. BatteryHub prüft inoffizielle nicht, also nutze nur solche, denen du vertraust.
+Mauseinstellungen: DPI, Abfragerate, Abhebehöhe, Ruhezustand und mehr, soweit deine Maus es kann. Die meisten Modelle wurden noch nicht am Gerät ausprobiert.
+Tastenbelegung und Beleuchtung für die Tastaturen PMO Wave 75 und MCHOSE G75 PRO V2.
+Geräuschunterdrückung, Umgebungsgeräusche oder aus für Sony-Kopfhörer.
+Tests für Maus, Tastatur und Gamepad.
+Eine abendliche Ladeerinnerung, die auf das Ende von Spiel oder Film wartet, ein Hinweis bei vollem Akku und erneute Warnungen bei 10% und 5%.
+Eine Verzögerung, bevor sich die Karte beim Darüberfahren öffnet.
+Unbenutzte Bluetooth-Controller können nach 10 bis 60 Minuten getrennt werden.
+Unbekannte Geräte auslesen: ein Versuch, standardmäßig aus.
+Rückmeldung über das Hilfemenü senden.
+Ein Setup für Windows auf ARM, noch nicht auf so einem PC getestet.
+Die erste signierte Version. Das Zertifikat ist neu, SmartScreen kann also noch fragen.
+3.0 kann mehr und braucht mehr Speicher: etwa 1,5 MB ohne Add-ons und etwa 4 MB mit allen dreien.
+Ein Headset konnte den PC wach halten.
+Der Autostart sagt, warum er nichts tut, wenn BatteryHub als Administrator laufen soll.
+Besseres Japanisch, dazu ein Absturz beim Start und ein Hänger beim Auslesen behoben.
+Das Widget zittert in der Taskleiste von Windows 10 nicht mehr, wenn ein Symbol neben der Uhr blinkt.
+Werte aus Smartphone-Link werden in jeder Windows-Sprache gelesen.
+@v2.9
+Ein eigenes Bild hinter der Karte jedes Geräts.
+Nach einer neuen Installation fragt BatteryHub einmal, ob Updates still installiert werden sollen.
+Das Menü des Widgets öffnet sich über einem Spiel im Vollbild.
+Das Widget konnte fehlen, bis der Explorer neu gestartet wurde.
+Das Widget nur auf einem Monitor zu zeigen klappt auch, wenn zwei Monitore an einer Karte hängen.
+Updates funktionieren auch, wenn GitHub die Zahl der Anfragen begrenzt.
+Das Netzwerktempo folgt der Symbolfarbe.
+Gespeicherte Vorgaben für neue Geräte lassen sich wieder entfernen.
+@v2.8
+Die Anzeigeoptionen eines Geräts sind gruppiert, und für neue Geräte jeder Art gibt es Vorgaben.
+Glattere Kanten auf der Karte.
+Eine angeklickte Karte schließt sich, wenn sich die Taskleiste ausblendet.
+@v2.7
+Die Karte der Grafikkarte zeigt den Videospeicher: benutzt, frei und gesamt.
+Logitech G522, PRO X 2 und A20 X konnten einen falschen Stand zeigen, solange G HUB lief.
+@v2.6
+Das Netzwerktempo braucht weniger Platz: Upload über Download.
+Die Netzwerkkarte zeigt den Verkehr der letzten fünf Minuten, und ihr Menü öffnet einen Tempotest im Browser.
+Ein schlafendes oder getrenntes Gerät kann mit seinem letzten Stand 1 Stunde bis 7 Tage abgedunkelt stehen bleiben.
+Nur das Gerät unter dem Mauszeiger wird hervorgehoben.
+Die JSON-Ausgabe für Skripte sagt, wann jeder Stand gemessen wurde.
+Das Widget erschien manchmal nach der Anmeldung bei Windows nicht.
+Der Akkuverlauf übersteht eine gesperrte Datei beim Start, ein gemerkter Monitor bleibt gewählt, wenn er zum Hauptmonitor wird, und mehrere Fehler im Setup sind behoben.
+@v2.5
+Netzwerktempo in einer Zeile mit fester Breite, damit das Widget nicht springt, und eine Kurve je Richtung auf der Karte.
+Die Diagramme sind glatte Kurven statt Stufen.
+Die DPI von Logitech-Mäusen auf der Karte.
+Die Prozessortemperatur verschwand nach einem Neustart.
+Die Temperatur der Grafikkarte klappt auch bei AMD.
+Bei voller Taskleiste prüft das Widget zuerst, ob seine Ringe passen, und der Hinweis auf fehlenden Platz kommt nur einmal.
+Einträge im Menü des Widgets wählt man nur mit der linken Taste.
+Die Schaltflächen in der Übersicht sind ausgerichtet und fassen ihre Namen.
+Zwei gleiche Xbox-Controller erscheinen als zwei.
+Der Verlauf bleibt erhalten, wenn die Uhr zurückgestellt wird, und das Setup prüft seine eigene Version.
+@v2.4
+Prozessortemperatur auf Desktop-PCs. Sie braucht einen signierten Treiber und einmal deine Erlaubnis; beides lässt sich wieder entfernen.
+Du wählst, ob eine Temperatur neben ihrem Ring steht und ab welchem Wert sie rot wird.
+Netzwerktempo im Widget, standardmäßig aus.
+Beschriftungen für Geräte gleicher Art, um zwei Mäuse zu unterscheiden.
+Ein Ton bei 20% und 10%, auch aus einer eigenen Datei.
+Ein Akkubalken sowie Schalter und Größe für die Prozentzahl.
+Das Auslesen kann pausieren, solange ein Spiel im Vollbild läuft.
+Viel weniger Speicher und Prozessorzeit, da die Temperatur der Grafikkarte jetzt von Windows selbst kommt.
+Jedes Layout für Ohrhörer sieht im Ringstil aus wie benannt, und Temperaturringe verdecken ihre Beschriftung nicht mehr.
+Die Deinstallation lässt kein Konsolenfenster mehr offen.
+@v2.3.1
+Im Ringstil bekommt eine Temperatur einen eigenen Ring neben dem der Auslastung.
+Die Prozessortemperatur zeigte auf manchen PCs ständig 17 °C. Ein Sensor, der sich nie ändert, wird nicht mehr benutzt.
+@v2.3
+Razer-Mäuse: die DPI-Stufen auf der Karte. Klick wechselt, Rechtsklick ändert den Wert.
+Temperaturen von Prozessor und NVIDIA-Grafikkarten, in °C oder °F.
+Bengalisch, damit sind es 22 Sprachen.
+Getrennte Geräte sind in der Übersicht markiert.
+Ringstil: Ein eigenes Symbol steht nicht mehr auf einem farbigen Quadrat.
+Der Diagnosebericht wird auch geschrieben, wenn ein Gerät nicht antwortet.
+Tastaturen von AULA und MCHOSE können schlafen, solange niemand den PC benutzt.
+Windows 10: Das Widget steht links von „Neuigkeiten und interessante Themen“ statt darüber.
+Werte aus Smartphone-Link sowie Löschen, Ignorieren und Verbinden von Geräten arbeiten zuverlässiger.
+@v2.2
+Kopfhörer, die über BlueCaster verbunden sind.
+Die Karte zeigt, wie alt ein Wert ist.
+Eine JSON-Ausgabe aller Geräte für Skripte und andere Programme.
+Auf anderen Monitoren bleiben die Widgets unberührt, solange die Taskleiste ausgeblendet ist.
+Längere Übersetzungen passen in die Geräteinformationen.
+Das Fenster des Diagnosewerkzeugs öffnet sich vorn statt dahinter.
+Unter 1 MB Speicher im Task-Manager, da BatteryHub zurückgibt, was es nicht braucht.
+Die Auslastung der Grafikkarte kommt von Windows selbst, das spart Speicher und Prozessorzeit.
+Bluetooth-Kopfhörer, die BatteryHub selbst ausliest, werden alle 5 Minuten statt jede Minute gefragt.
+Eine Razer Barracuda X (2022), die nicht antwortet, wird seltener gefragt und erscheint daher eventuell erst nach 5 Minuten.
+@v2.1.1
+Eine Option für den Akkustand von PlayStation-Controllern über Bluetooth. Manche Spiele ignorieren den Controller dann, bis er aus- und eingeschaltet wird.
+Eine Warnung, bevor Geräte verschiedener Art verbunden werden.
+Das Rechtsklickmenü war leer, wenn es über ein Symbol neben der Uhr geöffnet wurde.
+PlayStation-Controller über Bluetooth fallen in manchen Spielen nicht mehr aus.
+Eine ausgeblendete Taskleiste kommt an der Kante, an der das Widget steht, wieder hervor.
+Getrennte Verbindungen bekommen ihre früheren Einstellungen und ihren Verlauf zurück.
+PlayStation-Controller über Bluetooth zeigen ?, außer diese Option, Steam oder ein Spiel hat sie umgeschaltet.
+@v2.1
+Der Akkustand deines Handys aus Microsofts Smartphone-Link.
+Layouts für Ohrhörer: links und rechts getrennt, mit Balken, in zwei Zeilen oder ein Prozentwert.
+Stände in Grün, Gelb oder Rot.
+Auf Wunsch eine graue Karte.
+Bis zu 8 Plätze im Bereich neben der Uhr.
+Das Setup und die übrigen Menüs sind in alle 22 Sprachen übersetzt.
+Die Taskleiste wird viel seltener geprüft, Animationen kosten viel weniger, und der Speicher liegt bei 1 bis 1,5 MB.
+Bei wenig Platz konnte das Widget endlos zwischen zwei Stilen wechseln und einen ganzen Prozessorkern belegen.
+Das Widget steht links vom Wetter und von Widgets anderer Programme, statt sich zu verstecken.
+Symbole neben der Uhr ersetzen das Widget erst nach etwa 15 Sekunden ohne Platz.
+Das Widget mit Prozessor, Grafikkarte und Speicher verschwindet und kommt mit der Taskleiste.
+Getrennte Verbindungen lassen sich wieder zusammenführen.
+Der Akkuverlauf bleibt richtig, wenn die Uhr zurückgestellt wird oder zwei Speichervorgänge zusammentreffen.
+Sicherere Downloads von Updates.
+Falsche 100%-Werte von Controllern werden ignoriert.
+@v2.0
+Prozessor, Grafikkarte und Speicher in der Taskleiste, mit einer Karte der letzten fünf Minuten.
+Akkuwarnungen für jedes Gerät: eigener Stand und Vibration bei Controllern.
+Ein Gerät kann in der Taskleiste bleiben, wenn es getrennt wird.
+Jeder Monitor kann ein eigenes Widget mit eigenem Stil und eigenen Geräten haben.
+Stände gleiten, Ringe wachsen und schrumpfen, und Stile wechseln mit einer Animation.
+Symbole für den Rest des Rechtsklickmenüs.
+Das Widget kann im Bereich neben der Uhr stehen.
+Das Fenster zum Anfragen eines Geräts ist übersetzt.
+Ohne Platz wechselt das Widget zuerst zu Ringen und erst dann zu Symbolen neben der Uhr, wenn auch die nicht passen.
+Das Widget bleibt auf einem zweiten Monitor nicht mehr unsichtbar, bis die Maus darüberfährt.
+Symbole anderer Programme lösen kein falsches „kein Platz“ mehr aus.
+StartAllBack: Das äußere Gerät wird nicht mehr abgeschnitten.
+Kompaktes Layout: Die Stände stehen auf einer Linie.
+Die Karte folgt der Farbe der Taskleiste.
+Eine ausgeschaltete Verbindung lässt sich mit einer anderen zusammenführen.
+@v1.9.2
+Ringstil: Ein unbekannter Stand zeigt „?“, statt wie 0% auszusehen.
+Eine angeheftete Karte bleibt bei ihrem Gerät.
+Zusammengeführte Verbindungen werden nicht mehr vergessen, und eine ausgeschaltete ersetzt nicht mehr die gezeigte.
+Eigene Symbole leuchten in der Form des Bildes, und eine nicht geladene Datei lässt sich erneut wählen.
+„Gerät löschen“ verschwindet in einem schmalen Fenster nicht mehr.
+@v1.9.1
+Rumänisch, auf einem rumänischen Windows automatisch gewählt.
+BatteryHub bietet einmal an, zwei Verbindungen mit gleichem Namen zusammenzuführen.
+Beim Trennen bleibt man bei dem Gerät, das die Werte behält, und die Liste wird sofort aktualisiert.
+Karte bei Klick: Darüberfahren klappt wieder, und du wählst, wie sich die Karte schließt.
+Kein falsches „nicht genug Platz“ mehr bei zwei Monitoren oder wenn Windows sein Mikrofon-, Standort- oder Kamerasymbol zeigt.
+@v1.9
+Das Widget wird für jeden Monitor in der richtigen Größe und Richtung gezeichnet.
+Jede Taskleiste kann eigenen Platz, eigene Höhe und eigene Reihenfolge haben.
+Das Widget kann vor den Symbolen stehen oder dort, wohin du es mit der Maus ziehst.
+Ringstil, Ladeanimation, leuchtendes Symbol und gesperrte Positionen.
+Ein eigenes Symbol für jedes Gerät, aus einer Bilddatei.
+Kleine Symbole zeigen, wie ein Gerät verbunden ist: WLAN, Bluetooth oder USB.
+Im Ringstil nimmt beim Laden ein grüner Blitz seinen Platz im Ring ein.
+Die Karte kann sich per Klick öffnen.
+Zwei Verbindungen eines Geräts lassen sich zusammenführen, mit einem Verlauf und einem Stand.
+Die Liste der nicht unterstützten Geräte sagt, warum sie nicht lesbar sind.
+Handys: „Lädt“ endet, wenn der Stand 10 Minuten gleich bleibt.
+Anfragen für Geräte gehen jetzt ins Forum auf Discord.
+Ein Logitech G435, das nicht antwortet, hat 15 Minuten Ruhe, damit es schlafen kann.
+Das Widget bleibt mit StartAllBack auf einer zweiten Taskleiste sichtbar, und kurze Änderungen neben der Uhr verschieben es nicht mehr.
+Das Widget verschwindet nicht mehr, solange sein Menü offen ist.
+@v1.8
+BatteryHub ist und bleibt kostenlos. Wenn du dafür bezahlt hast, verlange dein Geld vom Verkäufer zurück.
+Beim Darüberfahren wählst du Karte, kurzen Hinweis oder nichts; Diagramm und Restzeit lassen sich abschalten.
+„Nur Akku“ zeigt nur den Stand und zeichnet für dieses Gerät nichts auf.
+Nicht verbundene Geräte lassen sich in der Übersicht löschen.
+Handys über Bluetooth, als Versuch. Getestet mit einem iPhone 16.
+Bei Handys, die es nicht melden, kann ein steigender Stand als Laden gelten.
+Das Widget kann links, neben den Symbolen oder rechts stehen.
+Bei voller Taskleiste versteckt sich das Widget, oder die Stände wechseln zu Symbolen neben der Uhr, bis Platz ist.
+Kompaktes Layout: Symbole über den Prozentzahlen.
+Funktioniert mit Stardock Start11.
+Das Symbol neben der Uhr kann verschwinden, wenn kein Gerät verbunden ist.
+Ein kürzeres Rechtsklickmenü, mit Updates, älteren Versionen und Links unter Hilfe.
+Das Widget verschwindet nicht mehr bis zu eine Minute, nachdem es breiter wird.
+Updates kommen nur von BatteryHubs eigener Seite auf GitHub.
+@v1.7.6
+Eine schlafende Tastatur oder Maus am Logi-Bolt-Empfänger bleibt in der Liste.
+Eine Farbe für das Symbol jedes Geräts: die der Taskleiste, der Marke oder deine eigene.
+Beide Ohrhörer im Rechtsklickmenü, jeder wird für sich rot.
+Das Rechtsklickmenü bleibt auch mit StartAllBack auf einer ausgeblendeten Taskleiste offen.
+@v1.7.5
+Zahlen werden wie in deiner Sprache geschrieben.
+Das Menü gehört zum angeklickten Widget und bleibt so auf ausgeblendeten Taskleisten offen.
+Die Restzeit ist nach dem Laden nicht mehr viel zu lang.
+@v1.7.4
+Das Widget verschwindet auf einem anderen Monitor nicht mehr hinter einem randlosen Fenster wie Wallpaper Engine.
+@v1.7.3
+Die Übersicht steht oben im Menü und zeigt jedes Gerät mit Verlauf, auch nicht verbundene.
+Die Stände beider Ohrhörer in der Taskleiste und auf der Karte, bei AirPods auch der des Etuis.
+Das Widget klappt auf senkrechten und ausgeblendeten Taskleisten und auf denen anderer Monitore.
+Die Karte wird bei niedrigem Stand rot, und der Wechsel zwischen Geräten ist weicher.
+@v1.7.2
+Namen von Empfängern und die Seite eines Bildschirms sind übersetzt.
+@v1.7.1
+Geräte springen in die Taskleiste und wieder heraus, und die anderen rücken zur Seite.
+Besseres Portugiesisch für Brasilien.
+@v1.7
+21 Sprachen, gewählt nach der Sprache von Windows.
+Ziehe Geräte in der Taskleiste in die Reihenfolge, die dir gefällt.
+Ein Gerät aus der Taskleiste ausblenden.
+Ohrhörer haben ein eigenes Symbol, und jeder hat ein eigenes Diagramm auf der Karte.
+Ein neues Aussehen der Übersicht und eine Prognose für jede Stunde im Diagramm der Karte.
+Geräte, die 7 Tage nicht zu sehen waren, werden vergessen, und Zeiten folgen deiner Zeitzone.
+@v1.6.1
+Aktualisieren alle 1 oder 5 Minuten klappt wieder.
+@v1.6
+Ein neues Setup: installieren, aktualisieren, zu einer älteren Version zurück oder deinstallieren, und Einstellungen und Verlauf behalten.
+Eine Übersicht für jedes Gerät: 7-Tage-Diagramm, Ladevorgänge, Akkulaufzeit und Restzeit.
+Der Akkuverlauf bleibt 7 Tage erhalten, auch nach Neustarts.
+Gib einem Gerät einen eigenen Namen und erhalte einen Hinweis bei 5%.
+Klappt mit einer Taskleiste links oder rechts.
+Die Karte braucht etwa ein Zehntel der Prozessorzeit.
+Ein Update wird nur installiert, wenn seine Prüfsumme stimmt.
+@v1.5
+Logitech-Empfänger klappen ohne G HUB.
+Auf anderen Monitoren steht das Widget direkt neben der Uhr.
+Stände können als Symbole neben der Uhr stehen.
+Eine Karte beim Darüberfahren, mit Stand und Diagramm der letzten 24 Stunden.
+Das Widget macht Platz für Widgets anderer Programme in der Taskleiste.
+Nur eine Kopie kann laufen, und sie braucht noch weniger Speicher.
+@v1.4.1
+Mit den neuesten Werkzeugen gebaut. An der Funktion ändert sich nichts.
+@v1.4
+Updates können sich still im Hintergrund installieren.
+@v1.3.3
+Ein Diagnosewerkzeug, das aufzeichnet, was ein Gerät sendet, für Geräteanfragen.
+@v1.3.1
+Anfragen für ein Gerät nennen die Version richtig.
+@v1.3
+Ein neues schwarz-weißes Symbol.
+Das Widget rückt in feineren Schritten entlang der Taskleiste und auch nach oben oder unten.
+BatteryHub steht in Windows unter den installierten Apps und lässt sich dort deinstallieren.
+Es startet auf einem frischen Windows, ohne dass sonst etwas installiert werden muss.
+Die automatische Updatesuche kommt 2 Sekunden nach dem Start statt 20.
+@v1.2.2
+Nach einem Update sagt BatteryHub einmal, welche Version du hattest und welche du jetzt hast.
+Das Widget blitzt nicht mehr in der Haupttaskleiste auf, wenn es auf einen anderen Monitor gehört.
+@v1.2.1
+Wähle den Monitor, auf dem das Widget steht.
+Das Widget kann weiter weg von der Uhr stehen, um Platz für andere zu lassen.
+Ein Hintergrund hinter dem Text, für durchsichtige Taskleisten.
+@v1.2
+Bitte aus dem Menü um Unterstützung für ein Gerät. Du sendest die Anfrage selbst; die App sendet nichts.
+Der Start mit Windows lässt sich im Menü ein- und ausschalten.
+BatteryHub kann beim Start nach Updates suchen.
+Ein kürzerer Hinweistext.
+@v1.1
+Nach Updates suchen, direkt im Menü. Der Download wird vor der Installation geprüft.
+Etwa 0,2 MB Speicher im Leerlauf statt 1,1 MB.
+Das Setup bedankt sich und schließt sich nach 5 Sekunden selbst.
+@v1.0.1.1
+Nach einem Neustart des Explorers konnten zwei Widgets übereinander liegen.
+Neben der Uhr blitzen keine Symbole mehr auf, während die Taskleiste noch startet.
+Das Setup versteht Versionsnummern mit vier Teilen.
+@v1.0.1
+Wenn das Widget keinen Platz findet, zeigt BatteryHub neben der Uhr ein Symbol für jedes Gerät.
+Automatische Tests prüfen das Auslesen der Geräte bei jeder Änderung.
+Ziehst du einen Empfänger oder ein Kabel ab, verschwindet das Gerät sofort.
+Bluetooth-Geräte erscheinen und verschwinden, sobald sie sich verbinden und trennen.
+Ein Gerätewechsel während des Auslesens geht nicht mehr verloren.
+Headsets und Mäuse an einem Empfänger erscheinen etwa 10 Sekunden nach dem Einschalten.
+AirPods werden nur gezeigt, solange sie mit diesem PC verbunden sind.
+Das Widget wird nach Vollbild, Themenwechsel und einem Neustart des Explorers richtig gezeichnet.
+@v1.0
+Die erste Version.
+Symbol und Prozentzahl in der Taskleiste für jedes Gerät, Name und Ladezustand beim Darüberfahren.
+Ein Rechtsklickmenü mit einem Warnwert für jedes Gerät und der Häufigkeit der Aktualisierung.
+Ein grüner Blitz beim Laden, ein blauer bei 100% und rote Zahlen bei niedrigem Stand.
+Verknüpfungen und auf Wunsch ein Start mit Windows.
+Viel leichter als das ursprüngliche Programm, auf dem es beruht.
+Menü und Hinweistext folgen der hellen oder dunklen Taskleiste.

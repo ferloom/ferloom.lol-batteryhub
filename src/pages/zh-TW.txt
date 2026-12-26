@@ -1,0 +1,85 @@
+BatteryHub 與其他 Windows 電量顯示應用程式比較
+八款在 Windows 上顯示無線滑鼠或耳機電量的免費應用程式與 BatteryHub 的比較：電量顯示在哪裡、支援的系統、授權。附來源。
+BatteryHub 與其他應用程式
+有好幾款免費應用程式可以在 Windows 上顯示無線滑鼠或耳機的電量。本頁由 BatteryHub 的作者撰寫，因此每一列都附上來源連結。
+2026年12月26日查閱自各專案自己的頁面。應用程式變化很快：如有過時內容，請在 [Discord] 上告訴我們。
+應用程式
+電量顯示在哪裡
+支援的系統
+值得了解
+授權
+[BatteryHub]（本應用程式）
+工作列小工具，空間不足時顯示為系統匣圖示
+Windows 10 和 11，x64 和 ARM64
+{{SUP}} 款有名稱的型號、23 種語言、30 天歷史記錄，以及音樂、麥克風、延遲和電腦負載附加元件
+工作列小工具或系統匣圖示
+Windows 10 和 11
+本 BatteryHub 所延續的 C++ 原版。約 350 KB，據作者表示約占 2 MB 記憶體
+系統匣中的圓環圖示
+Windows 10 和 11，x64
+其清單註明每款裝置是否在實機上驗證過。12 種語言
+時鐘旁邊，遊戲上方懸浮顯示
+Windows 10 和 11，macOS 13 或更新版本
+這裡唯一同時有 Mac 版的應用程式，附桌面小工具
+工作列或系統匣
+支援許多中國品牌的中國專案。表示閒置時記憶體低於 5 MB
+總覽視窗和系統匣圖示
+另一個名稱幾乎相同的專案。可透過 30 秒掃描尋找未知裝置的電量值
+系統匣、嵌入工作列或桌面小工具
+需要主動查詢電量的品牌預設關閉，由你自行開啟
+系統匣、工作列懸浮層或桌面小工具
+為搭配 MyDockFinder Dock 而做，單獨也能執行。其頁面為中文
+系統匣和螢幕邊緣的圓環
+測試版。裝置開機時顯示電量
+該選哪一款
+*你也用 Mac：* BatteryTray 兩種系統都有。
+*你只想要一個系統匣圖示：* HaloBattery 和 Battery Hub 就是以它為中心設計的。BatteryHub 則以工作列為中心。
+*你的裝置不在任何清單中：* Battery Hub 的掃描也許能找到它。在 BatteryHub 中，你可以從選單送出請求。
+*你有多個品牌的裝置並想在工作列上看到它們*，或者用的是 ARM 處理器電腦：BatteryHub 正是為此而做。
+*裝置在一款應用程式中能用，在另一款中不能用：* 這很常見，因為每個專案測試所用的硬體不同。兩款都試試也不花錢。
+為什麼 BatteryHub 說自己列出的裝置最多
+2026年12月26日，我們統計了每款應用程式在公開清單中列出名稱的型號，每個型號只計一次。BatteryHub {{VERSION}} 列出了 {{SUP}} 款。我們統計的另外 8 份清單都沒有達到這個數字。這不是經過測試的裝置數量：其中許多是依照其他開放原始碼專案記錄的方式讀取的，[裝置清單]會在相應位置註明。
+這些專案互相幫助
+BatteryHub 對裝置的了解有很多來自其他開放原始碼專案，包括上面的幾款應用程式。裝置清單註明了每款裝置的來源。
+在 Windows 工作列顯示 {B} 電量：BatteryHub
+在 Windows 工作列顯示 {B} 電量。型號、連線方式和已知限制。
+工作列上的 {B} 電量
+BatteryHub 在 Windows 時鐘旁顯示 Logitech 滑鼠、鍵盤和耳機的電量。它是免費的，直接向接收器或傳輸線查詢。
+能讀取什麼
+*滑鼠和鍵盤。* 大多數 Logitech 無線型號使用 Logitech 自己的 HID++ 協定。BatteryHub 透過 Unifying、Bolt 和 LIGHTSPEED 接收器、藍牙以及 USB 線讀取。這涵蓋了整個系列，所以即使下面沒有列出，你的滑鼠也可能可用。
+*耳機。* 每款 G 和 ASTRO 耳機回報電量的方式都不同，因此逐款支援。有些只傳送電壓，由 BatteryHub 換算成百分比。
+已知名稱的型號
+使用須知
+*G435：* 它的兩種接收器都不會告知是否在充電。BatteryHub 看到電壓上升就顯示為充電，所以這是估計。
+*舊款 G435 接收器（046D:0ACB）：* 讀取時耳機聲音會中斷約 0.6 秒。因此 BatteryHub 只在沒有播放聲音且麥克風安靜時讀取。在此之前顯示上一次的電量。
+*G325 LIGHTSPEED 和 ASTRO A50 X：* 依照其他開放原始碼應用程式確認過的方式讀取，尚未用 BatteryHub 在耳機實物上試過。
+*滑鼠 DPI* 可以在滑鼠處於喚醒狀態時，顯示在懸停卡片的電量旁邊。
+哪些不能用
+BatteryHub 在 Windows 時鐘旁顯示 Razer 滑鼠、鍵盤和耳機的電量。它是免費的，直接向接收器或傳輸線查詢。
+*滑鼠和鍵盤。* Razer 的無線滑鼠、鍵盤和接收器共用同一種查詢方式，所以即使下面沒有列出，大多數也能用。
+*耳機。* BlackShark、Barracuda、Kraken 和 Nari 的回應方式各不相同，有些連 PC 版、Xbox 版和 PlayStation 版之間也不一樣。它們依接收器的 USB ID 逐一支援。
+*BlackShark V2 Pro（2023）：* 接收器需要短暫切換模式。BatteryHub 只在沒有播放聲音且麥克風安靜時這樣做，之後再切換回來，所以電量可能是幾分鐘前的。
+*Kraken V3 Pro：* 電量以 10 % 為一級；Razer Synapse 執行時完全沒有電量，因為 Synapse 占用了讀取所用的連接埠。
+*Nari：* 級距較粗，充電時沒有電量。
+*Wolverine V3 Pro：* 僅在 PC 模式下讀取。Xbox 模式下不提供電量。
+*尚未用 BatteryHub 在耳機實物上試過的：* 包括 Barracuda 2.4、BlackShark V3 Pro、BlackShark V3 X、Kraken V4 和 Nari Essential 等。它們依照其他開放原始碼專案記錄的方式讀取。
+*DPI 段數*：許多 Razer 滑鼠可以在懸停卡片中切換和編輯。
+BatteryHub 在 Windows 時鐘旁顯示 SteelSeries Arctis 耳機、GameBuds、滑鼠和鍵盤的電量。它是免費的，直接向接收器或底座查詢。
+*耳機。* 從 Arctis 1 到 Nova Elite 的 Arctis 系列。使用 Nova Pro Wireless、Nova Pro Omni 和 Nova Elite 時，還能看到在底座中充電的備用電池。
+*耳塞。* GameBuds 分別回報左右耳電量，工作列可以同時顯示兩者。
+*滑鼠。* Aerox、Prime 和 Rival 無線型號。
+*部分 Arctis 耳機只能辨識四分之一級距。* 它們回報 25、50、75 或 100 %，所以數字跳動很大。這是耳機傳送的內容，不是應用程式的故障。
+*Apex Pro Mini Wireless：* 以 5 % 為一級。BatteryHub 只監聽鍵盤傳送的內容，不向它寫入任何東西。
+*有兩款不同的鍵盤都叫 Apex Pro TKL Wireless。* 接收器為 1038:1630 的可以讀取，但還沒有使用者確認；1038:1632 的則不能。可在 Windows 的裝置管理員中查看 ID。
+*Arctis Nova 7 WoW Edition 和 Prime Mini Wireless：* 依照其同系列型號的方式讀取，尚未在實物上試過。
+BatteryHub 在 Windows 時鐘旁顯示 Attack Shark 滑鼠的電量。它是免費的，直接向 2.4 GHz 接收器查詢。
+取決於接收器
+Attack Shark 的滑鼠以不同廠商的平台製造，所以名稱相近的兩款型號運作方式可能不同。BatteryHub 認識以下這些：
+*Xenta 接收器，1D57:FA60：* X1、X6 / R1、X11 和 G3 Pro。
+*Rongyuan 接收器，3151:…：* R3 以及其他使用 Attack Shark 網頁驅動程式的型號。
+*CompX 接收器，3554:FB44：* R11 Ultra，透過接收器和傳輸線均可。
+*X98 鍵盤，1A2C:A034：* 僅電量，透過傳輸線。
+要查看你的接收器，請在 Windows 中開啟裝置管理員，找到接收器並查看其硬體識別碼：VID 是前半部分，PID 是後半部分。
+*插線使用的 G3 Pro：* 能看到正在充電，但看不到電量。插線時滑鼠一直傳送同一個數字，所以 BatteryHub 不顯示它。
+*X2 Pro 和 X98：* 依照其他開放原始碼專案記錄的方式讀取，尚未用 BatteryHub 在實物上試過。
+L80 Pro 與其他幾款回應方式不同的耳機共用同一個 USB ID，因此可能會顯示錯誤的電量。

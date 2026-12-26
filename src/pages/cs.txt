@@ -1,0 +1,85 @@
+BatteryHub a další aplikace pro baterii ve Windows: srovnání
+Osm bezplatných aplikací, které ve Windows ukazují baterii bezdrátové myši nebo sluchátek, ve srovnání s BatteryHub: kde je vidět úroveň, systémy, licence. Se zdroji.
+BatteryHub a další aplikace
+Několik bezplatných aplikací ukazuje ve Windows baterii bezdrátové myši nebo sluchátek. Tuto stránku píšou autoři BatteryHub, proto každý řádek odkazuje na svůj zdroj.
+Přečteno na vlastních stránkách projektů 26. prosince 2026. Aplikace se rychle mění: pokud je něco zastaralé, napište nám na [Discord].
+Aplikace
+Kde vidíte úroveň
+Běží na
+Stojí za zmínku
+Licence
+[BatteryHub] (tato)
+Widget na hlavním panelu, ikona v oznamovací oblasti, když není místo
+Windows 10 a 11, x64 a ARM64
+{{SUP}} modelů podle jména, 23 jazyků, 30 dní historie, doplňky pro hudbu, mikrofon, ping a zatížení počítače
+Widget na hlavním panelu nebo ikona v oznamovací oblasti
+Windows 10 a 11
+Originál v C++, na který tento BatteryHub navazuje. Asi 350 KB a podle autora asi 2 MB paměti
+Kruhové ikony v oznamovací oblasti
+Windows 10 a 11, x64
+Seznam u každého zařízení uvádí, zda bylo ověřeno na skutečném hardwaru. 12 jazyků
+Vedle hodin, překryv přes hry
+Windows 10 a 11, macOS 13 nebo novější
+Jediná zde, která má i verzi pro Mac, s widgety na ploše
+Hlavní panel nebo oznamovací oblast
+Čínský projekt, který pokrývá mnoho čínských značek. Uvádí méně než 5 MB paměti v klidu
+Okno s přehledem a ikony v oznamovací oblasti
+Jiný projekt s téměř stejným jménem. Umí hledat hodnotu baterie neznámého zařízení ve 30sekundovém skenu
+Oznamovací oblast, zásah do hlavního panelu nebo widget na ploše
+Značky, kterých je třeba se na úroveň zeptat, jsou vypnuté, dokud je nezapnete
+Oznamovací oblast, překryv hlavního panelu nebo widget na ploše
+Vytvořená k doku MyDockFinder, funguje i bez něj. Její stránka je v čínštině
+Oznamovací oblast a kroužky na okraji obrazovky
+V betě. Ukáže úroveň, když se zařízení zapne
+Kterou vybrat
+*Používáte i Mac:* BatteryTray má verzi pro oba.
+*Chcete jen ikonu v oznamovací oblasti:* HaloBattery a Battery Hub jsou postavené kolem ní. BatteryHub je postavený kolem hlavního panelu.
+*Vaše zařízení není v žádném seznamu:* sken v Battery Hub ho možná najde. V BatteryHub můžete poslat žádost z nabídky.
+*Máte zařízení od více výrobců a chcete je na hlavním panelu*, nebo počítač s procesorem ARM: k tomu je BatteryHub stvořený.
+*Vaše zařízení funguje v jedné aplikaci a v jiné ne:* to se stává často, protože každý projekt testuje na jiném hardwaru. Vyzkoušet dvě nic nestojí.
+Proč BatteryHub říká, že jmenuje nejvíc zařízení
+26. prosince 2026 jsme spočítali modely, které každá aplikace jmenuje ve svém veřejném seznamu, každý model jednou. BatteryHub {{VERSION}} jich jmenuje {{SUP}}. Žádný z 8 dalších seznamů, které jsme počítali, tohoto čísla nedosáhl. Není to počet otestovaných zařízení: mnoho našich čteme tak, jak je popisují jiné projekty s otevřeným kódem, a [seznam zařízení] to uvádí tam, kde to platí.
+Tyto projekty si pomáhají
+Hodně z toho, co BatteryHub ví o zařízeních, pochází z jiných projektů s otevřeným kódem, včetně několika aplikací výše. Seznam zařízení uvádí zdroj u každého.
+Úroveň baterie {B} na hlavním panelu Windows: BatteryHub
+Baterie {B} na hlavním panelu Windows. Modely, připojení a známá omezení.
+Baterie {B} na hlavním panelu
+BatteryHub ukazuje baterii myší, klávesnic a sluchátek Logitech vedle hodin Windows. Je zdarma a ptá se přímo přijímače nebo kabelu.
+Co čte
+*Myši a klávesnice.* Většina bezdrátových modelů Logitech mluví HID++, vlastním protokolem Logitechu. BatteryHub ho čte přes přijímače Unifying, Bolt a LIGHTSPEED, Bluetooth a USB kabel. To pokrývá celou rodinu, takže vaše myš může fungovat, i když níže není uvedena.
+*Sluchátka.* Každá sluchátka G a ASTRO sdělují úroveň po svém, proto je podporujeme model po modelu. Některá posílají jen napětí, které BatteryHub převádí na procenta.
+Modely známé podle jména
+Dobré vědět
+*G435:* žádný z jeho dvou donglů neříká, kdy se nabíjí. BatteryHub vidí, že napětí roste, a ukáže to jako nabíjení, takže jde o odhad.
+*Starší dongle G435 (046D:0ACB):* čtení přeruší zvuk sluchátek asi na 0,6 sekundy. BatteryHub ho proto čte, jen když nic nehraje a mikrofon je zticha. Do té doby vidíte poslední úroveň.
+*G325 LIGHTSPEED a ASTRO A50 X:* čtou se tak, jak to potvrdily jiné aplikace s otevřeným kódem, s BatteryHub zatím nevyzkoušeno na samotných sluchátkách.
+*DPI myši* může být vedle baterie na kartě po najetí, dokud je myš vzhůru.
+Co nefunguje
+BatteryHub ukazuje baterii myší, klávesnic a sluchátek Razer vedle hodin Windows. Je zdarma a ptá se přímo donglu nebo kabelu.
+*Myši a klávesnice.* Bezdrátové myši, klávesnice a přijímače Razer sdílejí jeden druh dotazu, takže většina funguje, i když níže není uvedena.
+*Sluchátka.* BlackShark, Barracuda, Kraken a Nari odpovídají každá jinak, některá dokonce podle verze pro PC, Xbox a PlayStation. Podporujeme je jedna po druhých, podle USB ID donglu.
+*BlackShark V2 Pro (2023):* dongle musí na chvíli změnit režim. BatteryHub to dělá, jen když nic nehraje a mikrofon je zticha, a potom ho vrátí zpět, takže úroveň může být pár minut stará.
+*Kraken V3 Pro:* úroveň jde po 10 % a vůbec nepřichází, dokud běží Razer Synapse, protože Synapse drží port, ze kterého se čte.
+*Nari:* hrubé kroky a žádná úroveň při nabíjení.
+*Wolverine V3 Pro:* čte se jen v režimu PC. V režimu Xbox úroveň nedává.
+*Zatím nevyzkoušeno s BatteryHub na samotných sluchátkách:* mimo jiné Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 a Nari Essential. Čtou se tak, jak to popisují jiné projekty s otevřeným kódem.
+*Stupně DPI* mnoha myší Razer lze přepínat a upravovat z karty po najetí.
+BatteryHub ukazuje baterii sluchátek SteelSeries Arctis, GameBuds, myší a klávesnic vedle hodin Windows. Je zdarma a ptá se přímo donglu nebo doku.
+*Sluchátka.* Řada Arctis od Arctis 1 po Nova Elite. U Nova Pro Wireless, Nova Pro Omni a Nova Elite vidíte i náhradní baterii, která se nabíjí v doku.
+*Sluchátka do uší.* GameBuds hlásí levé a pravé zvlášť a hlavní panel může ukázat obě.
+*Myši.* Bezdrátové modely Aerox, Prime a Rival.
+*Některá sluchátka Arctis znají jen čtvrtiny.* Hlásí 25, 50, 75 nebo 100 %, takže číslo dělá velké skoky. To posílají sluchátka, není to chyba aplikace.
+*Apex Pro Mini Wireless:* kroky po 5 %. BatteryHub jen poslouchá, co klávesnice posílá, a nic do ní nezapisuje.
+*Dvě různé klávesnice se jmenují Apex Pro TKL Wireless.* Ta s přijímačem 1038:1630 se čte, i když to zatím žádný majitel nepotvrdil; ta s 1038:1632 ne. ID ukáže Správce zařízení ve Windows.
+*Arctis Nova 7 WoW Edition a Prime Mini Wireless:* čtou se jako jejich sesterské modely, zatím nevyzkoušeno na samotných zařízeních.
+BatteryHub ukazuje baterii myší Attack Shark vedle hodin Windows. Je zdarma a ptá se přímo 2,4GHz přijímače.
+Záleží na přijímači
+Attack Shark staví myši na platformách různých výrobců, takže dva modely s podobným jménem mohou fungovat jinak. BatteryHub zná tyto:
+*Přijímač Xenta, 1D57:FA60:* X1, X6 / R1, X11 a G3 Pro.
+*Přijímače Rongyuan, 3151:…:* R3 a další, které používají webový ovladač Attack Shark.
+*Přijímač CompX, 3554:FB44:* R11 Ultra, přes přijímač i přes kabel.
+*Klávesnice X98, 1A2C:A034:* jen úroveň, přes kabel.
+Chcete-li vidět svůj, otevřete ve Windows Správce zařízení, najděte přijímač a podívejte se na jeho ID hardwaru: VID je první polovina, PID druhá.
+*G3 Pro na kabelu:* vidíte, že se nabíjí, ale ne úroveň. Zapojená myš posílá stále stejné číslo, proto ho BatteryHub neukazuje.
+*X2 Pro a X98:* čtou se tak, jak to popisují jiné projekty s otevřeným kódem, s BatteryHub zatím nevyzkoušeno na samotných zařízeních.
+L80 Pro sdílí USB ID s několika dalšími sluchátky, která odpovídají jinak, takže by se mohla ukázat špatná úroveň.

@@ -1,0 +1,85 @@
+BatteryHub y otras apps de batería para Windows, comparadas
+Ocho apps gratuitas que muestran la batería de un ratón o auriculares inalámbricos en Windows, comparadas con BatteryHub: dónde se ve el nivel, sistemas, licencia. Con fuentes.
+BatteryHub y otras apps
+Varias apps gratuitas muestran la batería de un ratón o unos auriculares inalámbricos en Windows. Esta página la escriben los autores de BatteryHub, por eso cada fila enlaza a su fuente.
+Leído en la página de cada proyecto el 26 de diciembre de 2026. Las apps cambian rápido: si algo está desactualizado, dínoslo en [Discord].
+App
+Dónde se ve el nivel
+Funciona en
+Conviene saber
+Licencia
+[BatteryHub] (esta)
+Widget en la barra de tareas, icono en la bandeja si no hay sitio
+Windows 10 y 11, x64 y ARM64
+{{SUP}} modelos por su nombre, 23 idiomas, 30 días de historial, complementos para música, micrófono, ping y carga del PC
+Widget en la barra de tareas o icono en la bandeja
+Windows 10 y 11
+El original en C++ que este BatteryHub continúa. Unos 350 KB y, según su autor, unos 2 MB de memoria
+Iconos de anillo en la bandeja
+Windows 10 y 11, x64
+Su lista dice de cada dispositivo si se comprobó en hardware real. 12 idiomas
+Junto al reloj, superposición sobre los juegos
+Windows 10 y 11, macOS 13 o posterior
+La única aquí que también tiene versión para Mac, con widgets de escritorio
+Barra de tareas o bandeja
+Un proyecto chino que cubre muchas marcas chinas. Indica menos de 5 MB de memoria en reposo
+Ventana de panel e iconos en la bandeja
+Otro proyecto con casi el mismo nombre. Puede buscar el valor de batería de un dispositivo desconocido en un análisis de 30 segundos
+Bandeja, añadido en la barra de tareas o widget de escritorio
+Las marcas a las que hay que preguntar el nivel están desactivadas hasta que las actives
+Bandeja, superposición en la barra de tareas o widget de escritorio
+Hecha para acompañar al dock MyDockFinder, también funciona sin él. Su página está en chino
+Bandeja y anillos en el borde de la pantalla
+En beta. Muestra el nivel cuando se enciende un dispositivo
+Cuál elegir
+*También usas un Mac:* BatteryTray tiene versión para ambos.
+*Solo quieres un icono en la bandeja:* HaloBattery y Battery Hub giran en torno a él. BatteryHub gira en torno a la barra de tareas.
+*Tu dispositivo no está en ninguna lista:* el análisis de Battery Hub puede encontrarlo. Con BatteryHub puedes enviar una petición desde el menú.
+*Tienes dispositivos de varias marcas y los quieres en la barra de tareas*, o un PC con procesador ARM: para eso está hecho BatteryHub.
+*Tu dispositivo funciona en una app y en otra no:* pasa mucho, porque cada proyecto prueba con hardware distinto. Probar dos no cuesta nada.
+Por qué BatteryHub dice que nombra más dispositivos
+El 26 de diciembre de 2026 contamos los modelos que cada app nombra en su lista pública, una vez por modelo. BatteryHub {{VERSION}} nombra {{SUP}}. Ninguna de las otras 8 listas que contamos llegó a esa cifra. No es un número de dispositivos probados: muchos de los nuestros se leen como los documentan otros proyectos de código abierto, y la [lista de dispositivos] lo dice cuando es así.
+Estos proyectos se ayudan entre sí
+Mucho de lo que BatteryHub sabe de los dispositivos viene de otros proyectos de código abierto, incluidas varias de las apps de arriba. La lista de dispositivos cita la fuente de cada uno.
+Nivel de batería de {B} en la barra de tareas de Windows: BatteryHub
+La batería de {B} en la barra de tareas de Windows. Modelos, conexiones y límites conocidos.
+Batería de {B} en la barra de tareas
+BatteryHub muestra la batería de ratones, teclados y auriculares Logitech junto al reloj de Windows. Es gratis y pregunta directamente al receptor o al cable.
+Qué lee
+*Ratones y teclados.* La mayoría de los modelos inalámbricos de Logitech hablan HID++, su propio protocolo. BatteryHub lo lee por receptores Unifying, Bolt y LIGHTSPEED, Bluetooth y el cable USB. Eso cubre toda una familia, así que tu ratón puede funcionar aunque no aparezca abajo.
+*Auriculares.* Cada auricular G y ASTRO indica su nivel a su manera, por eso se admiten modelo a modelo. Algunos solo envían un voltaje, que BatteryHub convierte en porcentaje.
+Modelos conocidos por su nombre
+Conviene saber
+*G435:* ninguno de sus dos dongles dice cuándo está cargando. BatteryHub ve subir el voltaje y lo muestra como carga, así que es una estimación.
+*Dongle antiguo del G435 (046D:0ACB):* leerlo corta el sonido de los auriculares unos 0,6 segundos. Por eso BatteryHub solo lo lee cuando no suena nada y el micrófono está en silencio. Hasta entonces ves el último nivel.
+*G325 LIGHTSPEED y ASTRO A50 X:* se leen como lo confirmaron otras apps de código abierto, aún sin probar con BatteryHub en los propios auriculares.
+*Los DPI del ratón* pueden verse junto a la batería en la tarjeta que sale al pasar el cursor, mientras el ratón está despierto.
+Qué no funciona
+BatteryHub muestra la batería de ratones, teclados y auriculares Razer junto al reloj de Windows. Es gratis y pregunta directamente al dongle o al cable.
+*Ratones y teclados.* Los ratones, teclados y receptores inalámbricos de Razer comparten un tipo de consulta, así que la mayoría funciona aunque no aparezca abajo.
+*Auriculares.* BlackShark, Barracuda, Kraken y Nari responden cada uno de forma distinta, algunos incluso según la edición de PC, Xbox o PlayStation. Se admiten uno a uno, por el ID USB del dongle.
+*BlackShark V2 Pro (2023):* el dongle tiene que cambiar de modo un momento. BatteryHub solo lo hace cuando no suena nada y el micrófono está en silencio, y luego lo deja como estaba, así que el nivel puede tener unos minutos.
+*Kraken V3 Pro:* el nivel va en pasos del 10 %, y no aparece mientras Razer Synapse está abierto, porque Synapse ocupa el puerto por el que se lee.
+*Nari:* pasos grandes y sin nivel mientras carga.
+*Wolverine V3 Pro:* se lee solo en modo PC. En modo Xbox no da nivel.
+*Aún sin probar con BatteryHub en los propios auriculares:* entre otros, Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 y Nari Essential. Se leen como lo documentan otros proyectos de código abierto.
+*Los niveles de DPI* de muchos ratones Razer se pueden cambiar y editar desde la tarjeta al pasar el cursor.
+BatteryHub muestra la batería de los auriculares SteelSeries Arctis, los GameBuds, ratones y teclados junto al reloj de Windows. Es gratis y pregunta directamente al dongle o a la base.
+*Auriculares.* La línea Arctis, del Arctis 1 al Nova Elite. En los Nova Pro Wireless, Nova Pro Omni y Nova Elite también ves la batería de repuesto cargándose en la base.
+*Auriculares de botón.* Los GameBuds informan del izquierdo y el derecho por separado, y la barra de tareas puede mostrar ambos.
+*Ratones.* Modelos inalámbricos Aerox, Prime y Rival.
+*Algunos auriculares Arctis solo conocen cuartos.* Indican 25, 50, 75 o 100 %, así que el número da grandes saltos. Es lo que envían los auriculares, no un fallo de la app.
+*Apex Pro Mini Wireless:* pasos del 5 %. BatteryHub solo escucha lo que envía el teclado y no escribe nada en él.
+*Dos teclados distintos se llaman Apex Pro TKL Wireless.* El que tiene el receptor 1038:1630 se lee, aunque ningún dueño lo ha confirmado todavía; el de 1038:1632 no. El Administrador de dispositivos de Windows muestra el ID.
+*Arctis Nova 7 WoW Edition y Prime Mini Wireless:* se leen como sus modelos hermanos, aún sin probar en los propios dispositivos.
+BatteryHub muestra la batería de los ratones Attack Shark junto al reloj de Windows. Es gratis y pregunta directamente al receptor de 2,4 GHz.
+Depende del receptor
+Attack Shark monta sus ratones sobre plataformas de distintos fabricantes, así que dos modelos con nombres parecidos pueden funcionar de forma distinta. BatteryHub conoce estos:
+*Receptor Xenta, 1D57:FA60:* X1, X6 / R1, X11 y G3 Pro.
+*Receptores Rongyuan, 3151:…:* R3 y otros que usan el controlador web de Attack Shark.
+*Receptor CompX, 3554:FB44:* R11 Ultra, por el receptor y por su cable.
+*Teclado X98, 1A2C:A034:* solo el nivel, por su cable.
+Para ver el tuyo, abre el Administrador de dispositivos de Windows, busca el receptor y mira sus identificadores de hardware: VID es la primera mitad, PID la segunda.
+*G3 Pro por cable:* ves que está cargando, pero no el nivel. Enchufado, el ratón envía siempre el mismo número, por eso BatteryHub no lo muestra.
+*X2 Pro y X98:* se leen como lo documentan otros proyectos de código abierto, aún sin probar con BatteryHub en los propios dispositivos.
+El L80 Pro comparte su ID USB con otros auriculares que responden de forma distinta, así que podría mostrarse un nivel incorrecto.

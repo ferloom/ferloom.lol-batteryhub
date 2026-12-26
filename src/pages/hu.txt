@@ -1,0 +1,85 @@
+A BatteryHub és más akkumulátoros appok Windowsra, összehasonlítva
+Nyolc ingyenes app, amely megmutatja egy vezeték nélküli egér vagy fejhallgató töltöttségét Windowson, a BatteryHubbal összevetve: hol látszik a szint, rendszerek, licenc. Forrásokkal.
+BatteryHub és más appok
+Több ingyenes app is megmutatja egy vezeték nélküli egér vagy fejhallgató töltöttségét Windowson. Ezt az oldalt a BatteryHub készítői írják, ezért minden sor a forrására mutat.
+Az egyes projektek saját oldaláról, 2026. december 26-i állapot. Az appok gyorsan változnak: ha valami elavult, szólj a [Discordon].
+App
+Hol látod a szintet
+Min fut
+Jó tudni
+Licenc
+[BatteryHub] (ez)
+Widget a tálcán, ha nincs hely, ikon az értesítési területen
+Windows 10 és 11, x64 és ARM64
+{{SUP}} modell név szerint, 23 nyelv, 30 napos előzmények, bővítmények zenéhez, mikrofonhoz, pinghez és a gép terheléséhez
+Widget a tálcán vagy ikon az értesítési területen
+Windows 10 és 11
+A C++-os eredeti, amelyet ez a BatteryHub folytat. Nagyjából 350 KB, és saját adata szerint nagyjából 2 MB memória
+Gyűrűs ikonok az értesítési területen
+Windows 10 és 11, x64
+A listája minden eszköznél megírja, hogy valódi hardveren ellenőrizték-e. 12 nyelv
+Az óra mellett, átfedés a játékok felett
+Windows 10 és 11, macOS 13 vagy újabb
+Itt az egyetlen, amelynek Mac-verziója is van, asztali widgetekkel
+Tálca vagy értesítési terület
+Kínai projekt, amely sok kínai márkát lefed. Tétlenül 5 MB alatti memóriát ad meg
+Áttekintő ablak és ikonok az értesítési területen
+Egy másik projekt majdnem ugyanezzel a névvel. Egy ismeretlen eszköz töltöttségi értékét 30 másodperces kereséssel tudja megkeresni
+Értesítési terület, tálcába illesztett rész vagy asztali widget
+Azok a márkák, amelyektől le kell kérdezni a szintet, ki vannak kapcsolva, amíg be nem kapcsolod őket
+Értesítési terület, átfedés a tálcán vagy asztali widget
+A MyDockFinder dokkhoz készült, de anélkül is működik. Az oldala kínai nyelvű
+Értesítési terület és gyűrűk a képernyő szélén
+Béta. Megmutatja a szintet, amikor egy eszköz bekapcsol
+Melyiket válaszd?
+*Macet is használsz:* a BatteryTray mindkettőre elérhető.
+*Csak egy ikont szeretnél az értesítési területre:* a HaloBattery és a Battery Hub erre épül. A BatteryHub a tálcára épül.
+*Az eszközöd egyik listában sincs benne:* a Battery Hub keresése talán megtalálja. A BatteryHubban a menüből küldhetsz kérést.
+*Több gyártótól vannak eszközeid, és a tálcán szeretnéd látni őket*, vagy ARM processzoros géped van: erre készült a BatteryHub.
+*Az eszközöd az egyik appban működik, a másikban nem:* ez gyakori, mert minden projekt más hardveren tesztel. Kettőt kipróbálni nem kerül semmibe.
+Miért mondja a BatteryHub, hogy a legtöbb eszközt sorolja fel
+2026. december 26-án megszámoltuk, hány modellt nevez meg az egyes appok nyilvános listája, minden modellt egyszer. A BatteryHub {{VERSION}} {{SUP}} modellt nevez meg. A többi 8 megszámolt lista egyike sem érte el ezt a számot. Ez nem a tesztelt eszközök száma: sokat úgy olvasunk, ahogy más nyílt forráskódú projektek leírják, és az [eszközlista] ezt jelzi is, ahol így van.
+Ezek a projektek segítik egymást
+Amit a BatteryHub az eszközökről tud, annak nagy része más nyílt forráskódú munkából származik, a fenti appok közül is többől. Az eszközlista mindegyiknél megadja a forrást.
+{B} töltöttség a Windows tálcáján: BatteryHub
+{B} töltöttsége a Windows tálcáján. Modellek, kapcsolatok és ismert korlátok.
+{B} töltöttség a tálcán
+A BatteryHub a Windows órája mellett mutatja a Logitech egerek, billentyűzetek és fejhallgatók töltöttségét. Ingyenes, és magát a vevőt vagy a kábelt kérdezi le.
+Mit olvas ki
+*Egerek és billentyűzetek.* A legtöbb vezeték nélküli Logitech modell a HID++-t, a Logitech saját protokollját használja. A BatteryHub ezt Unifying, Bolt és LIGHTSPEED vevőn, Bluetoothon és USB-kábelen olvassa. Ez egy egész családot lefed, így az egered akkor is működhet, ha lent nem szerepel.
+*Fejhallgatók.* Minden G és ASTRO fejhallgató a maga módján közli a szintjét, ezért modellenként támogatjuk őket. Némelyik csak feszültséget küld, ezt a BatteryHub számolja át százalékra.
+Név szerint ismert modellek
+Jó tudni
+*G435:* a két adaptere közül egyik sem jelzi, mikor tölt. A BatteryHub látja, hogy a feszültség emelkedik, és töltésként mutatja, ez tehát becslés.
+*Régebbi G435 adapter (046D:0ACB):* a kiolvasás nagyjából 0,6 másodpercre megszakítja a fejhallgató hangját. A BatteryHub ezért csak akkor olvassa, ha nem szól semmi és a mikrofon is csendben van. Addig az utolsó szintet látod.
+*G325 LIGHTSPEED és ASTRO A50 X:* úgy olvassuk, ahogy más nyílt forráskódú appok igazolták, a BatteryHubbal magán a fejhallgatón még nem próbáltuk.
+*Az egér DPI-je* az akkumulátor mellett látszhat a rámutatáskor megjelenő kártyán, amíg az egér ébren van.
+Mi nem működik
+A BatteryHub a Windows órája mellett mutatja a Razer egerek, billentyűzetek és fejhallgatók töltöttségét. Ingyenes, és magát az adaptert vagy a kábelt kérdezi le.
+*Egerek és billentyűzetek.* A Razer vezeték nélküli egerei, billentyűzetei és vevői egyféle lekérdezést használnak, így a legtöbb akkor is működik, ha lent nem szerepel.
+*Fejhallgatók.* A BlackShark, a Barracuda, a Kraken és a Nari mind másképp válaszol, néhány még a PC-s, Xboxos és PlayStationös kiadás között is. Egyenként támogatjuk őket, az adapter USB-azonosítója alapján.
+*BlackShark V2 Pro (2023):* az adapternek egy pillanatra módot kell váltania. A BatteryHub ezt csak akkor teszi, ha nem szól semmi és a mikrofon is csendben van, utána pedig visszaállítja, így a szint néhány perces is lehet.
+*Kraken V3 Pro:* a szint 10 %-os lépésekben jön, és egyáltalán nem, amíg a Razer Synapse fut, mert a Synapse foglalja azt a portot, amelyről olvassuk.
+*Nari:* durva lépések, töltés közben nincs szint.
+*Wolverine V3 Pro:* csak PC módban olvasható. Xbox módban nem ad szintet.
+*A BatteryHubbal magán a fejhallgatón még nem próbáltuk:* többek között Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 és Nari Essential. Úgy olvassuk őket, ahogy más nyílt forráskódú projektek leírják.
+*A DPI-fokozatok* sok Razer egérnél válthatók és szerkeszthetők a rámutatáskor megjelenő kártyán.
+A BatteryHub a Windows órája mellett mutatja a SteelSeries Arctis fejhallgatók, a GameBuds, az egerek és a billentyűzetek töltöttségét. Ingyenes, és magát az adaptert vagy a dokkolót kérdezi le.
+*Fejhallgatók.* Az Arctis sorozat az Arctis 1-től a Nova Elite-ig. A Nova Pro Wireless, a Nova Pro Omni és a Nova Elite esetén a dokkolóban töltődő tartalék akkumulátort is látod.
+*Fülhallgatók.* A GameBuds külön jelzi a balt és a jobbat, és a tálca mindkettőt meg tudja mutatni.
+*Egerek.* Vezeték nélküli Aerox, Prime és Rival modellek.
+*Néhány Arctis fejhallgató csak negyedeket ismer.* 25, 50, 75 vagy 100 %-ot jelez, ezért a szám nagyokat ugrik. A fejhallgató ezt küldi, ez nem az app hibája.
+*Apex Pro Mini Wireless:* 5 %-os lépések. A BatteryHub csak figyeli, amit a billentyűzet küld, és semmit nem ír rá.
+*Két különböző billentyűzetet hívnak Apex Pro TKL Wirelessnek.* Az 1038:1630 vevőjűt olvassuk, bár még egyik tulajdonos sem erősítette meg; az 1038:1632-est nem. Az azonosítót a Windows Eszközkezelője mutatja.
+*Arctis Nova 7 WoW Edition és Prime Mini Wireless:* a testvérmodelljeikhez hasonlóan olvassuk, magukon az eszközökön még nem próbáltuk.
+A BatteryHub a Windows órája mellett mutatja az Attack Shark egerek töltöttségét. Ingyenes, és magát a 2,4 GHz-es vevőt kérdezi le.
+A vevőn múlik
+Az Attack Shark különböző gyártók platformjaira építi az egereit, így két hasonló nevű modell egészen másképp működhet. A BatteryHub ezeket ismeri:
+*Xenta vevő, 1D57:FA60:* X1, X6 / R1, X11 és G3 Pro.
+*Rongyuan vevők, 3151:…:* R3 és mások, amelyek az Attack Shark webes illesztőprogramját használják.
+*CompX vevő, 3554:FB44:* R11 Ultra, a vevőn és a kábelén is.
+*X98 billentyűzet, 1A2C:A034:* csak a szint, a kábelén.
+A tiédet így nézheted meg: nyisd meg a Windows Eszközkezelőjét, keresd meg a vevőt, és nézd meg a hardverazonosítóit: a VID az első fele, a PID a második.
+*G3 Pro kábelen:* látod, hogy tölt, de a szintet nem. Bedugva az egér folyton ugyanazt a számot küldi, ezért a BatteryHub nem mutatja.
+*X2 Pro és X98:* úgy olvassuk, ahogy más nyílt forráskódú projektek leírják, a BatteryHubbal magukon az eszközökön még nem próbáltuk.
+Az L80 Pro USB-azonosítója több más, eltérően válaszoló fejhallgatóéval egyezik, így rossz szint jelenhetne meg.

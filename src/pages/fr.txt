@@ -1,0 +1,85 @@
+BatteryHub et les autres applis de batterie pour Windows : comparatif
+Huit applis gratuites qui affichent la batterie d'une souris ou d'un casque sans fil sous Windows, comparées à BatteryHub : où l'on voit le niveau, systèmes, licence. Avec les sources.
+BatteryHub et les autres applis
+Plusieurs applis gratuites affichent la batterie d'une souris ou d'un casque sans fil sous Windows. Cette page est écrite par les auteurs de BatteryHub, c'est pourquoi chaque ligne renvoie à sa source.
+Lu sur la page de chaque projet le 26 décembre 2026. Les applis changent vite : si quelque chose n'est plus à jour, dites-le-nous sur [Discord].
+Appli
+Où l'on voit le niveau
+Fonctionne sur
+Bon à savoir
+Licence
+[BatteryHub] (celle-ci)
+Widget dans la barre des tâches, icône de notification s'il n'y a pas de place
+Windows 10 et 11, x64 et ARM64
+{{SUP}} modèles cités par leur nom, 23 langues, 30 jours d'historique, modules pour la musique, le micro, le ping et la charge du PC
+Widget dans la barre des tâches ou icône de notification
+Windows 10 et 11
+L'original en C++, dont ce BatteryHub est la suite. Environ 350 Ko et, selon son auteur, environ 2 Mo de mémoire
+Icônes en anneau dans la zone de notification
+Windows 10 et 11, x64
+Sa liste précise pour chaque appareil s'il a été vérifié sur du vrai matériel. 12 langues
+À côté de l'horloge, surimpression sur les jeux
+Windows 10 et 11, macOS 13 ou plus récent
+La seule ici qui existe aussi sur Mac, avec des widgets de bureau
+Barre des tâches ou zone de notification
+Un projet chinois qui couvre beaucoup de marques chinoises. Annonce moins de 5 Mo de mémoire au repos
+Fenêtre de tableau de bord et icônes de notification
+Un autre projet au nom presque identique. Peut chercher la valeur de batterie d'un appareil inconnu en 30 secondes d'analyse
+Zone de notification, ajout dans la barre des tâches ou widget de bureau
+Les marques auxquelles il faut demander le niveau sont désactivées tant que vous ne les activez pas
+Zone de notification, surimpression sur la barre des tâches ou widget de bureau
+Conçue pour accompagner le dock MyDockFinder, elle marche aussi sans lui. Sa page est en chinois
+Zone de notification et anneaux au bord de l'écran
+En bêta. Affiche le niveau quand un appareil s'allume
+Laquelle choisir
+*Vous utilisez aussi un Mac :* BatteryTray existe pour les deux.
+*Vous voulez seulement une icône de notification :* HaloBattery et Battery Hub sont faits pour ça. BatteryHub est fait pour la barre des tâches.
+*Votre appareil n'est dans aucune liste :* l'analyse de Battery Hub peut le trouver. Avec BatteryHub, vous pouvez envoyer une demande depuis le menu.
+*Vous avez des appareils de plusieurs marques et les voulez dans la barre des tâches*, ou un PC à processeur ARM : c'est pour cela que BatteryHub est fait.
+*Votre appareil marche dans une appli et pas dans une autre :* c'est fréquent, car chaque projet teste avec un matériel différent. En essayer deux ne coûte rien.
+Pourquoi BatteryHub dit citer le plus d'appareils
+Le 26 décembre 2026, nous avons compté les modèles que chaque appli cite dans sa liste publique, une fois par modèle. BatteryHub {{VERSION}} en cite {{SUP}}. Aucune des 8 autres listes comptées n'atteignait ce nombre. Ce n'est pas un nombre d'appareils testés : beaucoup des nôtres sont lus comme le documentent d'autres projets open source, et la [liste des appareils] le dit quand c'est le cas.
+Ces projets s'entraident
+Une bonne partie de ce que BatteryHub sait des appareils vient d'autres projets open source, dont plusieurs des applis ci-dessus. La liste des appareils cite la source de chacun.
+Niveau de batterie {B} dans la barre des tâches Windows : BatteryHub
+La batterie de {B} dans la barre des tâches Windows. Modèles, connexions et limites connues.
+Batterie {B} dans la barre des tâches
+BatteryHub affiche la batterie des souris, claviers et casques Logitech à côté de l'horloge de Windows. Il est gratuit et interroge directement le récepteur ou le câble.
+Ce qu'il lit
+*Souris et claviers.* La plupart des modèles sans fil Logitech parlent HID++, le protocole de Logitech. BatteryHub le lit par les récepteurs Unifying, Bolt et LIGHTSPEED, le Bluetooth et le câble USB. Cela couvre toute une famille : votre souris peut donc marcher sans être citée plus bas.
+*Casques.* Chaque casque G et ASTRO annonce son niveau à sa façon, ils sont donc pris en charge modèle par modèle. Certains n'envoient qu'une tension, que BatteryHub convertit en pourcentage.
+Modèles connus par leur nom
+Bon à savoir
+*G435 :* aucun de ses deux dongles ne dit quand il charge. BatteryHub voit la tension monter et l'affiche comme une charge, c'est donc une estimation.
+*Ancien dongle G435 (046D:0ACB) :* le lire coupe le son du casque pendant environ 0,6 seconde. BatteryHub ne le lit donc que si rien n'est en lecture et que le micro est silencieux. En attendant, vous voyez le dernier niveau.
+*G325 LIGHTSPEED et ASTRO A50 X :* lus comme d'autres applis open source l'ont confirmé, pas encore essayés avec BatteryHub sur le casque lui-même.
+*Le DPI de la souris* peut s'afficher à côté de la batterie sur la carte au survol, tant que la souris est réveillée.
+Ce qui ne marche pas
+BatteryHub affiche la batterie des souris, claviers et casques Razer à côté de l'horloge de Windows. Il est gratuit et interroge directement le dongle ou le câble.
+*Souris et claviers.* Les souris, claviers et récepteurs sans fil Razer partagent un même type de requête, la plupart marchent donc sans être cités plus bas.
+*Casques.* BlackShark, Barracuda, Kraken et Nari répondent chacun différemment, certains même selon l'édition PC, Xbox ou PlayStation. Ils sont pris en charge un par un, d'après l'ID USB du dongle.
+*BlackShark V2 Pro (2023) :* le dongle doit changer de mode un instant. BatteryHub ne le fait que si rien n'est en lecture et que le micro est silencieux, puis il le remet comme avant : le niveau peut donc dater de quelques minutes.
+*Kraken V3 Pro :* le niveau avance par pas de 10 %, et il n'y en a aucun tant que Razer Synapse est ouvert, car Synapse occupe le port par lequel on le lit.
+*Nari :* pas grossiers, et aucun niveau pendant la charge.
+*Wolverine V3 Pro :* lue en mode PC seulement. En mode Xbox, elle ne donne aucun niveau.
+*Pas encore essayés avec BatteryHub sur le casque lui-même :* entre autres Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 et Nari Essential. Ils sont lus comme le documentent d'autres projets open source.
+*Les paliers de DPI* de nombreuses souris Razer se changent et se modifient depuis la carte au survol.
+BatteryHub affiche la batterie des casques SteelSeries Arctis, des GameBuds, des souris et des claviers à côté de l'horloge de Windows. Il est gratuit et interroge directement le dongle ou la station.
+*Casques.* La gamme Arctis, de l'Arctis 1 au Nova Elite. Sur les Nova Pro Wireless, Nova Pro Omni et Nova Elite, vous voyez aussi la batterie de rechange qui charge dans la station.
+*Écouteurs.* Les GameBuds annoncent la gauche et la droite séparément, et la barre des tâches peut montrer les deux.
+*Souris.* Les modèles sans fil Aerox, Prime et Rival.
+*Certains casques Arctis ne connaissent que les quarts.* Ils annoncent 25, 50, 75 ou 100 %, le chiffre fait donc de grands sauts. C'est ce qu'envoie le casque, pas un défaut de l'appli.
+*Apex Pro Mini Wireless :* pas de 5 %. BatteryHub ne fait qu'écouter ce qu'envoie le clavier et n'y écrit rien.
+*Deux claviers différents s'appellent Apex Pro TKL Wireless.* Celui dont le récepteur est 1038:1630 est lu, même si aucun propriétaire ne l'a encore confirmé ; celui en 1038:1632 ne l'est pas. Le Gestionnaire de périphériques de Windows montre l'ID.
+*Arctis Nova 7 WoW Edition et Prime Mini Wireless :* lus comme leurs modèles jumeaux, pas encore essayés sur les appareils eux-mêmes.
+BatteryHub affiche la batterie des souris Attack Shark à côté de l'horloge de Windows. Il est gratuit et interroge directement le récepteur 2,4 GHz.
+Tout dépend du récepteur
+Attack Shark construit ses souris sur des plateformes de plusieurs fabricants : deux modèles aux noms proches peuvent donc fonctionner différemment. BatteryHub connaît celles-ci :
+*Récepteur Xenta, 1D57:FA60 :* X1, X6 / R1, X11 et G3 Pro.
+*Récepteurs Rongyuan, 3151:… :* R3 et d'autres qui utilisent le pilote web d'Attack Shark.
+*Récepteur CompX, 3554:FB44 :* R11 Ultra, sur le récepteur et sur son câble.
+*Clavier X98, 1A2C:A034 :* niveau seulement, par son câble.
+Pour voir le vôtre, ouvrez le Gestionnaire de périphériques de Windows, trouvez le récepteur et regardez ses numéros d'identification du matériel : VID est la première moitié, PID la seconde.
+*G3 Pro sur son câble :* vous voyez qu'elle charge, mais pas de niveau. Branchée, la souris envoie toujours le même chiffre, BatteryHub ne l'affiche donc pas.
+*X2 Pro et X98 :* lus comme le documentent d'autres projets open source, pas encore essayés avec BatteryHub sur les appareils eux-mêmes.
+Le L80 Pro partage son ID USB avec plusieurs autres casques qui répondent autrement, un mauvais niveau pourrait donc s'afficher.

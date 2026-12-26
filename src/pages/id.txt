@@ -1,0 +1,85 @@
+Perbandingan BatteryHub dan aplikasi baterai lain untuk Windows
+Delapan aplikasi gratis yang menampilkan baterai mouse atau headset nirkabel di Windows, dibandingkan dengan BatteryHub: letak tampilan level, sistem, lisensi. Lengkap dengan sumber.
+BatteryHub dan aplikasi lain
+Beberapa aplikasi gratis menampilkan baterai mouse atau headset nirkabel di Windows. Halaman ini ditulis oleh pembuat BatteryHub, jadi setiap baris menautkan ke sumbernya.
+Dibaca dari halaman masing-masing proyek pada 26 Desember 2026. Aplikasi cepat berubah: jika ada yang sudah usang, beri tahu kami di [Discord].
+Aplikasi
+Letak tampilan level
+Berjalan di
+Yang perlu diketahui
+Lisensi
+[BatteryHub] (yang ini)
+Widget di bilah tugas, ikon di baki sistem jika tidak ada tempat
+Windows 10 dan 11, x64 dan ARM64
+{{SUP}} model dengan nama, 23 bahasa, riwayat 30 hari, add-on untuk musik, mikrofon, ping, dan beban PC
+Widget di bilah tugas atau ikon di baki sistem
+Windows 10 dan 11
+Versi asli C++ yang dilanjutkan oleh BatteryHub ini. Sekitar 350 KB dan, menurut pembuatnya, sekitar 2 MB memori
+Ikon cincin di baki sistem
+Windows 10 dan 11, x64
+Daftarnya menyebut untuk tiap perangkat apakah sudah diperiksa di perangkat keras asli. 12 bahasa
+Di samping jam, overlay di atas game
+Windows 10 dan 11, macOS 13 atau lebih baru
+Satu-satunya di sini yang juga punya versi Mac, dengan widget desktop
+Bilah tugas atau baki sistem
+Proyek Tiongkok yang mencakup banyak merek Tiongkok. Menyebut memori di bawah 5 MB saat diam
+Jendela dasbor dan ikon di baki sistem
+Proyek lain dengan nama yang hampir sama. Bisa mencari nilai baterai perangkat tak dikenal lewat pemindaian 30 detik
+Baki sistem, sisipan di bilah tugas, atau widget desktop
+Merek yang levelnya harus diminta tetap nonaktif sampai kamu mengaktifkannya
+Baki sistem, overlay di bilah tugas, atau widget desktop
+Dibuat untuk menemani dock MyDockFinder, tetap berjalan tanpanya. Halamannya berbahasa Mandarin
+Baki sistem dan cincin di tepi layar
+Masih beta. Menampilkan level saat perangkat menyala
+Mana yang dipilih
+*Kamu juga memakai Mac:* BatteryTray punya versi untuk keduanya.
+*Kamu hanya ingin ikon di baki sistem:* HaloBattery dan Battery Hub dibuat seputar itu. BatteryHub dibuat seputar bilah tugas.
+*Perangkatmu tidak ada di daftar mana pun:* pemindaian Battery Hub mungkin menemukannya. Di BatteryHub kamu bisa mengirim permintaan dari menu.
+*Kamu punya perangkat dari beberapa merek dan ingin semuanya di bilah tugas*, atau PC dengan prosesor ARM: untuk itulah BatteryHub dibuat.
+*Perangkatmu berfungsi di satu aplikasi tapi tidak di yang lain:* ini sering terjadi, karena tiap proyek menguji dengan perangkat keras berbeda. Mencoba dua aplikasi tidak dipungut biaya.
+Mengapa BatteryHub menyatakan menyebut perangkat terbanyak
+Pada 26 Desember 2026 kami menghitung model yang disebut tiap aplikasi dalam daftar publiknya, satu kali per model. BatteryHub {{VERSION}} menyebut {{SUP}}. Tidak satu pun dari 8 daftar lain yang kami hitung mencapai angka itu. Ini bukan jumlah perangkat yang diuji: banyak milik kami dibaca seperti yang didokumentasikan proyek sumber terbuka lain, dan [daftar perangkat] menyebutkannya di tempat yang sesuai.
+Proyek-proyek ini saling membantu
+Banyak yang diketahui BatteryHub tentang perangkat berasal dari proyek sumber terbuka lain, termasuk beberapa aplikasi di atas. Daftar perangkat menyebut sumber masing-masing.
+Level baterai {B} di bilah tugas Windows: BatteryHub
+Baterai {B} di bilah tugas Windows. Model, koneksi, dan batasan yang diketahui.
+Baterai {B} di bilah tugas
+BatteryHub menampilkan baterai mouse, keyboard, dan headset Logitech di samping jam Windows. Gratis, dan bertanya langsung ke penerima atau kabelnya.
+Yang dibaca
+*Mouse dan keyboard.* Sebagian besar model nirkabel Logitech memakai HID++, protokol milik Logitech sendiri. BatteryHub membacanya lewat penerima Unifying, Bolt, dan LIGHTSPEED, Bluetooth, dan kabel USB. Itu mencakup satu keluarga, jadi mouse-mu bisa berfungsi meski tidak disebut di bawah.
+*Headset.* Tiap headset G dan ASTRO melaporkan levelnya dengan cara sendiri, jadi didukung model demi model. Beberapa hanya mengirim tegangan, yang diubah BatteryHub menjadi persentase.
+Model yang dikenal dengan nama
+Perlu diketahui
+*G435:* tidak satu pun dari dua dongle-nya memberi tahu saat mengisi daya. BatteryHub melihat tegangan naik dan menampilkannya sebagai pengisian, jadi ini perkiraan.
+*Dongle G435 lama (046D:0ACB):* pembacaannya menghentikan suara headset sekitar 0,6 detik. Karena itu BatteryHub hanya membacanya saat tidak ada yang diputar dan mikrofon hening. Sampai saat itu kamu melihat level terakhir.
+*G325 LIGHTSPEED dan ASTRO A50 X:* dibaca seperti yang dipastikan aplikasi sumber terbuka lain, belum dicoba dengan BatteryHub pada headset-nya sendiri.
+*DPI mouse* bisa tampil di samping baterai pada kartu saat kursor diarahkan, selama mouse aktif.
+Yang tidak berfungsi
+BatteryHub menampilkan baterai mouse, keyboard, dan headset Razer di samping jam Windows. Gratis, dan bertanya langsung ke dongle atau kabelnya.
+*Mouse dan keyboard.* Mouse, keyboard, dan penerima nirkabel Razer memakai satu jenis permintaan, jadi sebagian besar berfungsi meski tidak disebut di bawah.
+*Headset.* BlackShark, Barracuda, Kraken, dan Nari menjawab dengan cara berbeda, beberapa bahkan antara edisi PC, Xbox, dan PlayStation. Didukung satu per satu, berdasarkan USB ID dongle-nya.
+*BlackShark V2 Pro (2023):* dongle harus berganti mode sebentar. BatteryHub melakukannya hanya saat tidak ada yang diputar dan mikrofon hening, lalu mengembalikannya, jadi levelnya bisa berumur beberapa menit.
+*Kraken V3 Pro:* level naik turun per 10 %, dan tidak ada sama sekali selama Razer Synapse berjalan, karena Synapse memegang port yang dipakai untuk membacanya.
+*Nari:* langkahnya kasar, dan tidak ada level saat mengisi daya.
+*Wolverine V3 Pro:* hanya dibaca dalam mode PC. Dalam mode Xbox tidak ada level.
+*Belum dicoba dengan BatteryHub pada headset-nya sendiri:* antara lain Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4, dan Nari Essential. Dibaca seperti yang didokumentasikan proyek sumber terbuka lain.
+*Tingkat DPI* pada banyak mouse Razer bisa diganti dan diubah dari kartu saat kursor diarahkan.
+BatteryHub menampilkan baterai headset SteelSeries Arctis, GameBuds, mouse, dan keyboard di samping jam Windows. Gratis, dan bertanya langsung ke dongle atau dok-nya.
+*Headset.* Lini Arctis dari Arctis 1 sampai Nova Elite. Pada Nova Pro Wireless, Nova Pro Omni, dan Nova Elite kamu juga melihat baterai cadangan yang mengisi di dok.
+*Earbud.* GameBuds melaporkan kiri dan kanan secara terpisah, dan bilah tugas bisa menampilkan keduanya.
+*Mouse.* Model nirkabel Aerox, Prime, dan Rival.
+*Beberapa headset Arctis hanya mengenal seperempat.* Laporannya 25, 50, 75, atau 100 %, jadi angkanya melompat jauh. Itulah yang dikirim headset, bukan kesalahan aplikasi.
+*Apex Pro Mini Wireless:* langkah 5 %. BatteryHub hanya mendengarkan yang dikirim keyboard dan tidak menulis apa pun ke dalamnya.
+*Dua keyboard berbeda bernama Apex Pro TKL Wireless.* Yang penerimanya 1038:1630 dibaca, meski belum ada pemilik yang memastikannya; yang 1038:1632 tidak. Pengelola Perangkat di Windows menampilkan ID-nya.
+*Arctis Nova 7 WoW Edition dan Prime Mini Wireless:* dibaca seperti model saudaranya, belum dicoba pada perangkatnya sendiri.
+BatteryHub menampilkan baterai mouse Attack Shark di samping jam Windows. Gratis, dan bertanya langsung ke penerima 2,4 GHz-nya.
+Tergantung penerimanya
+Attack Shark membuat mouse-nya di atas platform dari berbagai produsen, jadi dua model dengan nama mirip bisa bekerja dengan cara berbeda. BatteryHub mengenal yang ini:
+*Penerima Xenta, 1D57:FA60:* X1, X6 / R1, X11, dan G3 Pro.
+*Penerima Rongyuan, 3151:…:* R3 dan lainnya yang memakai driver web Attack Shark.
+*Penerima CompX, 3554:FB44:* R11 Ultra, lewat penerima dan lewat kabelnya.
+*Keyboard X98, 1A2C:A034:* hanya level, lewat kabelnya.
+Untuk melihat milikmu, buka Pengelola Perangkat di Windows, cari penerimanya, dan lihat ID perangkat kerasnya: VID adalah paruh pertama, PID paruh kedua.
+*G3 Pro dengan kabel:* kamu melihat bahwa dayanya terisi, tapi tidak ada level. Saat tersambung, mouse terus mengirim angka yang sama, jadi BatteryHub tidak menampilkannya.
+*X2 Pro dan X98:* dibaca seperti yang didokumentasikan proyek sumber terbuka lain, belum dicoba dengan BatteryHub pada perangkatnya sendiri.
+L80 Pro memakai USB ID yang sama dengan beberapa headset lain yang menjawab berbeda, jadi level yang salah bisa saja tampil.

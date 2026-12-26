@@ -133,15 +133,18 @@ for c,t in LANGS.items(): assert t.keys()==EN.keys(), (c,t.keys()^EN.keys())
 USED='recharge mouse headset keyboard controller earbuds now ago in fam sup uns'.split() # what app.js reads from T
 assert set(re.findall(r'\bT\.(\w+)',pathlib.Path('app.js').read_text(encoding='utf-8')))==set(USED)
 folder=lambda c:'' if c=='en' else c.lower()+'/'
-ADDRESS={'index':'','devices-list':'devices-list','privacy':'privacy','changelog':'changelog'} # the address of a page, without .html
+LABEL={'compare':'','logitech':'Logitech','razer':'Razer','steelseries':'SteelSeries','attack-shark':'Attack Shark'} # src/pages, in the order of the footer
+assert {p.stem for p in pathlib.Path('src/pages').glob('*.html')}==set(LABEL)
+ADDRESS={'index':'',**{p:p for p in ('devices-list','privacy','changelog',*LABEL)}} # the address of a page, without .html
 plain=lambda s:html.escape(html.unescape(re.sub(r'<[^>]+>','',s)))
 
 def meta(name,c,title,about):
-    url=lambda c:BASE+folder(c)+ADDRESS.get(name,name)
+    url=lambda c:BASE+folder(c)+ADDRESS[name]
     m=[f'<title>{plain(title)}</title>',f'<meta name="description" content="{plain(about)}">',f'<link rel="canonical" href="{url(c)}">']
-    if name in ADDRESS: m+=[f'<link rel="alternate" hreflang="{x}" href="{url(x)}">' for x in FLAGS]+[f'<link rel="alternate" hreflang="x-default" href="{url("en")}">']
+    m+=[f'<link rel="alternate" hreflang="{x}" href="{url(x)}">' for x in FLAGS]+[f'<link rel="alternate" hreflang="x-default" href="{url("en")}">']
     og=dict(type='website',site_name='BatteryHub',url=url(c),title=plain(title),description=plain(about),image=BASE+'img/og.jpg',**{'image:width':'1200','image:height':'630','image:alt':'BatteryHub'})
     m+=[f'<meta property="og:{k}" content="{v}">' for k,v in og.items()]+['<meta name="twitter:card" content="summary_large_image">']
+    if c=='en': m.insert(0,ferloom.saved(FLAGS))
     if name=='index':
         app={'@context':'https://schema.org','@type':'SoftwareApplication','name':'BatteryHub','url':url(c),'description':html.unescape(plain(about)),'inLanguage':c,'image':BASE+'img/og.jpg',
             'applicationCategory':'UtilitiesApplication','operatingSystem':'Windows 10, Windows 11','processorRequirements':'x64, ARM64','softwareVersion':LISTED.lstrip('v'),
@@ -150,22 +153,36 @@ def meta(name,c,title,about):
         m.append('<script type="application/ld+json">'+json.dumps(app,ensure_ascii=False).replace('<','\\u003c')+'</script>')
     return '\n'.join(m)
 
-PAGES=sorted(p.stem for p in pathlib.Path('src/pages').glob('*.html')) # in English only: long texts nobody here can check in 23 languages
-LABEL={'compare':'BatteryHub and other apps','logitech':'Logitech','razer':'Razer','steelseries':'SteelSeries','attack-shark':'Attack Shark'}
-assert set(PAGES)==set(LABEL)
-MORE='<p>'+''.join(f'<a href="{p}.html">{LABEL[p]}</a>' for p in LABEL)+'</p>\n'
+# src/pages/<page>.html is the English text; <code>.txt holds its translation, one line per text in the order below: every text once, the title, description and h1 of the brand pages as one with {B}.
+TEXT=re.compile(r'(?s)(<(h1|h2|p|li|td|th)\b[^>]*>)(.*?)(?=</\2>)')
+SAME=re.compile(r'<a [^>]*>[^<]*</a>|A?GPL-3\.0|MIT|Windows 11|<b>B6A4:4001:</b> X2 Pro\.') # names and licences stay as they are
+def english(p): return pathlib.Path(f'src/pages/{p}.html').read_text(encoding='utf-8').split('\n',2)
+def slot(p,tag,s): return '{B} '+tag if LABEL[p] and tag in ('title','about','h1') else s
+ORDER=list(dict.fromkeys(k for p in LABEL for t,a,body in [english(p)] for k in [slot(p,'title',t),slot(p,'about',a)]+[slot(p,m[2],m[3]) for m in TEXT.finditer(body)] if not SAME.fullmatch(k)))
+def said(c):
+    l=pathlib.Path(f'src/pages/{c}.txt').read_text(encoding='utf-8').splitlines(); assert len(l)==len(ORDER),(c,len(l),len(ORDER)); return dict(zip(ORDER,l))
+SAID={c:said(c) for c in FLAGS if c!='en'}
+def page(p,c): # title, description, body
+    t,a,body=english(p)
+    if c=='en': return t,a,body
+    def say(tag,s):
+        if SAME.fullmatch(s): return s
+        k=slot(p,tag,s); links=re.findall(r'<a [^>]*>',s); out,n=re.subn(r'\*([^*]+)\*',r'<b>\1</b>',html.escape(SAID[c][k].replace('{B}',LABEL[p]),quote=False))
+        assert (n,len(re.findall(r'\[[^\]]+\]',out)))==(s.count('<b>'),len(links)),(c,s)
+        return re.sub(r'\[([^\]]+)\]',lambda m:links.pop(0)+m[1]+'</a>',out)
+    return say('title',t),say('about',a),TEXT.sub(lambda m:m[1]+say(m[2],m[3]),body)
+def more(c): return '<p>'+''.join(f'<a href="{p}.html">{b or re.search("<h1>(.+?)</h1>",page(p,c)[2])[1]}</a>' for p,b in LABEL.items())+'</p>\n'
 for b in LABEL.values():
     if b in brands: fill['BRAND_'+b]=group(b).replace('<details class="dev">','<details class="dev" open>',1); fill['NO_'+b]='<ul class="models no">'+''.join(f'<li class="model"><b>{md(m)}</b>{t}</li>' for m,t in cannot[b].values())+'</ul>'
 
 def write(name,c,src,title,about):
     t=LANGS[c]; up='../' if folder(c) else ''
-    other=lambda x:name if name in ADDRESS or x==c else 'index' if name=='compare' else 'devices-list' # a page in English only sends other languages to the nearest page they have
-    here={**fill,'CHANGES':changelog.page(rel,c) if name=='changelog' else '','DONATE':DONATE if c=='en' else f'https://ferloom.lol/{folder(c)}donate/','LANG':c,'UP':up,'H1':t['h1'],'FLAG':str(FLAGS.index(c)),'META':meta(name,c,title,about),'MORE':MORE if c=='en' else '',
+    here={**fill,'CHANGES':changelog.page(rel,c) if name=='changelog' else '','DONATE':DONATE if c=='en' else f'https://ferloom.lol/{folder(c)}donate/','LANG':c,'UP':up,'H1':t['h1'],'FLAG':str(FLAGS.index(c)),'META':meta(name,c,title,about),'MORE':more(c),
         'T':json.dumps({k:t[k] for k in USED},ensure_ascii=False).replace('<','\\u003c'),
-        'LANGS':''.join(f'<a href="{up}{folder(x)}{other(x)}.html" lang="{x}" hreflang="{x}" data-offer="{html.escape("|".join(LANGS[x][k] for k in ("offer","offery","offern")))}"{" aria-current=true" if x==c else ""}><i class="flag" style="--f:{FLAGS.index(x)}"></i>{LANGS[x]["@name"]}</a>' for x in ['en']+[x for x in FLAGS if x!='en'])}
+        'LANGS':''.join(f'<a href="{up}{folder(x)}{name}.html" lang="{x}" hreflang="{x}" data-offer="{html.escape("|".join(LANGS[x][k] for k in ("offer","offery","offern")))}"{" aria-current=true" if x==c else ""}><i class="flag" style="--f:{FLAGS.index(x)}"></i>{LANGS[x]["@name"]}</a>' for x in ['en']+[x for x in FLAGS if x!='en'])}
     s=pathlib.Path(src).read_text(encoding='utf-8')
     for part in ('head','footer'): s=s.replace('{{'+part+'}}',pathlib.Path(f'src/{part}.html').read_text(encoding='utf-8'))
-    if name in LABEL: s=s.replace('{{BODY}}',pathlib.Path(f'src/pages/{name}.html').read_text(encoding='utf-8').split('\n',2)[2])
+    if name in LABEL: s=s.replace('{{BODY}}',page(name,c)[2])
     s=re.sub(r'\{\{([\w ]+)\}\}',lambda m:here[m[1]],s)
     s=re.sub(r'(<(\w+)[^>]*? data-t="(\w+)"[^>]*>)(?=</\2>)',lambda m:m[1]+t[m[3]],s)
     s=re.sub(r'data-ta="([^"]+)"',lambda m:m[0]+''.join(' {}="{}"'.format(a,html.escape(t[k])) for a,k in (p.split('=') for p in m[1].split())),s)
@@ -177,11 +194,11 @@ for c,t in LANGS.items():
     write('devices-list',c,'src/devices-list.html',t['dtitle'],t['ds'])
     write('changelog',c,'src/changelog.html',t['chh']+': BatteryHub',t['chs'])
     write('privacy',c,'src/privacy.html',t['pvh']+': BatteryHub, ferloom.lol',t['pvs'])
-for p in PAGES: write(p,'en','src/page.html',*pathlib.Path(f'src/pages/{p}.html').read_text(encoding='utf-8').split('\n',2)[:2])
+    for p in LABEL: write(p,c,'src/page.html',*page(p,c)[:2])
 
 alt=lambda a:''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}{folder(x)}{a}"/>' for x in FLAGS)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{a}"/>'
 pathlib.Path('sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-    +''.join(f'<url><loc>{BASE}{folder(c)}{a}</loc>{alt(a)}</url>\n' for a in ADDRESS.values() for c in FLAGS)+''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in PAGES)+'</urlset>\n',encoding='utf-8')
+    +''.join(f'<url><loc>{BASE}{folder(c)}{a}</loc>{alt(a)}</url>\n' for a in ADDRESS.values() for c in FLAGS)+'</urlset>\n',encoding='utf-8')
 # Cloudflare may put its own text above it, see README.md.
 pathlib.Path('robots.txt').write_text(f'User-agent: *\nAllow: /\n\nUser-agent: Baiduspider\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n',encoding='utf-8')
 ferloom.build(LANGS,FLAGS,folder,S)

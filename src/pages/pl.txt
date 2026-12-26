@@ -1,0 +1,85 @@
+BatteryHub i inne apki do baterii na Windows: porównanie
+Osiem darmowych apek, które pokazują baterię bezprzewodowej myszy lub słuchawek w Windows, w porównaniu z BatteryHub: gdzie widać poziom, systemy, licencja. Ze źródłami.
+BatteryHub i inne apki
+Kilka darmowych apek pokazuje w Windows baterię bezprzewodowej myszy lub słuchawek. Tę stronę piszą twórcy BatteryHub, dlatego każdy wiersz prowadzi do źródła.
+Przeczytane na stronach samych projektów 26 grudnia 2026. Apki szybko się zmieniają: jeśli coś jest nieaktualne, napisz na [Discordzie].
+Apka
+Gdzie widać poziom
+Działa na
+Warto wiedzieć
+Licencja
+[BatteryHub] (ta)
+Widżet na pasku zadań, a gdy nie ma miejsca, ikona w zasobniku
+Windows 10 i 11, x64 i ARM64
+{{SUP}} modeli z nazwy, 23 języki, 30 dni historii, dodatki do muzyki, mikrofonu, pingu i obciążenia komputera
+Widżet na pasku zadań albo ikona w zasobniku
+Windows 10 i 11
+Oryginał w C++, który ten BatteryHub kontynuuje. Około 350 KB i, według autora, około 2 MB pamięci
+Ikony z pierścieniem w zasobniku
+Windows 10 i 11, x64
+Lista urządzeń mówi przy każdym, czy sprawdzono je na prawdziwym sprzęcie. 12 języków
+Obok zegara, nakładka nad grami
+Windows 10 i 11, macOS 13 lub nowszy
+Jedyna tutaj, która ma też wersję na Maca, z widżetami na pulpicie
+Pasek zadań lub zasobnik
+Chiński projekt, który obsługuje wiele chińskich marek. Podaje poniżej 5 MB pamięci w spoczynku
+Okno z przeglądem i ikony w zasobniku
+Inny projekt o prawie tej samej nazwie. Umie szukać wartości baterii nieznanego urządzenia w 30-sekundowym skanie
+Zasobnik, wstawka w pasku zadań lub widżet na pulpicie
+Marki, które trzeba zapytać o poziom, są wyłączone, dopóki ich nie włączysz
+Zasobnik, nakładka na pasku zadań lub widżet na pulpicie
+Zrobiona do pary z dokiem MyDockFinder, działa też bez niego. Jej strona jest po chińsku
+Zasobnik i pierścienie przy krawędzi ekranu
+W wersji beta. Pokazuje poziom, gdy urządzenie się włącza
+Którą wybrać
+*Używasz też Maca:* BatteryTray ma wersję na oba systemy.
+*Chcesz tylko ikonę w zasobniku:* HaloBattery i Battery Hub są zbudowane wokół niej. BatteryHub jest zbudowany wokół paska zadań.
+*Twojego urządzenia nie ma na żadnej liście:* może je znaleźć skan w Battery Hub. W BatteryHub możesz wysłać prośbę z menu.
+*Masz urządzenia kilku producentów i chcesz je widzieć na pasku zadań* albo masz komputer z procesorem ARM: do tego powstał BatteryHub.
+*Twoje urządzenie działa w jednej apce, a w innej nie:* to częste, bo każdy projekt testuje na innym sprzęcie. Wypróbowanie dwóch nic nie kosztuje.
+Dlaczego BatteryHub mówi, że zna najwięcej urządzeń
+26 grudnia 2026 policzyliśmy modele, które każda apka wymienia na swojej publicznej liście, każdy model raz. BatteryHub {{VERSION}} wymienia {{SUP}}. Żadna z 8 pozostałych list, które policzyliśmy, nie doszła do tej liczby. To nie jest liczba przetestowanych urządzeń: wiele z naszych odczytujemy tak, jak opisują je inne otwarte projekty, i [lista urządzeń] mówi o tym tam, gdzie to prawda.
+Te projekty sobie pomagają
+Dużo z tego, co BatteryHub wie o urządzeniach, pochodzi z innych otwartych projektów, także z kilku apek powyżej. Lista urządzeń podaje źródło każdego z nich.
+Poziom baterii {B} na pasku zadań Windows: BatteryHub
+Bateria {B} na pasku zadań Windows. Modele, połączenia i znane ograniczenia.
+Bateria {B} na pasku zadań
+BatteryHub pokazuje baterię myszy, klawiatur i słuchawek Logitech obok zegara Windows. Jest darmowy i pyta o nią sam odbiornik lub kabel.
+Co odczytuje
+*Myszy i klawiatury.* Większość bezprzewodowych modeli Logitech używa HID++, własnego protokołu Logitech. BatteryHub czyta go przez odbiorniki Unifying, Bolt i LIGHTSPEED, przez Bluetooth i kabel USB. To cała rodzina, więc Twoja mysz może działać, nawet jeśli nie ma jej niżej z nazwy.
+*Słuchawki.* Każde słuchawki G i ASTRO podają poziom na swój sposób, więc obsługujemy je model po modelu. Niektóre wysyłają tylko napięcie, które BatteryHub przelicza na procenty.
+Modele znane z nazwy
+Dobrze wiedzieć
+*G435:* żaden z dwóch odbiorników nie mówi, że trwa ładowanie. BatteryHub widzi, że napięcie rośnie, i pokazuje to jako ładowanie, więc jest to szacunek.
+*Starszy odbiornik G435 (046D:0ACB):* odczyt przerywa dźwięk w słuchawkach na około 0,6 sekundy. Dlatego BatteryHub czyta go tylko wtedy, gdy nic nie gra, a mikrofon milczy. Do tego czasu widzisz ostatni poziom.
+*G325 LIGHTSPEED i ASTRO A50 X:* odczytywane tak, jak potwierdziły to inne otwarte apki, jeszcze niesprawdzone z BatteryHub na samych słuchawkach.
+*DPI myszy* może być widoczne obok baterii na karcie po najechaniu, gdy mysz nie śpi.
+Co nie działa
+BatteryHub pokazuje baterię myszy, klawiatur i słuchawek Razer obok zegara Windows. Jest darmowy i pyta o nią sam odbiornik lub kabel.
+*Myszy i klawiatury.* Bezprzewodowe myszy, klawiatury i odbiorniki Razer używają jednego rodzaju zapytania, więc większość działa, nawet jeśli nie ma ich niżej z nazwy.
+*Słuchawki.* BlackShark, Barracuda, Kraken i Nari odpowiadają każde inaczej, niektóre nawet inaczej w wersji na PC, Xbox i PlayStation. Obsługujemy je po kolei, według USB ID odbiornika.
+*BlackShark V2 Pro (2023):* odbiornik musi na chwilę zmienić tryb. BatteryHub robi to tylko wtedy, gdy nic nie gra, a mikrofon milczy, i potem przywraca poprzedni, więc poziom może być sprzed kilku minut.
+*Kraken V3 Pro:* poziom zmienia się co 10 %, a gdy działa Razer Synapse, nie ma go wcale, bo Synapse zajmuje port, z którego się go czyta.
+*Nari:* duże skoki i brak poziomu podczas ładowania.
+*Wolverine V3 Pro:* odczyt tylko w trybie PC. W trybie Xbox nie podaje poziomu.
+*Jeszcze niesprawdzone z BatteryHub na samych słuchawkach:* między innymi Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 i Nari Essential. Odczytujemy je tak, jak opisują to inne otwarte projekty.
+*Stopnie DPI* wielu myszy Razer można przełączać i zmieniać z karty po najechaniu.
+BatteryHub pokazuje baterię słuchawek SteelSeries Arctis, GameBuds, myszy i klawiatur obok zegara Windows. Jest darmowy i pyta o nią sam odbiornik lub stację.
+*Słuchawki.* Seria Arctis od Arctis 1 do Nova Elite. W Nova Pro Wireless, Nova Pro Omni i Nova Elite widać też zapasową baterię ładującą się w stacji.
+*Słuchawki douszne.* GameBuds podają lewą i prawą osobno, a pasek zadań może pokazać obie.
+*Myszy.* Bezprzewodowe modele Aerox, Prime i Rival.
+*Niektóre słuchawki Arctis znają tylko ćwiartki.* Podają 25, 50, 75 lub 100 %, więc liczba skacze. Tyle wysyłają słuchawki, to nie błąd apki.
+*Apex Pro Mini Wireless:* poziom co 5 %. BatteryHub tylko słucha tego, co wysyła klawiatura, i nic do niej nie zapisuje.
+*Dwie różne klawiatury nazywają się Apex Pro TKL Wireless.* Ta z odbiornikiem 1038:1630 jest odczytywana, choć żaden właściciel jeszcze tego nie potwierdził; ta z 1038:1632 nie. ID pokazuje Menedżer urządzeń w Windows.
+*Arctis Nova 7 WoW Edition i Prime Mini Wireless:* odczytywane jak ich bliźniacze modele, jeszcze niesprawdzone na samych urządzeniach.
+BatteryHub pokazuje baterię myszy Attack Shark obok zegara Windows. Jest darmowy i pyta o nią sam odbiornik 2,4 GHz.
+Zależy od odbiornika
+Attack Shark buduje myszy na platformach różnych producentów, więc dwa modele o podobnych nazwach mogą działać zupełnie inaczej. BatteryHub zna te:
+*Odbiornik Xenta, 1D57:FA60:* X1, X6 / R1, X11 i G3 Pro.
+*Odbiorniki Rongyuan, 3151:…:* R3 i inne, które używają sterownika Attack Shark w przeglądarce.
+*Odbiornik CompX, 3554:FB44:* R11 Ultra, przez odbiornik i przez kabel.
+*Klawiatura X98, 1A2C:A034:* tylko poziom, przez kabel.
+Żeby sprawdzić swój, otwórz Menedżer urządzeń w Windows, znajdź odbiornik i zobacz jego identyfikatory sprzętu: VID to pierwsza połowa, PID druga.
+*G3 Pro na kablu:* widać, że się ładuje, ale nie widać poziomu. Podłączona mysz wysyła ciągle tę samą liczbę, więc BatteryHub jej nie pokazuje.
+*X2 Pro i X98:* odczytywane tak, jak opisują to inne otwarte projekty, jeszcze niesprawdzone z BatteryHub na samych urządzeniach.
+L80 Pro ma to samo USB ID co kilka innych słuchawek, które odpowiadają inaczej, więc mógłby się pokazać zły poziom.

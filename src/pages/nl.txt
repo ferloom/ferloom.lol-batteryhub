@@ -1,0 +1,85 @@
+BatteryHub en andere batterij-apps voor Windows vergeleken
+Acht gratis apps die op Windows de batterij van een draadloze muis of headset tonen, vergeleken met BatteryHub: waar je het niveau ziet, systemen, licentie. Met bronnen.
+BatteryHub en andere apps
+Meerdere gratis apps tonen op Windows de batterij van een draadloze muis of headset. Deze pagina is geschreven door de makers van BatteryHub, daarom verwijst elke regel naar zijn bron.
+Gelezen op de eigen pagina van elk project op 26 december 2026. Apps veranderen snel: klopt er iets niet meer, laat het weten op [Discord].
+App
+Waar je het niveau ziet
+Werkt op
+Goed om te weten
+Licentie
+[BatteryHub] (deze)
+Widget op de taakbalk, pictogram in het systeemvak als er geen ruimte is
+Windows 10 en 11, x64 en ARM64
+{{SUP}} modellen bij naam, 23 talen, 30 dagen geschiedenis, add-ons voor muziek, microfoon, ping en pc-belasting
+Widget op de taakbalk of pictogram in het systeemvak
+Windows 10 en 11
+Het C++-origineel waarop deze BatteryHub voortbouwt. Ongeveer 350 KB en volgens de maker ongeveer 2 MB geheugen
+Ringpictogrammen in het systeemvak
+Windows 10 en 11, x64
+De apparatenlijst zegt per apparaat of het op echte hardware is gecontroleerd. 12 talen
+Naast de klok, overlay over games
+Windows 10 en 11, macOS 13 of nieuwer
+De enige hier die er ook voor de Mac is, met bureaubladwidgets
+Taakbalk of systeemvak
+Een Chinees project dat veel Chinese merken dekt. Noemt minder dan 5 MB geheugen in rust
+Overzichtsvenster en pictogrammen in het systeemvak
+Een ander project met bijna dezelfde naam. Kan in een scan van 30 seconden zoeken naar de batterijwaarde van een onbekend apparaat
+Systeemvak, ingreep in de taakbalk of bureaubladwidget
+Merken die om hun niveau gevraagd moeten worden, staan uit tot je ze aanzet
+Systeemvak, overlay op de taakbalk of bureaubladwidget
+Gemaakt voor bij het dock MyDockFinder, werkt ook zonder. De pagina is in het Chinees
+Systeemvak en ringen aan de schermrand
+In bèta. Toont het niveau als een apparaat aangaat
+Welke kies je?
+*Je gebruikt ook een Mac:* BatteryTray is er voor allebei.
+*Je wilt alleen een pictogram in het systeemvak:* daar zijn HaloBattery en Battery Hub omheen gebouwd. BatteryHub is om de taakbalk heen gebouwd.
+*Je apparaat staat in geen enkele lijst:* de scan van Battery Hub vindt het misschien. In BatteryHub kun je vanuit het menu een verzoek sturen.
+*Je hebt apparaten van meerdere merken en wilt ze op de taakbalk*, of een pc met ARM-processor: daar is BatteryHub voor gemaakt.
+*Je apparaat werkt in de ene app en niet in de andere:* dat komt vaak voor, want elk project test met andere hardware. Er twee proberen kost niets.
+Waarom BatteryHub zegt dat het de meeste apparaten noemt
+Op 26 december 2026 telden we de modellen die elke app in zijn openbare lijst noemt, elk model één keer. BatteryHub {{VERSION}} noemt er {{SUP}}. Geen van de 8 andere lijsten die we telden haalde dat aantal. Het is geen aantal geteste apparaten: veel van de onze worden gelezen zoals andere opensourceprojecten het beschrijven, en de [apparatenlijst] zegt het waar dat zo is.
+Deze projecten helpen elkaar
+Veel van wat BatteryHub over apparaten weet, komt uit ander opensourcewerk, ook uit meerdere apps hierboven. De apparatenlijst noemt van elk apparaat de bron.
+{B}-batterijniveau op de Windows-taakbalk: BatteryHub
+De batterij van {B} op de Windows-taakbalk. Modellen, verbindingen en bekende beperkingen.
+{B}-batterij op de taakbalk
+BatteryHub toont de batterij van muizen, toetsenborden en headsets van Logitech naast de Windows-klok. Het is gratis en vraagt het aan de ontvanger of de kabel zelf.
+Wat het leest
+*Muizen en toetsenborden.* De meeste draadloze Logitech-modellen spreken HID++, het eigen protocol van Logitech. BatteryHub leest dat via Unifying-, Bolt- en LIGHTSPEED-ontvangers, Bluetooth en de USB-kabel. Dat dekt een hele familie, dus je muis kan werken zonder dat hij hieronder staat.
+*Headsets.* Elke G- en ASTRO-headset meldt zijn niveau op een eigen manier, dus ze worden model voor model ondersteund. Sommige sturen alleen een spanning, die BatteryHub omzet in een percentage.
+Modellen bij naam bekend
+Goed om te weten
+*G435:* geen van de twee dongles zegt wanneer hij laadt. BatteryHub ziet de spanning stijgen en toont dat als laden, het is dus een schatting.
+*Oudere G435-dongle (046D:0ACB):* uitlezen onderbreekt het geluid van de headset ongeveer 0,6 seconde. BatteryHub leest hem daarom alleen als er niets speelt en de microfoon stil is. Tot dan zie je het laatste niveau.
+*G325 LIGHTSPEED en ASTRO A50 X:* gelezen zoals andere opensource-apps het hebben bevestigd, nog niet met BatteryHub op de headset zelf geprobeerd.
+*De DPI van de muis* kan naast de batterij staan op de kaart die verschijnt als je eroverheen beweegt, zolang de muis wakker is.
+Wat niet werkt
+BatteryHub toont de batterij van muizen, toetsenborden en headsets van Razer naast de Windows-klok. Het is gratis en vraagt het aan de dongle of de kabel zelf.
+*Muizen en toetsenborden.* Draadloze muizen, toetsenborden en ontvangers van Razer delen één soort verzoek, dus de meeste werken zonder dat ze hieronder staan.
+*Headsets.* BlackShark, Barracuda, Kraken en Nari antwoorden elk anders, sommige zelfs per pc-, Xbox- en PlayStation-uitvoering. Ze worden één voor één ondersteund, op basis van de USB-ID van de dongle.
+*BlackShark V2 Pro (2023):* de dongle moet even van modus wisselen. BatteryHub doet dat alleen als er niets speelt en de microfoon stil is, en zet hem daarna terug. Het niveau kan dus een paar minuten oud zijn.
+*Kraken V3 Pro:* het niveau gaat in stappen van 10 % en ontbreekt zolang Razer Synapse draait, omdat Synapse de poort bezet waarlangs het wordt gelezen.
+*Nari:* grove stappen en geen niveau tijdens het laden.
+*Wolverine V3 Pro:* alleen gelezen in pc-modus. In Xbox-modus geeft hij geen niveau.
+*Nog niet met BatteryHub op de headset zelf geprobeerd:* onder andere Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 en Nari Essential. Ze worden gelezen zoals andere opensourceprojecten het beschrijven.
+*DPI-stappen* van veel Razer-muizen kun je wisselen en aanpassen op de kaart die verschijnt als je eroverheen beweegt.
+BatteryHub toont de batterij van SteelSeries Arctis-headsets, GameBuds, muizen en toetsenborden naast de Windows-klok. Het is gratis en vraagt het aan de dongle of het dock zelf.
+*Headsets.* De Arctis-reeks van de Arctis 1 tot de Nova Elite. Bij de Nova Pro Wireless, Nova Pro Omni en Nova Elite zie je ook de reservebatterij die in het dock laadt.
+*Oordopjes.* GameBuds melden links en rechts apart, en de taakbalk kan beide tonen.
+*Muizen.* Draadloze modellen van Aerox, Prime en Rival.
+*Sommige Arctis-headsets kennen alleen kwarten.* Ze melden 25, 50, 75 of 100 %, dus het getal maakt grote sprongen. Dat stuurt de headset, het is geen fout van de app.
+*Apex Pro Mini Wireless:* stappen van 5 %. BatteryHub luistert alleen naar wat het toetsenbord stuurt en schrijft er niets naartoe.
+*Twee verschillende toetsenborden heten Apex Pro TKL Wireless.* Dat met ontvanger 1038:1630 wordt gelezen, al heeft nog geen eigenaar het bevestigd; dat met 1038:1632 niet. Apparaatbeheer in Windows toont de ID.
+*Arctis Nova 7 WoW Edition en Prime Mini Wireless:* gelezen zoals hun zustermodellen, nog niet op de apparaten zelf geprobeerd.
+BatteryHub toont de batterij van Attack Shark-muizen naast de Windows-klok. Het is gratis en vraagt het aan de 2,4GHz-ontvanger zelf.
+Het hangt af van de ontvanger
+Attack Shark bouwt zijn muizen op platforms van verschillende makers, dus twee modellen met bijna dezelfde naam kunnen heel anders werken. BatteryHub kent deze:
+*Xenta-ontvanger, 1D57:FA60:* X1, X6 / R1, X11 en G3 Pro.
+*Rongyuan-ontvangers, 3151:…:* R3 en andere die het webstuurprogramma van Attack Shark gebruiken.
+*CompX-ontvanger, 3554:FB44:* R11 Ultra, via de ontvanger en via de kabel.
+*X98-toetsenbord, 1A2C:A034:* alleen het niveau, via de kabel.
+Wil je de jouwe zien, open dan Apparaatbeheer in Windows, zoek de ontvanger en bekijk de hardware-id's: VID is de eerste helft, PID de tweede.
+*G3 Pro aan de kabel:* je ziet dat hij laadt, maar geen niveau. Ingeplugd blijft de muis hetzelfde getal sturen, dus BatteryHub toont het niet.
+*X2 Pro en X98:* gelezen zoals andere opensourceprojecten het beschrijven, nog niet met BatteryHub op de apparaten zelf geprobeerd.
+De L80 Pro deelt zijn USB-ID met meerdere andere headsets die anders antwoorden, dus er zou een verkeerd niveau kunnen verschijnen.

@@ -7,10 +7,11 @@ const root = document.documentElement;
 // ---- language: a page each. LANG, T (the texts this script needs), UP (the way to img and vid) and V come from the head ----
 const LOCALE = LANG + '-u-nu-latn', num = n => n.toLocaleString(LOCALE);
 // A page in another language than the browser's asks, in the browser's language, whether to switch. Never by itself: a search engine must see every page as it is.
-const settled = () => { try { localStorage.setItem('langset', 1); } catch {} };
-$$('#langs a').forEach(a => a.addEventListener('click', settled));
+// The answer is kept, and an address without a language then opens in it: saved() in ferloom.py. Until 27 December 2026 only a 1 was kept, so those are asked once more.
+const settled = l => { try { localStorage.setItem('langset', l); } catch {} };
+$$('#langs a').forEach(a => a.addEventListener('click', () => settled(a.lang)));
 (() => {
-  try { if (localStorage.getItem('langset')) return; } catch {}
+  try { if (localStorage.getItem('langset')?.length > 1) return; } catch {}
   for (const l of navigator.languages) {
     const c = /^zh/i.test(l) ? (/tw|hk|mo|hant/i.test(l) ? 'zh-TW' : 'zh-CN') : /^pt/i.test(l) ? 'pt-BR' : l.slice(0, 2).toLowerCase();
     const a = $(`#langs [lang="${c}"]`);
@@ -39,8 +40,8 @@ $$('#langs a').forEach(a => a.addEventListener('click', settled));
       box.animate([{ transform: `translateY(${y}px) scale(.4)` }, { transform: 'none' }], { duration: 640, delay: 1400, easing: 'cubic-bezier(.3,0,.3,1.15)', fill: 'backwards' });
     }
     // Out: back into a drop, which flies to the flag in the top bar, where the language can be changed later.
-    const leave = async then => {
-      settled(); box.inert = true;
+    const leave = async (l, then) => {
+      settled(l); box.inert = true;
       if (!calm) {
         const size = full(), end = { fill: 'forwards' }, b = box.getBoundingClientRect();
         box.getAnimations({ subtree: true }).forEach(x => x.cancel()); inner.style.width = size.width;
@@ -53,8 +54,8 @@ $$('#langs a').forEach(a => a.addEventListener('click', settled));
       }
       box.remove(); then?.();
     };
-    stay.onclick = () => leave();
-    go.onclick = e => { settled(); if (!(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); leave(() => { $('.pick .flag').style.cssText = a.firstChild.style.cssText; location.href = go.href; }); } };
+    stay.onclick = () => leave(LANG);
+    go.onclick = e => { settled(c); if (!(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); leave(c, () => { $('.pick .flag').style.cssText = a.firstChild.style.cssText; location.href = go.href; }); } };
     return;
   }
 })();

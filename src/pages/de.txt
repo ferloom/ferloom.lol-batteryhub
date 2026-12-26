@@ -1,0 +1,85 @@
+BatteryHub und andere Akku-Apps für Windows im Vergleich
+Acht kostenlose Apps, die unter Windows den Akku einer kabellosen Maus oder eines Headsets zeigen, im Vergleich mit BatteryHub: wo der Stand steht, Systeme, Lizenz. Mit Quellen.
+BatteryHub und andere Apps
+Mehrere kostenlose Apps zeigen unter Windows den Akku einer kabellosen Maus oder eines Headsets. Diese Seite schreiben die Macher von BatteryHub, deshalb verweist jede Zeile auf ihre Quelle.
+Am 26. Dezember 2026 auf den Seiten der Projekte selbst nachgelesen. Apps ändern sich schnell: Wenn etwas veraltet ist, sag es uns auf [Discord].
+App
+Wo man den Stand sieht
+Läuft auf
+Gut zu wissen
+Lizenz
+[BatteryHub] (diese hier)
+Widget in der Taskleiste, Symbol im Infobereich, wenn kein Platz ist
+Windows 10 und 11, x64 und ARM64
+{{SUP}} Modelle mit Namen, 23 Sprachen, 30 Tage Verlauf, Add-ons für Musik, Mikrofon, Ping und PC-Auslastung
+Widget in der Taskleiste oder Symbol im Infobereich
+Windows 10 und 11
+Das C++-Original, das dieses BatteryHub fortführt. Etwa 350 KB und nach eigener Angabe etwa 2 MB Arbeitsspeicher
+Ringsymbole im Infobereich
+Windows 10 und 11, x64
+Die Geräteliste sagt bei jedem Gerät, ob es an echter Hardware geprüft wurde. 12 Sprachen
+Neben der Uhr, Overlay über Spielen
+Windows 10 und 11, macOS 13 oder neuer
+Die einzige hier, die es auch für den Mac gibt, mit Desktop-Widgets
+Taskleiste oder Infobereich
+Ein chinesisches Projekt, das viele chinesische Marken abdeckt. Nennt unter 5 MB Arbeitsspeicher im Leerlauf
+Übersichtsfenster und Symbole im Infobereich
+Ein anderes Projekt mit fast demselben Namen. Kann den Akkuwert eines unbekannten Geräts in einem 30-Sekunden-Scan suchen
+Infobereich, Eingriff in die Taskleiste oder Desktop-Widget
+Marken, die nach ihrem Stand gefragt werden müssen, sind aus, bis du sie einschaltest
+Infobereich, Overlay auf der Taskleiste oder Desktop-Widget
+Gemacht für das Dock MyDockFinder, läuft auch ohne. Die Seite ist auf Chinesisch
+Infobereich und Ringe am Bildschirmrand
+In der Beta. Zeigt den Stand, wenn sich ein Gerät einschaltet
+Welche nehmen?
+*Du nutzt auch einen Mac:* BatteryTray gibt es für beide.
+*Du willst nur ein Symbol im Infobereich:* HaloBattery und Battery Hub sind darum herum gebaut. BatteryHub ist um die Taskleiste herum gebaut.
+*Dein Gerät steht in keiner Liste:* Der Scan von Battery Hub findet es vielleicht. In BatteryHub kannst du aus dem Menü eine Anfrage senden.
+*Du hast Geräte mehrerer Hersteller und willst sie in der Taskleiste*, oder einen PC mit ARM-Prozessor: Dafür ist BatteryHub gemacht.
+*Dein Gerät läuft in einer App und in einer anderen nicht:* Das kommt oft vor, weil jedes Projekt mit anderer Hardware testet. Zwei auszuprobieren kostet nichts.
+Warum BatteryHub sagt, dass es die meisten Geräte nennt
+Am 26. Dezember 2026 haben wir die Modelle gezählt, die jede App in ihrer öffentlichen Geräteliste nennt, jedes Modell einmal. BatteryHub {{VERSION}} nennt {{SUP}}. Keine der 8 anderen Listen, die wir gezählt haben, kam auf diese Zahl. Es ist keine Zahl getesteter Geräte: Viele von unseren werden so ausgelesen, wie andere Open-Source-Projekte es dokumentieren, und die [Geräteliste] sagt es, wo es zutrifft.
+Diese Projekte helfen einander
+Vieles, was BatteryHub über Geräte weiß, stammt aus anderer Open-Source-Arbeit, auch aus mehreren der Apps oben. Die Geräteliste nennt für jedes die Quelle.
+{B}-Akkustand in der Windows-Taskleiste: BatteryHub
+Der Akku von {B} in der Windows-Taskleiste. Modelle, Verbindungen und bekannte Grenzen.
+{B}-Akku in der Taskleiste
+BatteryHub zeigt den Akku von Logitech-Mäusen, -Tastaturen und -Headsets neben der Windows-Uhr. Es ist kostenlos und fragt den Empfänger oder das Kabel selbst.
+Was es ausliest
+*Mäuse und Tastaturen.* Die meisten kabellosen Logitech-Modelle sprechen HID++, das eigene Protokoll von Logitech. BatteryHub liest es über Unifying-, Bolt- und LIGHTSPEED-Empfänger, Bluetooth und das USB-Kabel. Das deckt eine ganze Familie ab, deine Maus kann also auch laufen, wenn sie unten nicht steht.
+*Headsets.* Jedes G- und ASTRO-Headset meldet seinen Stand auf eigene Weise, deshalb werden sie Modell für Modell unterstützt. Manche senden nur eine Spannung, die BatteryHub in Prozent umrechnet.
+Namentlich bekannte Modelle
+Gut zu wissen
+*G435:* Keiner der beiden Dongles meldet, wann geladen wird. BatteryHub sieht die Spannung steigen und zeigt das als Laden, es ist also eine Schätzung.
+*Älterer G435-Dongle (046D:0ACB):* Das Auslesen unterbricht den Ton des Headsets für etwa 0,6 Sekunden. BatteryHub liest ihn daher nur, wenn nichts abgespielt wird und das Mikrofon still ist. Bis dahin siehst du den letzten Stand.
+*G325 LIGHTSPEED und ASTRO A50 X:* werden so ausgelesen, wie andere Open-Source-Apps es bestätigt haben, mit BatteryHub am Headset selbst noch nicht ausprobiert.
+*Die Maus-DPI* kann auf der Karte beim Überfahren neben dem Akku stehen, solange die Maus wach ist.
+Was nicht geht
+BatteryHub zeigt den Akku von Razer-Mäusen, -Tastaturen und -Headsets neben der Windows-Uhr. Es ist kostenlos und fragt den Dongle oder das Kabel selbst.
+*Mäuse und Tastaturen.* Kabellose Mäuse, Tastaturen und Empfänger von Razer teilen sich eine Art der Anfrage, deshalb laufen die meisten, auch wenn sie unten nicht stehen.
+*Headsets.* BlackShark, Barracuda, Kraken und Nari antworten alle verschieden, manche sogar je nach PC-, Xbox- oder PlayStation-Ausgabe. Sie werden einzeln unterstützt, nach der USB-ID des Dongles.
+*BlackShark V2 Pro (2023):* Der Dongle muss kurz den Modus wechseln. BatteryHub macht das nur, wenn nichts abgespielt wird und das Mikrofon still ist, und stellt ihn danach zurück. Der Stand kann also ein paar Minuten alt sein.
+*Kraken V3 Pro:* Der Stand kommt in 10-%-Schritten und gar nicht, solange Razer Synapse läuft, weil Synapse den Anschluss belegt, über den er gelesen wird.
+*Nari:* grobe Schritte und kein Stand beim Laden.
+*Wolverine V3 Pro:* wird nur im PC-Modus ausgelesen. Im Xbox-Modus meldet er keinen Stand.
+*Mit BatteryHub am Headset selbst noch nicht ausprobiert:* unter anderem Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 und Nari Essential. Sie werden so ausgelesen, wie andere Open-Source-Projekte es dokumentieren.
+*DPI-Stufen* vieler Razer-Mäuse lassen sich auf der Karte beim Überfahren umschalten und bearbeiten.
+BatteryHub zeigt den Akku von SteelSeries-Arctis-Headsets, GameBuds, Mäusen und Tastaturen neben der Windows-Uhr. Es ist kostenlos und fragt den Dongle oder das Dock selbst.
+*Headsets.* Die Arctis-Reihe vom Arctis 1 bis zum Nova Elite. Beim Nova Pro Wireless, Nova Pro Omni und Nova Elite siehst du auch den Ersatzakku, der im Dock lädt.
+*Ohrhörer.* GameBuds melden links und rechts getrennt, und die Taskleiste kann beide zeigen.
+*Mäuse.* Kabellose Modelle von Aerox, Prime und Rival.
+*Manche Arctis-Headsets kennen nur Viertel.* Sie melden 25, 50, 75 oder 100 %, die Zahl springt also stark. Das sendet das Headset so, es ist kein Fehler der App.
+*Apex Pro Mini Wireless:* 5-%-Schritte. BatteryHub hört nur mit, was die Tastatur sendet, und schreibt nichts auf sie.
+*Zwei verschiedene Tastaturen heißen Apex Pro TKL Wireless.* Die mit dem Empfänger 1038:1630 wird ausgelesen, auch wenn es noch kein Besitzer bestätigt hat; die mit 1038:1632 nicht. Der Geräte-Manager in Windows zeigt die ID.
+*Arctis Nova 7 WoW Edition und Prime Mini Wireless:* werden wie ihre Schwestermodelle ausgelesen, an den Geräten selbst noch nicht ausprobiert.
+BatteryHub zeigt den Akku von Attack-Shark-Mäusen neben der Windows-Uhr. Es ist kostenlos und fragt den 2,4-GHz-Empfänger selbst.
+Es kommt auf den Empfänger an
+Attack Shark baut seine Mäuse auf Plattformen verschiedener Hersteller, deshalb können zwei Modelle mit ähnlichem Namen ganz verschieden funktionieren. BatteryHub kennt diese:
+*Xenta-Empfänger, 1D57:FA60:* X1, X6 / R1, X11 und G3 Pro.
+*Rongyuan-Empfänger, 3151:…:* R3 und andere, die den Web-Treiber von Attack Shark nutzen.
+*CompX-Empfänger, 3554:FB44:* R11 Ultra, am Empfänger und am Kabel.
+*X98-Tastatur, 1A2C:A034:* nur der Stand, über das Kabel.
+Um deinen zu sehen, öffne in Windows den Geräte-Manager, such den Empfänger und sieh dir die Hardware-IDs an: VID ist die erste Hälfte, PID die zweite.
+*G3 Pro am Kabel:* Du siehst, dass sie lädt, aber keinen Stand. Eingesteckt sendet die Maus immer dieselbe Zahl, deshalb zeigt BatteryHub sie nicht.
+*X2 Pro und X98:* werden so ausgelesen, wie andere Open-Source-Projekte es dokumentieren, mit BatteryHub an den Geräten selbst noch nicht ausprobiert.
+Das L80 Pro teilt sich die USB-ID mit mehreren anderen Headsets, die anders antworten, es könnte also ein falscher Stand erscheinen.

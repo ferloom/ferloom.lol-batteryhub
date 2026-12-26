@@ -18,9 +18,17 @@ for (const d of dirs) for (const f of fs.readdirSync('./' + d).filter(f => f.end
   assert(!/\{\{|data-t="\w+"><\/(?!i>)/.test(h), d + f + ' has an empty text');
   for (const [, u] of h.matchAll(/ (?:href|src|poster|data-src)="(?!https?:|#)([^"?#]+)/g)) assert(fs.existsSync(d + u), `${d + f} -> ${u}`);
   const alt = [...h.matchAll(/hreflang="[\w-]+" href="(https[^"]+)"/g)].map(m => m[1]);
-  assert(/^(index|devices-list|privacy|changelog)/.test(f) ? alt.length === 24 && alt.includes(url) : !alt.length, d + f);
+  assert(alt.length === 24 && alt.includes(url), d + f);
+  for (const p of ['compare', 'logitech', 'razer', 'steelseries', 'attack-shark']) assert(h.includes(`<a href="${p}.html">`), `${d + f}: no link to ${p}`);
   assert.equal([...h.matchAll(/ data-offer="[^"|]+\|[^"|]+\|[^"|]+"/g)].length, 23, d + f); // the question about the language is on every page
   for (const [, j] of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(j);
+}
+assert.equal(seen.size, 23 * 9); // every page in every language
+// An address without a language opens in the saved one, only there, and every English page does it.
+for (const d of dirs) for (const f of ['index', 'devices-list', 'privacy', 'changelog', 'compare', 'razer', 'root/', 'root/gear/', 'root/donate/', 'root/privacy/'].map(p => p.startsWith('root/') ? 'root/' + d + p.slice(5) + 'index.html' : d + p + '.html')) {
+  const code = fs.readFileSync(f, 'utf8').match(/<script>(try\{const l=.*?)<\/script>/)?.[1]; assert.equal(!!code, !d, f); if (d) continue;
+  const open = (saved, referrer = '', type = 'navigate') => { let to = null; vm.runInNewContext(code, {localStorage: {getItem: () => saved}, document: {referrer}, performance: {getEntriesByType: () => [{type}]}, location: {origin: 'https://x', pathname: '/a/b', search: '?q', hash: '#h', replace: u => to = u}}); return to; };
+  assert.deepEqual([open('pl'), open('zh-CN'), open('en'), open(null), open('1'), open('//evil.com'), open('pl', 'https://x/'), open('pl', '', 'back_forward'), open('pl', 'https://y/')], ['/pl/a/b?q#h', '/zh-cn/a/b?q#h', null, null, null, null, null, null, '/pl/a/b?q#h'], f);
 }
 const map = fs.readFileSync('sitemap.xml', 'utf8');
 assert.deepEqual([...map.matchAll(/<loc>([^<]+)/g)].map(m => m[1]).sort(), [...seen].sort());

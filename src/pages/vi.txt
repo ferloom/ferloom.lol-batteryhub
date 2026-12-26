@@ -1,0 +1,85 @@
+So sánh BatteryHub với các ứng dụng xem pin khác cho Windows
+Tám ứng dụng miễn phí hiển thị pin của chuột hoặc tai nghe không dây trên Windows, so với BatteryHub: xem mức pin ở đâu, hệ điều hành, giấy phép. Có kèm nguồn.
+BatteryHub và các ứng dụng khác
+Có vài ứng dụng miễn phí hiển thị pin của chuột hoặc tai nghe không dây trên Windows. Trang này do những người làm BatteryHub viết, nên mỗi dòng đều dẫn đến nguồn của nó.
+Đọc từ trang của chính từng dự án vào ngày 26 tháng 12 năm 2026. Ứng dụng thay đổi nhanh: nếu có gì đã cũ, hãy báo cho chúng tôi trên [Discord].
+Ứng dụng
+Xem mức pin ở đâu
+Chạy trên
+Điều nên biết
+Giấy phép
+[BatteryHub] (ứng dụng này)
+Widget trên thanh tác vụ, biểu tượng ở khay nếu không còn chỗ
+Windows 10 và 11, x64 và ARM64
+{{SUP}} mẫu có tên, 23 ngôn ngữ, lịch sử 30 ngày, tiện ích bổ sung cho nhạc, micrô, ping và mức tải của máy
+Widget trên thanh tác vụ hoặc biểu tượng ở khay
+Windows 10 và 11
+Bản gốc C++ mà BatteryHub này tiếp nối. Khoảng 350 KB và, theo tác giả, khoảng 2 MB bộ nhớ
+Biểu tượng vòng tròn ở khay
+Windows 10 và 11, x64
+Danh sách ghi rõ từng thiết bị đã được kiểm tra trên phần cứng thật hay chưa. 12 ngôn ngữ
+Cạnh đồng hồ, lớp phủ trên game
+Windows 10 và 11, macOS 13 trở lên
+Ứng dụng duy nhất ở đây cũng có bản cho Mac, kèm widget trên màn hình nền
+Thanh tác vụ hoặc khay
+Một dự án Trung Quốc hỗ trợ nhiều hãng Trung Quốc. Công bố dùng dưới 5 MB bộ nhớ khi rảnh
+Cửa sổ tổng quan và biểu tượng ở khay
+Một dự án khác có tên gần giống hệt. Có thể tìm giá trị pin của thiết bị lạ bằng một lần quét 30 giây
+Khay, phần chèn vào thanh tác vụ hoặc widget trên màn hình nền
+Những hãng phải gửi yêu cầu mới biết mức pin sẽ tắt cho đến khi bạn bật
+Khay, lớp phủ trên thanh tác vụ hoặc widget trên màn hình nền
+Làm ra để đi cùng dock MyDockFinder, không có dock vẫn chạy. Trang của nó bằng tiếng Trung
+Khay và các vòng ở mép màn hình
+Đang ở bản beta. Hiện mức pin khi một thiết bị bật lên
+Nên chọn ứng dụng nào
+*Bạn cũng dùng máy Mac:* BatteryTray có bản cho cả hai.
+*Bạn chỉ muốn một biểu tượng ở khay:* HaloBattery và Battery Hub được xây dựng quanh nó. BatteryHub được xây dựng quanh thanh tác vụ.
+*Thiết bị của bạn không có trong danh sách nào:* tính năng quét của Battery Hub có thể tìm ra. Với BatteryHub, bạn có thể gửi yêu cầu từ menu.
+*Bạn có thiết bị của nhiều hãng và muốn thấy chúng trên thanh tác vụ*, hoặc máy tính dùng chip ARM: BatteryHub được làm ra cho việc đó.
+*Thiết bị chạy ở ứng dụng này mà không chạy ở ứng dụng kia:* chuyện này hay gặp, vì mỗi dự án thử trên phần cứng khác nhau. Thử cả hai cũng không mất gì.
+Vì sao BatteryHub nói mình nêu tên nhiều thiết bị nhất
+Ngày 26 tháng 12 năm 2026, chúng tôi đếm số mẫu mà mỗi ứng dụng nêu tên trong danh sách công khai, mỗi mẫu một lần. BatteryHub {{VERSION}} nêu tên {{SUP}} mẫu. Không danh sách nào trong 8 danh sách còn lại đạt con số đó. Đây không phải số thiết bị đã thử: nhiều thiết bị được đọc theo cách các dự án mã nguồn mở khác mô tả, và [danh sách thiết bị] ghi rõ ở những chỗ như vậy.
+Các dự án này giúp đỡ nhau
+Phần lớn những gì BatteryHub biết về thiết bị đến từ các dự án mã nguồn mở khác, gồm cả vài ứng dụng ở trên. Danh sách thiết bị ghi nguồn của từng thiết bị.
+Mức pin {B} trên thanh tác vụ Windows: BatteryHub
+Pin {B} trên thanh tác vụ Windows. Các mẫu, kiểu kết nối và giới hạn đã biết.
+Pin {B} trên thanh tác vụ
+BatteryHub hiển thị pin của chuột, bàn phím và tai nghe Logitech cạnh đồng hồ Windows. Ứng dụng miễn phí và hỏi thẳng bộ thu hoặc cáp.
+Đọc được những gì
+*Chuột và bàn phím.* Hầu hết các mẫu không dây của Logitech dùng HID++, giao thức riêng của Logitech. BatteryHub đọc nó qua bộ thu Unifying, Bolt và LIGHTSPEED, Bluetooth và cáp USB. Như vậy là cả một dòng sản phẩm, nên chuột của bạn có thể chạy dù không có tên bên dưới.
+*Tai nghe.* Mỗi tai nghe G và ASTRO báo mức pin theo cách riêng, nên chúng được hỗ trợ từng mẫu một. Một số chỉ gửi điện áp, và BatteryHub đổi nó sang phần trăm.
+Các mẫu biết theo tên
+Nên biết
+*G435:* cả hai bộ thu của nó đều không báo khi đang sạc. BatteryHub thấy điện áp tăng và hiện là đang sạc, nên đó là ước lượng.
+*Bộ thu G435 đời cũ (046D:0ACB):* việc đọc làm tai nghe mất tiếng khoảng 0,6 giây. Vì vậy BatteryHub chỉ đọc khi không phát gì và micrô im lặng. Trước lúc đó bạn thấy mức gần nhất.
+*G325 LIGHTSPEED và ASTRO A50 X:* được đọc theo cách các ứng dụng mã nguồn mở khác đã xác nhận, chưa thử bằng BatteryHub trên chính tai nghe.
+*DPI của chuột* có thể hiện cạnh mức pin trên thẻ khi rê chuột, miễn là chuột đang thức.
+Những gì không chạy
+BatteryHub hiển thị pin của chuột, bàn phím và tai nghe Razer cạnh đồng hồ Windows. Ứng dụng miễn phí và hỏi thẳng bộ thu hoặc cáp.
+*Chuột và bàn phím.* Chuột, bàn phím và bộ thu không dây của Razer dùng chung một kiểu yêu cầu, nên phần lớn chạy được dù không có tên bên dưới.
+*Tai nghe.* BlackShark, Barracuda, Kraken và Nari mỗi loại trả lời một kiểu, có loại còn khác nhau giữa bản PC, Xbox và PlayStation. Chúng được hỗ trợ từng cái một, theo USB ID của bộ thu.
+*BlackShark V2 Pro (2023):* bộ thu phải đổi chế độ trong chốc lát. BatteryHub chỉ làm vậy khi không phát gì và micrô im lặng, rồi trả lại như cũ, nên mức pin có thể trễ vài phút.
+*Kraken V3 Pro:* mức pin nhảy từng nấc 10 %, và không có gì khi Razer Synapse đang chạy, vì Synapse giữ cổng dùng để đọc.
+*Nari:* các nấc lớn, và không có mức pin khi đang sạc.
+*Wolverine V3 Pro:* chỉ đọc được ở chế độ PC. Ở chế độ Xbox nó không báo mức pin.
+*Chưa thử bằng BatteryHub trên chính tai nghe:* trong đó có Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 và Nari Essential. Chúng được đọc theo cách các dự án mã nguồn mở khác mô tả.
+*Các nấc DPI* của nhiều chuột Razer có thể chuyển và sửa ngay trên thẻ khi rê chuột.
+BatteryHub hiển thị pin của tai nghe SteelSeries Arctis, GameBuds, chuột và bàn phím cạnh đồng hồ Windows. Ứng dụng miễn phí và hỏi thẳng bộ thu hoặc đế sạc.
+*Tai nghe.* Dòng Arctis từ Arctis 1 đến Nova Elite. Với Nova Pro Wireless, Nova Pro Omni và Nova Elite, bạn còn thấy viên pin dự phòng đang sạc trong đế.
+*Tai nghe nhét tai.* GameBuds báo bên trái và bên phải riêng, và thanh tác vụ có thể hiện cả hai.
+*Chuột.* Các mẫu không dây Aerox, Prime và Rival.
+*Một số tai nghe Arctis chỉ biết từng phần tư.* Chúng báo 25, 50, 75 hoặc 100 %, nên con số nhảy từng bước lớn. Đó là những gì tai nghe gửi, không phải lỗi của ứng dụng.
+*Apex Pro Mini Wireless:* từng nấc 5 %. BatteryHub chỉ lắng nghe những gì bàn phím gửi và không ghi gì vào nó.
+*Hai bàn phím khác nhau cùng tên Apex Pro TKL Wireless.* Bàn phím có bộ thu 1038:1630 được đọc, dù chưa có chủ sở hữu nào xác nhận; loại 1038:1632 thì không. Trình quản lý Thiết bị trong Windows cho biết ID.
+*Arctis Nova 7 WoW Edition và Prime Mini Wireless:* được đọc như các mẫu anh em, chưa thử trên chính thiết bị.
+BatteryHub hiển thị pin của chuột Attack Shark cạnh đồng hồ Windows. Ứng dụng miễn phí và hỏi thẳng bộ thu 2,4 GHz.
+Tùy vào bộ thu
+Attack Shark làm chuột trên nền tảng của nhiều nhà sản xuất, nên hai mẫu có tên gần giống nhau có thể hoạt động khác nhau. BatteryHub biết những loại sau:
+*Bộ thu Xenta, 1D57:FA60:* X1, X6 / R1, X11 và G3 Pro.
+*Bộ thu Rongyuan, 3151:…:* R3 và các mẫu khác dùng trình điều khiển web của Attack Shark.
+*Bộ thu CompX, 3554:FB44:* R11 Ultra, qua bộ thu và qua cáp.
+*Bàn phím X98, 1A2C:A034:* chỉ mức pin, qua cáp.
+Để xem bộ thu của bạn, mở Trình quản lý Thiết bị trong Windows, tìm bộ thu và xem ID phần cứng: VID là nửa đầu, PID là nửa sau.
+*G3 Pro khi cắm cáp:* bạn thấy nó đang sạc nhưng không thấy mức pin. Khi cắm, chuột cứ gửi mãi một con số, nên BatteryHub không hiện nó.
+*X2 Pro và X98:* được đọc theo cách các dự án mã nguồn mở khác mô tả, chưa thử bằng BatteryHub trên chính thiết bị.
+L80 Pro dùng chung USB ID với vài tai nghe khác trả lời theo kiểu khác, nên có thể hiện sai mức pin.

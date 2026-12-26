@@ -1,0 +1,85 @@
+BatteryHub och andra batteriappar för Windows jämförda
+Åtta gratisappar som visar batteriet i en trådlös mus eller ett headset i Windows, jämförda med BatteryHub: var nivån syns, system, licens. Med källor.
+BatteryHub och andra appar
+Flera gratisappar visar batteriet i en trådlös mus eller ett headset i Windows. Sidan är skriven av dem som gör BatteryHub, därför länkar varje rad till sin källa.
+Läst på varje projekts egen sida den 26 december 2026. Appar ändras snabbt: om något är inaktuellt, säg till på [Discord].
+App
+Var du ser nivån
+Körs på
+Värt att veta
+Licens
+[BatteryHub] (den här)
+Widget i aktivitetsfältet, ikon i meddelandefältet om det inte finns plats
+Windows 10 och 11, x64 och ARM64
+{{SUP}} modeller vid namn, 23 språk, 30 dagars historik, tillägg för musik, mikrofon, ping och datorns belastning
+Widget i aktivitetsfältet eller ikon i meddelandefältet
+Windows 10 och 11
+C++-originalet som den här BatteryHub bygger vidare på. Cirka 350 KB och enligt egen uppgift cirka 2 MB minne
+Ringikoner i meddelandefältet
+Windows 10 och 11, x64
+Enhetslistan säger för varje enhet om den har kontrollerats på riktig hårdvara. 12 språk
+Bredvid klockan, överlägg i spel
+Windows 10 och 11, macOS 13 eller senare
+Den enda här som också finns för Mac, med skrivbordswidgetar
+Aktivitetsfältet eller meddelandefältet
+Ett kinesiskt projekt som täcker många kinesiska märken. Uppger under 5 MB minne i vila
+Översiktsfönster och ikoner i meddelandefältet
+Ett annat projekt med nästan samma namn. Kan leta efter batterivärdet för en okänd enhet i en 30 sekunders genomsökning
+Meddelandefältet, ingrepp i aktivitetsfältet eller skrivbordswidget
+Märken som måste tillfrågas om nivån är av tills du slår på dem
+Meddelandefältet, överlägg på aktivitetsfältet eller skrivbordswidget
+Gjord för att passa dockan MyDockFinder, fungerar även utan. Sidan är på kinesiska
+Meddelandefältet och ringar vid skärmkanten
+I beta. Visar nivån när en enhet slås på
+Vilken ska du välja?
+*Du använder också en Mac:* BatteryTray finns för båda.
+*Du vill bara ha en ikon i meddelandefältet:* HaloBattery och Battery Hub är byggda kring det. BatteryHub är byggd kring aktivitetsfältet.
+*Din enhet finns inte i någon lista:* genomsökningen i Battery Hub kan hitta den. I BatteryHub kan du skicka en förfrågan från menyn.
+*Du har enheter från flera tillverkare och vill ha dem i aktivitetsfältet*, eller en dator med ARM-processor: det är vad BatteryHub är gjord för.
+*Din enhet fungerar i en app men inte i en annan:* det händer ofta, eftersom varje projekt testar med olika hårdvara. Att prova två kostar ingenting.
+Varför BatteryHub säger att den nämner flest enheter
+Den 26 december 2026 räknade vi modellerna som varje app nämner i sin offentliga enhetslista, en gång per modell. BatteryHub {{VERSION}} nämner {{SUP}}. Ingen av de 8 andra listorna vi räknade nådde det antalet. Det är inte ett antal testade enheter: många av våra läses så som andra projekt med öppen källkod beskriver dem, och [enhetslistan] säger det där det gäller.
+De här projekten hjälper varandra
+Mycket av det BatteryHub vet om enheter kommer från andra projekt med öppen källkod, även flera av apparna ovan. Enhetslistan anger källan för var och en.
+Batterinivå för {B} i Windows aktivitetsfält: BatteryHub
+Batteriet i {B} i Windows aktivitetsfält. Modeller, anslutningar och kända begränsningar.
+{B}-batteri i aktivitetsfältet
+BatteryHub visar batteriet i Logitechs möss, tangentbord och headset bredvid Windows-klockan. Det är gratis och frågar mottagaren eller kabeln direkt.
+Vad den läser
+*Möss och tangentbord.* De flesta trådlösa Logitech-modeller talar HID++, Logitechs eget protokoll. BatteryHub läser det via Unifying-, Bolt- och LIGHTSPEED-mottagare, Bluetooth och USB-kabeln. Det täcker en hel familj, så din mus kan fungera utan att nämnas nedan.
+*Headset.* Varje G- och ASTRO-headset talar om sin nivå på sitt eget sätt, så de stöds modell för modell. Vissa skickar bara en spänning, som BatteryHub räknar om till procent.
+Modeller kända vid namn
+Bra att veta
+*G435:* ingen av de två donglarna säger när det laddas. BatteryHub ser spänningen stiga och visar det som laddning, så det är en uppskattning.
+*Äldre G435-dongel (046D:0ACB):* läsningen avbryter headsetets ljud i ungefär 0,6 sekunder. BatteryHub läser den därför bara när inget spelas och mikrofonen är tyst. Till dess ser du den senaste nivån.
+*G325 LIGHTSPEED och ASTRO A50 X:* läses så som andra appar med öppen källkod har bekräftat, ännu inte provade med BatteryHub på själva headsetet.
+*Musens DPI* kan visas bredvid batteriet på kortet när du håller pekaren över, så länge musen är vaken.
+Vad som inte fungerar
+BatteryHub visar batteriet i Razers möss, tangentbord och headset bredvid Windows-klockan. Det är gratis och frågar dongeln eller kabeln direkt.
+*Möss och tangentbord.* Razers trådlösa möss, tangentbord och mottagare delar en typ av förfrågan, så de flesta fungerar utan att nämnas nedan.
+*Headset.* BlackShark, Barracuda, Kraken och Nari svarar alla olika, vissa till och med mellan PC-, Xbox- och PlayStation-utgåvan. De stöds en och en, efter dongelns USB-ID.
+*BlackShark V2 Pro (2023):* dongeln måste byta läge en stund. BatteryHub gör det bara när inget spelas och mikrofonen är tyst, och ställer sedan tillbaka den, så nivån kan vara några minuter gammal.
+*Kraken V3 Pro:* nivån kommer i steg om 10 %, och inte alls medan Razer Synapse körs, eftersom Synapse håller porten den läses från.
+*Nari:* grova steg och ingen nivå under laddning.
+*Wolverine V3 Pro:* läses bara i PC-läge. I Xbox-läge ger den ingen nivå.
+*Ännu inte provade med BatteryHub på själva headsetet:* bland andra Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 och Nari Essential. De läses så som andra projekt med öppen källkod beskriver.
+*DPI-steg* på många Razer-möss kan bytas och ändras från kortet när du håller pekaren över.
+BatteryHub visar batteriet i SteelSeries Arctis-headset, GameBuds, möss och tangentbord bredvid Windows-klockan. Det är gratis och frågar dongeln eller dockan direkt.
+*Headset.* Arctis-serien från Arctis 1 till Nova Elite. På Nova Pro Wireless, Nova Pro Omni och Nova Elite ser du också reservbatteriet som laddas i dockan.
+*Öronsnäckor.* GameBuds rapporterar vänster och höger var för sig, och aktivitetsfältet kan visa båda.
+*Möss.* Trådlösa modeller av Aerox, Prime och Rival.
+*Vissa Arctis-headset känner bara till fjärdedelar.* De rapporterar 25, 50, 75 eller 100 %, så siffran gör stora hopp. Det är vad headsetet skickar, inget fel i appen.
+*Apex Pro Mini Wireless:* steg om 5 %. BatteryHub lyssnar bara på det tangentbordet skickar och skriver ingenting till det.
+*Två olika tangentbord heter Apex Pro TKL Wireless.* Det med mottagaren 1038:1630 läses, även om ingen ägare har bekräftat det än; det med 1038:1632 gör det inte. Enhetshanteraren i Windows visar ID:t.
+*Arctis Nova 7 WoW Edition och Prime Mini Wireless:* läses som sina systermodeller, ännu inte provade på själva enheterna.
+BatteryHub visar batteriet i Attack Shark-möss bredvid Windows-klockan. Det är gratis och frågar 2,4 GHz-mottagaren direkt.
+Det beror på mottagaren
+Attack Shark bygger sina möss på plattformar från olika tillverkare, så två modeller med liknande namn kan fungera på olika sätt. BatteryHub känner till dessa:
+*Xenta-mottagare, 1D57:FA60:* X1, X6 / R1, X11 och G3 Pro.
+*Rongyuan-mottagare, 3151:…:* R3 och andra som använder Attack Sharks webbdrivrutin.
+*CompX-mottagare, 3554:FB44:* R11 Ultra, via mottagaren och via kabeln.
+*X98-tangentbord, 1A2C:A034:* bara nivån, via kabeln.
+För att se din, öppna Enhetshanteraren i Windows, hitta mottagaren och titta på dess maskinvaru-ID:n: VID är första halvan, PID den andra.
+*G3 Pro på kabeln:* du ser att den laddas, men ingen nivå. Inkopplad skickar musen hela tiden samma siffra, så BatteryHub visar den inte.
+*X2 Pro och X98:* läses så som andra projekt med öppen källkod beskriver, ännu inte provade med BatteryHub på själva enheterna.
+L80 Pro delar USB-ID med flera andra headset som svarar annorlunda, så en felaktig nivå skulle kunna visas.

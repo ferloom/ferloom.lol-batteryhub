@@ -1,0 +1,85 @@
+BatteryHub ve Windows için diğer pil uygulamaları karşılaştırması
+Windows'ta kablosuz farenin veya kulaklığın pilini gösteren sekiz ücretsiz uygulama, BatteryHub ile karşılaştırıldı: seviye nerede görünür, sistemler, lisans. Kaynaklarıyla.
+BatteryHub ve diğer uygulamalar
+Birkaç ücretsiz uygulama, Windows'ta kablosuz farenin veya kulaklığın pilini gösterir. Bu sayfayı BatteryHub'ı yapanlar yazıyor, bu yüzden her satır kaynağına bağlanır.
+26 Aralık 2026'da her projenin kendi sayfasından okundu. Uygulamalar hızla değişir: güncel olmayan bir şey varsa [Discord] üzerinden bize yaz.
+Uygulama
+Seviye nerede görünür
+Çalıştığı sistemler
+Bilmeye değer
+Lisans
+[BatteryHub] (bu)
+Görev çubuğunda widget, yer yoksa bildirim alanında simge
+Windows 10 ve 11, x64 ve ARM64
+Adıyla {{SUP}} model, 23 dil, 30 günlük geçmiş, müzik, mikrofon, ping ve bilgisayar yükü için eklentiler
+Görev çubuğunda widget veya bildirim alanında simge
+Windows 10 ve 11
+Bu BatteryHub'ın devam ettirdiği C++ özgün sürüm. Yaklaşık 350 KB ve kendi beyanına göre yaklaşık 2 MB bellek
+Bildirim alanında halka simgeler
+Windows 10 ve 11, x64
+Listesi her cihazın gerçek donanımda denenip denenmediğini söyler. 12 dil
+Saatin yanında, oyunların üzerinde kaplama
+Windows 10 ve 11, macOS 13 veya üstü
+Buradakiler arasında Mac sürümü de olan tek uygulama, masaüstü widget'larıyla
+Görev çubuğu veya bildirim alanı
+Birçok Çin markasını kapsayan bir Çin projesi. Boştayken 5 MB'ın altında bellek bildiriyor
+Genel bakış penceresi ve bildirim alanı simgeleri
+Neredeyse aynı adı taşıyan başka bir proje. Bilinmeyen bir cihazın pil değerini 30 saniyelik taramayla arayabilir
+Bildirim alanı, görev çubuğuna ekleme veya masaüstü widget'ı
+Seviyesi sorulması gereken markalar, sen açana kadar kapalıdır
+Bildirim alanı, görev çubuğu üzerinde kaplama veya masaüstü widget'ı
+MyDockFinder dock'una eşlik etmek için yapıldı, onsuz da çalışır. Sayfası Çince
+Bildirim alanı ve ekran kenarında halkalar
+Beta aşamasında. Bir cihaz açıldığında seviyeyi gösterir
+Hangisini seçmeli
+*Mac de kullanıyorsun:* BatteryTray'in ikisi için de sürümü var.
+*Yalnızca bir bildirim alanı simgesi istiyorsun:* HaloBattery ve Battery Hub bunun etrafında kurulu. BatteryHub ise görev çubuğunun etrafında kurulu.
+*Cihazın hiçbir listede yok:* Battery Hub'ın taraması onu bulabilir. BatteryHub'da menüden istek gönderebilirsin.
+*Birkaç üreticiden cihazların var ve onları görev çubuğunda istiyorsun* ya da ARM işlemcili bir bilgisayarın var: BatteryHub bunun için yapıldı.
+*Cihazın bir uygulamada çalışıyor, diğerinde çalışmıyor:* bu sık olur, çünkü her proje farklı donanımla dener. İkisini denemek bedava.
+BatteryHub neden en çok cihazı saydığını söylüyor
+26 Aralık 2026'da her uygulamanın herkese açık listesinde adını verdiği modelleri, her modeli bir kez olmak üzere saydık. BatteryHub {{VERSION}} {{SUP}} model sayıyor. Saydığımız diğer 8 listenin hiçbiri bu sayıya ulaşmadı. Bu, denenmiş cihaz sayısı değildir: bizimkilerin çoğu diğer açık kaynak projelerin belgelediği şekilde okunur ve [cihaz listesi] geçerli olduğu yerde bunu söyler.
+Bu projeler birbirine yardım ediyor
+BatteryHub'ın cihazlar hakkında bildiklerinin çoğu, yukarıdaki uygulamaların birkaçı dahil, başka açık kaynak çalışmalardan gelir. Cihaz listesi her birinin kaynağını verir.
+Windows görev çubuğunda {B} pil seviyesi: BatteryHub
+Windows görev çubuğunda {B} pili. Modeller, bağlantılar ve bilinen sınırlar.
+Görev çubuğunda {B} pili
+BatteryHub, Logitech farelerin, klavyelerin ve kulaklıkların pilini Windows saatinin yanında gösterir. Ücretsizdir ve doğrudan alıcıya veya kabloya sorar.
+Neyi okur
+*Fareler ve klavyeler.* Kablosuz Logitech modellerinin çoğu, Logitech'in kendi protokolü olan HID++ ile konuşur. BatteryHub bunu Unifying, Bolt ve LIGHTSPEED alıcıları, Bluetooth ve USB kablosu üzerinden okur. Bu bütün bir aileyi kapsar, yani faren aşağıda adı geçmese de çalışabilir.
+*Kulaklıklar.* Her G ve ASTRO kulaklık seviyesini kendine göre bildirir, bu yüzden model model desteklenirler. Bazıları yalnızca voltaj gönderir, BatteryHub bunu yüzdeye çevirir.
+Adıyla bilinen modeller
+Bilmekte fayda var
+*G435:* iki alıcısından hiçbiri ne zaman şarj olduğunu söylemez. BatteryHub voltajın yükseldiğini görür ve bunu şarj olarak gösterir, yani bu bir tahmindir.
+*Eski G435 alıcısı (046D:0ACB):* okumak kulaklığın sesini yaklaşık 0,6 saniye keser. Bu yüzden BatteryHub onu yalnızca hiçbir şey çalmıyorken ve mikrofon sessizken okur. O zamana kadar son seviyeyi görürsün.
+*G325 LIGHTSPEED ve ASTRO A50 X:* diğer açık kaynak uygulamaların doğruladığı şekilde okunur, BatteryHub ile kulaklığın kendisinde henüz denenmedi.
+*Fare DPI değeri*, fare uyanıkken, üzerine gelince açılan kartta pilin yanında gösterilebilir.
+Neler çalışmıyor
+BatteryHub, Razer farelerin, klavyelerin ve kulaklıkların pilini Windows saatinin yanında gösterir. Ücretsizdir ve doğrudan alıcıya veya kabloya sorar.
+*Fareler ve klavyeler.* Razer'ın kablosuz fareleri, klavyeleri ve alıcıları tek tür istek kullanır, bu yüzden çoğu aşağıda adı geçmese de çalışır.
+*Kulaklıklar.* BlackShark, Barracuda, Kraken ve Nari farklı farklı yanıt verir, bazıları PC, Xbox ve PlayStation sürümleri arasında bile değişir. Alıcının USB kimliğine göre tek tek desteklenirler.
+*BlackShark V2 Pro (2023):* alıcının bir anlığına kip değiştirmesi gerekir. BatteryHub bunu yalnızca hiçbir şey çalmıyorken ve mikrofon sessizken yapar, sonra eski haline döndürür, yani seviye birkaç dakika eski olabilir.
+*Kraken V3 Pro:* seviye %10'luk adımlarla gelir ve Razer Synapse çalışırken hiç gelmez, çünkü Synapse okunduğu bağlantı noktasını tutar.
+*Nari:* kaba adımlar ve şarj sırasında seviye yok.
+*Wolverine V3 Pro:* yalnızca PC kipinde okunur. Xbox kipinde seviye vermez.
+*BatteryHub ile kulaklığın kendisinde henüz denenmedi:* bunların arasında Barracuda 2.4, BlackShark V3 Pro, BlackShark V3 X, Kraken V4 ve Nari Essential var. Diğer açık kaynak projelerin belgelediği şekilde okunurlar.
+*DPI kademeleri*, birçok Razer farede üzerine gelince açılan karttan değiştirilip düzenlenebilir.
+BatteryHub, SteelSeries Arctis kulaklıkların, GameBuds'ın, farelerin ve klavyelerin pilini Windows saatinin yanında gösterir. Ücretsizdir ve doğrudan alıcıya veya istasyona sorar.
+*Kulaklıklar.* Arctis 1'den Nova Elite'e kadar Arctis serisi. Nova Pro Wireless, Nova Pro Omni ve Nova Elite'te istasyonda şarj olan yedek pili de görürsün.
+*Kulak içi kulaklıklar.* GameBuds sol ve sağı ayrı ayrı bildirir, görev çubuğu ikisini de gösterebilir.
+*Fareler.* Kablosuz Aerox, Prime ve Rival modelleri.
+*Bazı Arctis kulaklıklar yalnızca çeyrekleri bilir.* %25, 50, 75 veya 100 bildirirler, bu yüzden sayı büyük sıçramalarla değişir. Kulaklığın gönderdiği budur, uygulamanın hatası değildir.
+*Apex Pro Mini Wireless:* %5'lik adımlar. BatteryHub yalnızca klavyenin gönderdiğini dinler ve ona hiçbir şey yazmaz.
+*İki farklı klavyenin adı Apex Pro TKL Wireless.* Alıcısı 1038:1630 olan okunur, ancak henüz hiçbir sahibi doğrulamadı; 1038:1632 olan okunmaz. Kimliği Windows'taki Aygıt Yöneticisi gösterir.
+*Arctis Nova 7 WoW Edition ve Prime Mini Wireless:* kardeş modelleri gibi okunur, cihazların kendisinde henüz denenmedi.
+BatteryHub, Attack Shark farelerin pilini Windows saatinin yanında gösterir. Ücretsizdir ve doğrudan 2,4 GHz alıcıya sorar.
+Alıcıya bağlı
+Attack Shark farelerini farklı üreticilerin platformları üzerine kurar, bu yüzden benzer adlı iki model farklı şekilde çalışabilir. BatteryHub şunları tanır:
+*Xenta alıcı, 1D57:FA60:* X1, X6 / R1, X11 ve G3 Pro.
+*Rongyuan alıcılar, 3151:…:* R3 ve Attack Shark'ın web sürücüsünü kullanan diğerleri.
+*CompX alıcı, 3554:FB44:* R11 Ultra, alıcı üzerinden ve kablosuyla.
+*X98 klavye, 1A2C:A034:* yalnızca seviye, kablosu üzerinden.
+Seninkini görmek için Windows'ta Aygıt Yöneticisi'ni aç, alıcıyı bul ve donanım kimliklerine bak: VID ilk yarı, PID ikinci yarıdır.
+*Kabloya takılı G3 Pro:* şarj olduğunu görürsün ama seviyeyi görmezsin. Fare takılıyken hep aynı sayıyı gönderir, bu yüzden BatteryHub onu göstermez.
+*X2 Pro ve X98:* diğer açık kaynak projelerin belgelediği şekilde okunur, BatteryHub ile cihazların kendisinde henüz denenmedi.
+L80 Pro, USB kimliğini farklı yanıt veren birkaç başka kulaklıkla paylaşır, bu yüzden yanlış bir seviye gösterilebilirdi.

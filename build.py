@@ -152,7 +152,7 @@ def meta(name,c,title,about):
             'downloadUrl':GH+'/releases/latest','license':GH+'/blob/main/LICENSE','sameAs':GH,'author':{'@type':'Person','name':'ferloom','url':AUTHOR},'isAccessibleForFree':True,'offers':{'@type':'Offer','price':'0','priceCurrency':'USD'}}
         faq={'@context':'https://schema.org','@type':'FAQPage','inLanguage':c,'mainEntity':[{'@type':'Question','name':html.unescape(plain(LANGS[c][f'q{i}'])),'acceptedAnswer':{'@type':'Answer','text':html.unescape(plain(LANGS[c][f'a{i}']))}} for i in range(1,7)]}
         m.append('<script type="application/ld+json">'+json.dumps(faq,ensure_ascii=False).replace('<','\\u003c')+'</script>') # the same words as on the page
-        if c=='en': m.append('<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'BatteryHub','url':BASE})+'</script>') # the name Google shows for the site
+        if c=='en': m.append('<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'BatteryHub','alternateName':['BatteryHub for Windows','batteryhub.dev'],'url':BASE})+'</script>') # the name Google shows for the site
         m.append('<script type="application/ld+json">'+json.dumps(app,ensure_ascii=False).replace('<','\\u003c')+'</script>')
     return '\n'.join(m)
 

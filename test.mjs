@@ -16,7 +16,8 @@ for (const d of dirs) for (const f of fs.readdirSync('./' + d).filter(f => f.end
   const url = one(/<link rel="canonical" href="([^"]+)"/g); one(/<title>([^<]{15,})<\/title>/g); one(/<meta name="description" content="([^"]{20,})"/g); one(/<h1[^>]*>([\s\S]+?)<\/h1>/g);
   assert(!seen.has(url), url); seen.add(url);
   assert(!/\{\{|data-t="\w+"><\/(?!i>)/.test(h), d + f + ' has an empty text');
-  for (const [, u] of h.matchAll(/ (?:href|src|poster|data-src)="(?!https?:|#)([^"?#]+)/g)) assert(fs.existsSync(d + u), `${d + f} -> ${u}`);
+  for (const [, u] of h.matchAll(/ (?:href|src|poster|data-src)="(?!https?:|#)([^"?#]+)/g)) assert(fs.existsSync(u[0] === '/' ? u.slice(1) : d + u), `${d + f} -> ${u}`);
+  for (const u of ['favicon.ico" sizes="any"', 'favicon.png"', 'apple-touch-icon.png"']) assert(h.includes(`href="/${u}`), `${d + f}: no ${u}`);
   const alt = [...h.matchAll(/hreflang="[\w-]+" href="(https[^"]+)"/g)].map(m => m[1]);
   assert(alt.length === 24 && alt.includes(url), d + f);
   for (const p of ['compare', 'logitech', 'razer', 'steelseries', 'attack-shark', 'mouse-battery-windows-11', 'headset-battery-taskbar', 'battery-without-g-hub-synapse', 'windows-11-battery-widget']) assert(h.includes(`<a href="${p}.html">`), `${d + f}: no link to ${p}`);

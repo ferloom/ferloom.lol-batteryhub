@@ -133,7 +133,8 @@ for c,t in LANGS.items(): assert t.keys()==EN.keys(), (c,t.keys()^EN.keys())
 USED='recharge mouse headset keyboard controller earbuds now ago in fam sup uns'.split() # what app.js reads from T
 assert set(re.findall(r'\bT\.(\w+)',pathlib.Path('app.js').read_text(encoding='utf-8')))==set(USED)
 folder=lambda c:'' if c=='en' else c.lower()+'/'
-LABEL={'compare':'','logitech':'Logitech','razer':'Razer','steelseries':'SteelSeries','attack-shark':'Attack Shark'} # src/pages, in the order of the footer
+GUIDES=['mouse-battery-windows-11','headset-battery-taskbar','battery-without-g-hub-synapse','windows-11-battery-widget'] # what people type into a search engine
+LABEL={'compare':'','logitech':'Logitech','razer':'Razer','steelseries':'SteelSeries','attack-shark':'Attack Shark',**{p:'' for p in GUIDES}} # src/pages, in the order of the footer
 assert {p.stem for p in pathlib.Path('src/pages').glob('*.html')}==set(LABEL)
 ADDRESS={'index':'',**{p:p for p in ('devices-list','privacy','changelog',*LABEL)}} # the address of a page, without .html
 plain=lambda s:html.escape(html.unescape(re.sub(r'<[^>]+>','',s)))
@@ -149,6 +150,8 @@ def meta(name,c,title,about):
         app={'@context':'https://schema.org','@type':'SoftwareApplication','name':'BatteryHub','url':url(c),'description':html.unescape(plain(about)),'inLanguage':c,'image':BASE+'img/og.jpg',
             'applicationCategory':'UtilitiesApplication','operatingSystem':'Windows 10, Windows 11','processorRequirements':'x64, ARM64','softwareVersion':LISTED.lstrip('v'),
             'downloadUrl':GH+'/releases/latest','license':GH+'/blob/main/LICENSE','sameAs':GH,'author':{'@type':'Person','name':'ferloom','url':AUTHOR},'isAccessibleForFree':True,'offers':{'@type':'Offer','price':'0','priceCurrency':'USD'}}
+        faq={'@context':'https://schema.org','@type':'FAQPage','inLanguage':c,'mainEntity':[{'@type':'Question','name':html.unescape(plain(LANGS[c][f'q{i}'])),'acceptedAnswer':{'@type':'Answer','text':html.unescape(plain(LANGS[c][f'a{i}']))}} for i in range(1,7)]}
+        m.append('<script type="application/ld+json">'+json.dumps(faq,ensure_ascii=False).replace('<','\\u003c')+'</script>') # the same words as on the page
         if c=='en': m.append('<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'BatteryHub','url':BASE})+'</script>') # the name Google shows for the site
         m.append('<script type="application/ld+json">'+json.dumps(app,ensure_ascii=False).replace('<','\\u003c')+'</script>')
     return '\n'.join(m)
@@ -171,7 +174,7 @@ def page(p,c): # title, description, body
         assert (n,len(re.findall(r'\[[^\]]+\]',out)))==(s.count('<b>'),len(links)),(c,s)
         return re.sub(r'\[([^\]]+)\]',lambda m:links.pop(0)+m[1]+'</a>',out)
     return say('title',t),say('about',a),TEXT.sub(lambda m:m[1]+say(m[2],m[3]),body)
-def more(c): return '<p>'+''.join(f'<a href="{p}.html">{b or re.search("<h1>(.+?)</h1>",page(p,c)[2])[1]}</a>' for p,b in LABEL.items())+'</p>\n'
+def more(c): return ''.join('<p>'+''.join(f'<a href="{p}.html">{b or re.search("<h1>(.+?)</h1>",page(p,c)[2])[1]}</a>' for p,b in LABEL.items() if (p in GUIDES)==g)+'</p>\n' for g in (False,True))
 for b in LABEL.values():
     if b in brands: fill['BRAND_'+b]=group(b).replace('<details class="dev">','<details class="dev" open>',1); fill['NO_'+b]='<ul class="models no">'+''.join(f'<li class="model"><b>{md(m)}</b>{t}</li>' for m,t in cannot[b].values())+'</ul>'
 

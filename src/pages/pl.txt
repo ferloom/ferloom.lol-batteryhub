@@ -83,3 +83,57 @@ Attack Shark buduje myszy na platformach różnych producentów, więc dwa model
 *G3 Pro na kablu:* widać, że się ładuje, ale nie widać poziomu. Podłączona mysz wysyła ciągle tę samą liczbę, więc BatteryHub jej nie pokazuje.
 *X2 Pro i X98:* odczytywane tak, jak opisują to inne otwarte projekty, jeszcze niesprawdzone z BatteryHub na samych urządzeniach.
 L80 Pro ma to samo USB ID co kilka innych słuchawek, które odpowiadają inaczej, więc mógłby się pokazać zły poziom.
+Jak sprawdzić baterię myszy w Windows 11: BatteryHub
+Gdzie Windows 11 pokazuje baterię myszy Bluetooth, co zrobić z myszą na odbiorniku USB i jak mieć poziom cały czas na pasku zadań.
+Bateria myszy w Windows 11
+Dla myszy Bluetooth otwórz Ustawienia, a potem Bluetooth i urządzenia: Windows pokazuje tam poziom, jeśli mysz go podaje. Dla myszy z własnym odbiornikiem USB użyj programu producenta albo BatteryHub, który pokazuje poziom na pasku zadań.
+W samym Windows
+Otwórz *Ustawienia* skrótem Windows + I.
+Wybierz *Bluetooth i urządzenia*, potem *Urządzenia*.
+Poszukaj procentów obok myszy. Jeśli ich nie ma, mysz prawdopodobnie nie podaje poziomu systemowi Windows.
+Te same kroki opisuje [Pureinfotech].
+Na pasku zadań, zawsze na widoku
+BatteryHub trzyma poziom obok zegara, dla myszy Bluetooth i dla wielu myszy na odbiorniku 2,4 GHz. Jest darmowy i pyta o niego sam odbiornik.
+*Pobierz instalator* z [najnowszego wydania] i kliknij Instaluj. Uprawnienia administratora nie są potrzebne.
+*Spójrz obok zegara.* Urządzenie pojawi się tam samo, jeśli jest obsługiwane: zobacz [listę urządzeń].
+*Najedź na nie*, żeby zobaczyć pozostały czas i wykres ostatnich 12 godzin.
+Gdy nie widać poziomu
+*Urządzenie może spać albo być wyłączone.* Obudź je, a potem odśwież urządzenia w menu pod prawym przyciskiem.
+*Może nie być jeszcze obsługiwane.* Możesz wysłać prośbę z menu. Niektóre urządzenia w ogóle nie podają poziomu.
+Procent baterii słuchawek na pasku zadań Windows: BatteryHub
+Jak mieć procent baterii bezprzewodowych słuchawek na pasku zadań Windows i dlaczego liczba czasem skacze albo jest szacunkiem.
+Bateria słuchawek na pasku zadań
+BatteryHub pokazuje na pasku zadań Windows procent baterii wielu bezprzewodowych słuchawek, przez Bluetooth albo przez ich własny odbiornik USB. Sam Windows pokazuje go w ustawieniach Bluetooth, dla słuchawek, które go podają.
+Jak to ustawić
+Co znaczy ta liczba
+*Duże skoki:* niektóre słuchawki podają tylko 25, 50, 75 lub 100 %. Tyle wysyłają słuchawki, to nie błąd apki.
+*Szacunki:* niektóre wysyłają tylko napięcie, które BatteryHub przelicza na procenty.
+*Ładowanie:* nie wszystkie słuchawki mówią, że się ładują, a niektóre nie podają poziomu podczas ładowania.
+*Słuchawki douszne:* lewą i prawą można pokazać osobno, na przykład w AirPods i GameBuds.
+Modele i znane ograniczenia
+Według marki: [Logitech], [Razer], [SteelSeries]. Wszystkie pozostałe są na [liście urządzeń].
+Bateria Logitech bez G HUB, bateria Razer bez Synapse: BatteryHub
+Zobacz baterię myszy, klawiatury lub słuchawek Logitech albo Razer bez G HUB i Synapse, i sprawdź, do czego te programy nadal są potrzebne.
+Bateria bez G HUB i Synapse
+Nie potrzebujesz G HUB ani Synapse, żeby widzieć baterię: BatteryHub pyta sam odbiornik Logitech lub Razer i pokazuje poziom na pasku zadań Windows. Działa to dla obsługiwanych modeli.
+Logitech bez G HUB
+Większość bezprzewodowych myszy i klawiatur Logitech używa HID++. BatteryHub czyta go przez odbiornik, Bluetooth albo kabel. Słuchawki G i ASTRO obsługujemy model po modelu: [modele Logitech i ograniczenia].
+Razer bez Synapse
+Bezprzewodowe myszy i klawiatury Razer używają jednego rodzaju zapytania, a słuchawki obsługujemy po kolei: [modele Razer i ograniczenia].
+*Kraken V3 Pro:* jego poziom można odczytać tylko wtedy, gdy Synapse nie działa, bo Synapse zajmuje port, z którego się go czyta.
+Do czego nadal są potrzebne
+BatteryHub nie zastępuje G HUB ani Synapse. Podświetlenie, makra, ustawienia dźwięku i aktualizacje oprogramowania urządzeń Logitech i Razer zostają w programach producentów. BatteryHub nie jest dziełem firm Logitech ani Razer.
+Widżet baterii dla Windows 11: własny widżet Microsoftu i alternatywa
+Microsoft testuje widżet Battery Status z uczestnikami Windows Insider. Co o nim mówi i darmowa alternatywa, która już dziś pokazuje baterie urządzeń na pasku zadań.
+Widżet baterii dla Windows 11
+Microsoft testuje własny widżet Battery Status z uczestnikami Windows Insider. BatteryHub to darmowa alternatywa na już: pokazuje baterię bezprzewodowych urządzeń na pasku zadań Windows 10 i 11.
+Widżet Microsoftu
+Microsoft pokazał go w październiku 2026 w testowej wersji Windows 11, kompilacja 26340.9616. Opisuje go jako jeden widok poziomów baterii komputera i jego urządzeń peryferyjnych. Dodaje się go w panelu widżetów. Źródło: [informacje o wersji od Microsoftu].
+Te informacje nie mówią, jakie urządzenia potrafi odczytać ani kiedy dostaną go wszyscy. Ostatnio sprawdzaliśmy 27 grudnia 2026.
+Co robi BatteryHub
+*Zawsze na widoku:* poziom jest obok zegara albo jako widżet na pulpicie.
+*Bluetooth i odbiorniki USB:* zna z nazwy {{SUP}} modeli.
+*Więcej niż liczba:* pozostały czas, prognoza i 30 dni historii.
+*Czego nie ma:* baterii samego laptopa. BatteryHub pokazuje urządzenia bezprzewodowe.
+Inne programy
+Porównaliśmy jeszcze osiem darmowych apek, ze źródłami: [BatteryHub i inne apki].

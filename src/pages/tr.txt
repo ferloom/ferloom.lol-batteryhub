@@ -83,3 +83,57 @@ Seninkini görmek için Windows'ta Aygıt Yöneticisi'ni aç, alıcıyı bul ve 
 *Kabloya takılı G3 Pro:* şarj olduğunu görürsün ama seviyeyi görmezsin. Fare takılıyken hep aynı sayıyı gönderir, bu yüzden BatteryHub onu göstermez.
 *X2 Pro ve X98:* diğer açık kaynak projelerin belgelediği şekilde okunur, BatteryHub ile cihazların kendisinde henüz denenmedi.
 L80 Pro, USB kimliğini farklı yanıt veren birkaç başka kulaklıkla paylaşır, bu yüzden yanlış bir seviye gösterilebilirdi.
+Windows 11'de fare pilini görme: BatteryHub
+Windows 11 Bluetooth farenin pilini nerede gösterir, USB alıcılı farede ne yapmalı ve düzey görev çubuğunda nasıl tutulur.
+Windows 11'de fare pili
+Bluetooth fare için Ayarlar'ı, ardından Bluetooth ve cihazlar'ı aç: fare bildiriyorsa Windows düzeyi orada gösterir. Kendi USB alıcısı olan bir fare için üreticinin programını ya da düzeyi görev çubuğuna koyan BatteryHub'ı kullan.
+Windows'un kendisinde
+Windows + I ile *Ayarlar*'ı aç.
+*Bluetooth ve cihazlar*'ı, ardından *Cihazlar*'ı seç.
+Farenin yanındaki yüzdeyi ara. Yoksa fare büyük olasılıkla düzeyini Windows'a bildirmiyordur.
+Aynı adımları [Pureinfotech] da anlatıyor.
+Görev çubuğunda, hep göz önünde
+BatteryHub düzeyi saatin yanında tutar; Bluetooth farelerde ve 2,4 GHz alıcılı birçok farede çalışır. Ücretsizdir ve alıcının kendisine sorar.
+*Kurulumu indir:* [en son sürüm] sayfasından al ve Yükle'ye tıkla. Yönetici izni gerekmez.
+*Saatin yanına bak.* Cihazın destekleniyorsa orada kendiliğinden belirir: bkz. [cihaz listesi].
+*Üzerine gel* ve kalan süreyi, son 12 saatin grafiğini gör.
+Düzey görünmüyorsa
+*Cihaz uykuda ya da kapalı olabilir.* Uyandır, sonra sağ tık menüsünden cihazları yenile.
+*Henüz desteklenmiyor olabilir.* Menüden istek gönderebilirsin. Bazı cihazlar düzeyini hiç vermez.
+Windows görev çubuğunda kulaklık pil yüzdesi: BatteryHub
+Kablosuz kulaklığın pil yüzdesi Windows görev çubuğunda nasıl tutulur ve sayı neden bazen sıçrar ya da tahmindir.
+Görev çubuğunda kulaklık pili
+BatteryHub birçok kablosuz kulaklığın pil yüzdesini Windows görev çubuğunda gösterir; Bluetooth ya da kulaklığın kendi USB alıcısı üzerinden. Windows'un kendisi, bildiren kulaklıklar için bunu Bluetooth ayarlarında gösterir.
+Nasıl kurulur
+Sayı ne anlama gelir
+*Büyük sıçramalar:* bazı kulaklıklar yalnızca yüzde 25, 50, 75 ya da 100 bildirir. Bunu kulaklık gönderir, uygulamanın hatası değildir.
+*Tahminler:* bazıları yalnızca voltaj gönderir, BatteryHub bunu yüzdeye çevirir.
+*Şarj:* her kulaklık şarj olduğunu söylemez, bazıları da şarj sırasında düzey vermez.
+*Kulak içi kulaklıklar:* sol ve sağ ayrı gösterilebilir, örneğin AirPods ve GameBuds'ta.
+Modeller ve bilinen sınırlar
+Markaya göre: [Logitech], [Razer], [SteelSeries]. Diğerlerinin hepsi [cihaz listesinde].
+G HUB olmadan Logitech pili, Synapse olmadan Razer pili: BatteryHub
+Logitech ya da Razer fare, klavye ve kulaklığın pilini G HUB ve Synapse olmadan gör; bu programlara hâlâ ne için gerek olduğunu öğren.
+G HUB ve Synapse olmadan pil
+Pili görmek için G HUB'a da Synapse'e de gerek yok: BatteryHub, Logitech ya da Razer alıcısının kendisine sorar ve düzeyi Windows görev çubuğunda gösterir. Bu, desteklenen modellerde çalışır.
+G HUB olmadan Logitech
+Kablosuz Logitech fare ve klavyelerin çoğu HID++ konuşur. BatteryHub bunu alıcı, Bluetooth ya da kablo üzerinden okur. G ve ASTRO kulaklıklar model model desteklenir: [Logitech modelleri ve sınırlar].
+Synapse olmadan Razer
+Razer'ın kablosuz fare ve klavyeleri tek tür istek kullanır, kulaklıklar ise tek tek desteklenir: [Razer modelleri ve sınırlar].
+*Kraken V3 Pro:* düzeyi yalnızca Synapse çalışmıyorken okunabilir, çünkü okunduğu bağlantı noktasını Synapse tutar.
+Onlara hâlâ ne için gerek var
+BatteryHub, G HUB'ın ya da Synapse'in yerini almaz. Logitech ve Razer cihazlarının ışıkları, makroları, ses ayarları ve donanım yazılımı güncellemeleri üreticilerin programlarında kalır. BatteryHub'ı Logitech ya da Razer yapmıyor.
+Windows 11 için pil widget'ı: Microsoft'unki ve bir alternatif
+Microsoft, Battery Status widget'ını Windows Insider üyeleriyle deniyor. Onun hakkında ne diyor ve cihaz pillerini bugünden görev çubuğunda gösteren ücretsiz bir alternatif.
+Windows 11 için pil widget'ı
+Microsoft kendi Battery Status widget'ını Windows Insider üyeleriyle deniyor. BatteryHub bugün kullanabileceğin ücretsiz bir alternatif: kablosuz cihazlarının pilini Windows 10 ve 11 görev çubuğunda gösterir.
+Microsoft'un widget'ı
+Microsoft onu Ekim 2026'da Windows 11'in bir test sürümünde, 26340.9616 derlemesinde tanıttı. Bilgisayarın ve çevre birimlerinin pil düzeylerini tek yerde gösteren bir görünüm olarak anlatıyor. Widget panosundan ekleniyor. Kaynak: [Microsoft'un sürüm notları].
+Bu notlar hangi cihazları okuyabildiğini ya da herkese ne zaman geleceğini söylemiyor. En son 27 Aralık 2026'da baktık.
+BatteryHub ne yapar
+*Hep göz önünde:* düzey saatin yanında ya da masaüstündeki bir widget'ta durur.
+*Bluetooth ve USB alıcılar:* {{SUP}} modeli adıyla tanır.
+*Bir sayıdan fazlası:* kalan süre, tahmin ve 30 günlük geçmiş.
+*Dahil değil:* dizüstü bilgisayarın kendi pili. BatteryHub kablosuz cihazları gösterir.
+Diğer programlar
+Sekiz ücretsiz uygulamayı daha kaynaklarıyla karşılaştırdık: [BatteryHub ve diğer uygulamalar].

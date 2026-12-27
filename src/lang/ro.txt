@@ -189,3 +189,16 @@ gfix = Reparat
 gdev = Dispozitive noi
 gchg = Schimbat
 pvd = batteryhub.dev și ferloom.lol aparțin aceleiași persoane și rulează pe un singur server, cu un singur jurnal. Jurnalul notează și de pe ce site vii, deci se vede când treci de pe unul pe celălalt. Un link între ele transmite doar limba paginii. Nimic altceva nu este comun: fiecare site salvează separat limba aleasă.
+faqh = Întrebări și răspunsuri
+q1 = BatteryHub este gratuit?
+a1 = Da. Este gratuit și open source (GPL-3.0), fără reclame și fără conturi. Dacă ai plătit pe cineva pentru el, cere banii înapoi.
+q2 = Este sigur și ce trimite?
+a2 = BatteryHub nu are telemetrie: nivelurile bateriei, istoricul și setările rămân pe PC-ul tău. Se conectează la GitHub pentru versiuni, actualizări și suplimente și, ca orice site, GitHub îți vede adresa IP. Și suplimentele opționale se pot conecta la internet: Muzică caută versuri și coperte doar dacă activezi asta, iar Ping contactează serverele din lista lui. Programul de instalare este semnat digital și nu cere drepturi de administrator.
+q3 = Câtă memorie folosește?
+a3 = Am măsurat versiunea 3.1 în Managerul de activități: 2,18 MB fără suplimente și 4,70 MB cu patru suplimente și muzică pornită. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Cum am măsurat</a>.
+q4 = Ce dispozitive funcționează?
+a4 = {L} cunoaște după nume {n} mouse-uri, tastaturi, căști, controlere și alte dispozitive: vezi <a href="devices-list.html">lista de dispozitive</a>. Multe sunt citite așa cum le documentează alte proiecte open source și nu au fost încă încercate pe dispozitivul real.
+q5 = Și dacă dispozitivul meu lipsește?
+a5 = Dacă Windows îi arată bateria în setările Bluetooth, o arată și BatteryHub. Dacă nu, pregătește o cerere din meniul de clic dreapta și publică-o pe {D}. Unele dispozitive nu își comunică nivelul, așa că nu orice cerere poate fi îndeplinită.
+q6 = Prin ce diferă de alte aplicații?
+a6 = Este construit în jurul barei de activități și arată dispozitive de la mulți producători într-un singur widget, în loc de un program pentru fiecare marcă. L-am comparat cu alte 8 aplicații gratuite, cu surse: <a href="compare.html">BatteryHub și alte aplicații</a>.

@@ -189,3 +189,16 @@ gfix = Rättat
 gdev = Nya enheter
 gchg = Ändrat
 pvd = batteryhub.dev och ferloom.lol tillhör samma person och körs på en server med en gemensam logg. Loggen noterar också vilken webbplats du kommer från, så det syns när du går från den ena till den andra. En länk mellan dem för bara med sig sidans språk. Inget annat delas: varje webbplats sparar ditt språkval för sig.
+faqh = Frågor och svar
+q1 = Är BatteryHub gratis?
+a1 = Ja. Det är gratis och har öppen källkod (GPL-3.0), utan reklam och utan konton. Om du har betalat någon för det, begär pengarna tillbaka.
+q2 = Är det säkert, och vad skickar det?
+a2 = BatteryHub har ingen telemetri: batterinivåer, historik och inställningar stannar på din dator. Det ansluter till GitHub för versioner, uppdateringar och tillägg, och som alla webbplatser ser GitHub din IP-adress. Även valfria tillägg kan gå ut på nätet: Musik söker låttexter och omslag bara om du slår på det, och Ping kontaktar servrarna på sin lista. Installationsprogrammet är digitalt signerat och kräver inga administratörsrättigheter.
+q3 = Hur mycket minne använder det?
+a3 = Vi mätte version 3.1 i Aktivitetshanteraren: 2,18 MB utan tillägg och 4,70 MB med fyra tillägg och musik som spelas. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Så mätte vi</a>.
+q4 = Vilka enheter fungerar?
+a4 = {L} känner till {n} möss, tangentbord, headset, handkontroller och andra enheter vid namn: se <a href="devices-list.html">enhetslistan</a>. Många läses så som andra projekt med öppen källkod beskriver och har ännu inte provats på den riktiga enheten.
+q5 = Och om min enhet saknas?
+a5 = Om Windows visar dess batteri i Bluetooth-inställningarna visar BatteryHub det också. Om inte, gör en förfrågan i högerklicksmenyn och lägg upp den på {D}. Vissa enheter lämnar inte ut sin nivå, så alla önskemål går inte att uppfylla.
+q6 = Hur skiljer det sig från andra appar?
+a6 = Det är byggt kring aktivitetsfältet och visar enheter från många tillverkare i en enda widget, i stället för ett program per märke. Vi jämförde det med 8 andra gratisappar, med källor: <a href="compare.html">BatteryHub och andra appar</a>.

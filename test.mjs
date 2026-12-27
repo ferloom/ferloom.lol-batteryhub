@@ -19,11 +19,11 @@ for (const d of dirs) for (const f of fs.readdirSync('./' + d).filter(f => f.end
   for (const [, u] of h.matchAll(/ (?:href|src|poster|data-src)="(?!https?:|#)([^"?#]+)/g)) assert(fs.existsSync(d + u), `${d + f} -> ${u}`);
   const alt = [...h.matchAll(/hreflang="[\w-]+" href="(https[^"]+)"/g)].map(m => m[1]);
   assert(alt.length === 24 && alt.includes(url), d + f);
-  for (const p of ['compare', 'logitech', 'razer', 'steelseries', 'attack-shark']) assert(h.includes(`<a href="${p}.html">`), `${d + f}: no link to ${p}`);
+  for (const p of ['compare', 'logitech', 'razer', 'steelseries', 'attack-shark', 'mouse-battery-windows-11', 'headset-battery-taskbar', 'battery-without-g-hub-synapse', 'windows-11-battery-widget']) assert(h.includes(`<a href="${p}.html">`), `${d + f}: no link to ${p}`);
   assert.equal([...h.matchAll(/ data-offer="[^"|]+\|[^"|]+\|[^"|]+"/g)].length, 23, d + f); // the question about the language is on every page
   for (const [, j] of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(j);
 }
-assert.equal(seen.size, 23 * 9); // every page in every language
+assert.equal(seen.size, 23 * 13); // every page in every language
 // An address without a language opens in the saved one, only there, and every English page does it.
 for (const d of dirs) for (const f of ['index', 'devices-list', 'privacy', 'changelog', 'compare', 'razer', 'root/', 'root/gear/', 'root/donate/', 'root/privacy/'].map(p => p.startsWith('root/') ? 'root/' + d + p.slice(5) + 'index.html' : d + p + '.html')) {
   const code = fs.readFileSync(f, 'utf8').match(/<script>(try\{const l=.*?)<\/script>/)?.[1]; assert.equal(!!code, !d, f); if (d) continue;
@@ -32,6 +32,13 @@ for (const d of dirs) for (const f of ['index', 'devices-list', 'privacy', 'chan
 }
 const map = fs.readFileSync('sitemap.xml', 'utf8');
 assert.deepEqual([...map.matchAll(/<loc>([^<]+)/g)].map(m => m[1]).sort(), [...seen].sort());
+
+// The questions on the start page: the data for search engines says what the page says.
+for (const d of dirs) {
+  const h = fs.readFileSync(d + 'index.html', 'utf8'), bare = s => s.replace(/<[^>]+>/g, '').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  const data = [...h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(j => j['@type'] === 'FAQPage').mainEntity.flatMap(q => [q.name, q.acceptedAnswer.text]);
+  assert.equal(data.length, 12); assert.deepEqual([...h.slice(h.indexOf('id="faq"')).matchAll(/data-t="[qa]\d">(.*?)<\/(?:h3|p)>/g)].map(m => bare(m[1])), data, d);
+}
 
 // The change log: every release once, the newest open, every group with something in it.
 const log = fs.readFileSync('changelog.html', 'utf8'), versions = [...log.matchAll(/<details class="dev ver[^>]* id="(v[\d.]+)"/g)].map(m => m[1]);
@@ -53,7 +60,7 @@ for (const d of dirs) for (const p of ['', 'gear/', 'donate/', 'privacy/']) {
   new vm.Script([...h.matchAll(/<script>(.*?)<\/script>/gs)].map(m => m[1]).join('\n'), {filename: f}); // a syntax error or a name declared twice stops a whole page
   assert.equal([...h.matchAll(/<title>[^<]{5,}<\/title>/g)].length, 1, f); assert.equal([...h.matchAll(/ aria-current=true/g)].length, 1, f); assert.equal([...h.matchAll(/ data-offer="/g)].length, 23, f);
   assert(h.includes('href="https://tryfresh.fun/">Fresh11<'), f);
-  if (p === 'donate/') assert(h.includes(`class="row hub" href="https://batteryhub.dev/${d}"`), f); if (p !== 'privacy/') assert(h.includes(`href="/${d}privacy/"`), f);
+  if (p === 'donate/') assert(h.includes(`class="privacy" href="https://batteryhub.dev/${d}">BatteryHub</a><a class="privacy"`), f); if (p !== 'privacy/') assert(h.includes(`href="/${d}privacy/"`), f);
   const alt = [...h.matchAll(/<link rel="alternate" hreflang="[\w-]+" href="([^"]+)"/g)].map(m => m[1]); assert(alt.length === 24 && alt.includes(url), f);
   for (const [, u] of h.matchAll(/ (?:href|src|poster)="(?!https?:|#)([^"?]+)/g)) { assert(u[0] === '/', f + ' ' + u); assert(fs.existsSync('root' + u + (u.endsWith('/') ? 'index.html' : '')), f + ' -> ' + u); }
   for (const [, u] of h.matchAll(/ href="(https:\/\/batteryhub\.dev\/[^"]*)"/g)) assert(seen.has(u), f + ' -> ' + u);

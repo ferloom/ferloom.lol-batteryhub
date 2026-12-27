@@ -189,3 +189,16 @@ gfix = Naprawione
 gdev = Nowe urządzenia
 gchg = Zmienione
 pvd = batteryhub.dev i ferloom.lol należą do tej samej osoby i działają na jednym serwerze z jednym logiem. Log zapisuje też, z jakiej strony przychodzisz, więc widać w nim przejście z jednej na drugą. Link między nimi przenosi tylko język strony. Nic więcej nie jest wspólne: wybór języka każda strona zapisuje osobno.
+faqh = Pytania i odpowiedzi
+q1 = Czy BatteryHub jest darmowy?
+a1 = Tak. Jest darmowy i ma otwarty kod (GPL-3.0), bez reklam i bez kont. Jeśli komuś za niego zapłaciłeś, zażądaj zwrotu pieniędzy.
+q2 = Czy jest bezpieczny i co wysyła?
+a2 = BatteryHub nie ma telemetrii: poziomy baterii, historia i ustawienia zostają na Twoim komputerze. Łączy się z GitHubem po wersje, aktualizacje i dodatki, a GitHub, jak każda strona, widzi Twój adres IP. Opcjonalne dodatki też mogą łączyć się z internetem: Muzyka szuka tekstów i okładek tylko, gdy to włączysz, a Ping łączy się z serwerami ze swojej listy. Instalator jest podpisany cyfrowo i nie wymaga uprawnień administratora.
+q3 = Ile zajmuje pamięci?
+a3 = Wersja 3.1 zajęła w naszym pomiarze 2,18 MB w Menedżerze zadań bez dodatków i 4,70 MB z czterema dodatkami i włączoną muzyką. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Jak mierzyliśmy</a>.
+q4 = Jakie urządzenia działają?
+a4 = {L} zna z nazwy {n} myszy, klawiatur, słuchawek, kontrolerów i innych urządzeń: zobacz <a href="devices-list.html">listę urządzeń</a>. Wiele z nich odczytujemy tak, jak opisują to inne otwarte projekty, i nie były jeszcze sprawdzone na prawdziwym sprzęcie.
+q5 = A jeśli mojego urządzenia nie ma?
+a5 = Jeśli Windows pokazuje jego baterię w ustawieniach Bluetooth, BatteryHub też ją pokaże. Jeśli nie, wyślij prośbę z menu pod prawym przyciskiem i wklej ją na {D}. Niektóre urządzenia nie podają poziomu, więc nie każdą prośbę da się spełnić.
+q6 = Czym różni się od innych apek?
+a6 = Jest zbudowany wokół paska zadań i pokazuje urządzenia wielu producentów w jednym widżecie, zamiast osobnego programu dla każdej marki. Porównaliśmy go z 8 innymi darmowymi apkami, ze źródłami: <a href="compare.html">BatteryHub i inne apki</a>.

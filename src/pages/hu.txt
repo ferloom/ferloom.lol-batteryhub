@@ -83,3 +83,57 @@ A tiédet így nézheted meg: nyisd meg a Windows Eszközkezelőjét, keresd meg
 *G3 Pro kábelen:* látod, hogy tölt, de a szintet nem. Bedugva az egér folyton ugyanazt a számot küldi, ezért a BatteryHub nem mutatja.
 *X2 Pro és X98:* úgy olvassuk, ahogy más nyílt forráskódú projektek leírják, a BatteryHubbal magukon az eszközökön még nem próbáltuk.
 Az L80 Pro USB-azonosítója több más, eltérően válaszoló fejhallgatóéval egyezik, így rossz szint jelenhetne meg.
+Az egér töltöttsége Windows 11 alatt: BatteryHub
+Hol mutatja a Windows 11 egy Bluetooth-egér töltöttségét, mit tegyél USB-vevős egérrel, és hogyan legyen a szint mindig a tálcán.
+Az egér töltöttsége Windows 11 alatt
+Bluetooth-egérnél nyisd meg a Gépházat, majd a Bluetooth és eszközök lapot: a Windows ott mutatja a szintet, ha az egér jelenti. Saját USB-vevős egérnél a gyártó programja vagy a BatteryHub segít, amely a tálcára teszi a szintet.
+Magában a Windowsban
+Nyisd meg a *Gépházat* a Windows + I billentyűkkel.
+Válaszd a *Bluetooth és eszközök*, majd az *Eszközök* lapot.
+Keresd a százalékot az egér mellett. Ha nincs ott, az egér valószínűleg nem jelenti a szintjét a Windowsnak.
+Ugyanezeket a lépéseket írja le a [Pureinfotech].
+A tálcán, mindig szem előtt
+A BatteryHub az óra mellett tartja a szintet, Bluetooth-egereknél és sok 2,4 GHz-es vevős egérnél. Ingyenes, és magát a vevőt kérdezi.
+*Töltsd le a telepítőt* a [legújabb kiadásból], és kattints a Telepítés gombra. Nem kell rendszergazdai jog.
+*Nézz az óra mellé.* Az eszköz magától megjelenik ott, ha támogatott: lásd az [eszközlistát].
+*Mutass rá*, és látod a hátralévő időt és az utolsó 12 óra grafikonját.
+Ha nem jelenik meg szint
+*Az eszköz talán alszik vagy ki van kapcsolva.* Ébreszd fel, majd frissítsd az eszközöket a jobb gombos menüben.
+*Lehet, hogy még nem támogatott.* A menüből küldhetsz kérést. Néhány eszköz egyáltalán nem adja ki a szintjét.
+A headset töltöttsége százalékban a Windows tálcáján: BatteryHub
+Hogyan maradjon egy vezeték nélküli headset töltöttsége a Windows tálcáján, és miért ugrik néha a szám, vagy miért csak becslés.
+A headset töltöttsége a tálcán
+A BatteryHub sok vezeték nélküli headset töltöttségét mutatja százalékban a Windows tálcáján, Bluetoothon vagy a headset saját USB-vevőjén át. Maga a Windows a Bluetooth-beállításokban mutatja, azoknál a headseteknél, amelyek jelentik.
+Így állítsd be
+Mit jelent a szám
+*Nagy ugrások:* néhány headset csak 25, 50, 75 vagy 100 %-ot jelent. Ezt küldi a headset, nem az alkalmazás hibája.
+*Becslések:* néhány csak feszültséget küld, amelyet a BatteryHub számít át százalékra.
+*Töltés:* nem minden headset mondja meg, hogy tölt, és néhány töltés közben nem ad szintet.
+*Fülhallgatók:* a bal és a jobb külön is mutatható, például AirPods és GameBuds esetén.
+Modellek és ismert korlátok
+Márka szerint: [Logitech], [Razer], [SteelSeries]. Az összes többi az [eszközlistában] van.
+Logitech-töltöttség G HUB nélkül, Razer-töltöttség Synapse nélkül: BatteryHub
+Logitech vagy Razer egér, billentyűzet és headset töltöttsége G HUB és Synapse nélkül, és hogy mire kellenek még ezek a programok.
+Töltöttség G HUB és Synapse nélkül
+A töltöttség megnézéséhez nem kell sem G HUB, sem Synapse: a BatteryHub magát a Logitech- vagy Razer-vevőt kérdezi, és a szintet a Windows tálcáján mutatja. Ez a támogatott modelleknél működik.
+Logitech G HUB nélkül
+A legtöbb vezeték nélküli Logitech egér és billentyűzet a HID++ nyelvet beszéli. A BatteryHub ezt a vevőn, Bluetoothon vagy kábelen át olvassa. A G és ASTRO headsetek modellenként támogatottak: [Logitech modellek és korlátok].
+Razer Synapse nélkül
+A vezeték nélküli Razer egerek és billentyűzetek egyféle kérést használnak, a headsetek egyenként támogatottak: [Razer modellek és korlátok].
+*Kraken V3 Pro:* a szintje csak akkor olvasható, ha a Synapse nem fut, mert a Synapse lefoglalja a portot, amelyről olvasni lehet.
+Mire kellenek még
+A BatteryHub nem váltja ki a G HUB-ot vagy a Synapse-t. A Logitech- és Razer-eszközök világítása, makrói, hangbeállításai és firmware-frissítései a gyártók programjaiban maradnak. A BatteryHubot nem a Logitech vagy a Razer készíti.
+Akkumulátor-widget Windows 11-hez: a Microsofté és egy alternatíva
+A Microsoft egy Battery Status nevű widgetet tesztel a Windows Insider tagjaival. Mit mond róla, és egy ingyenes alternatíva, amely már ma a tálcán mutatja az eszközök töltöttségét.
+Akkumulátor-widget Windows 11-hez
+A Microsoft saját Battery Status widgetet tesztel a Windows Insider tagjaival. A BatteryHub ingyenes alternatíva már mára: a vezeték nélküli eszközeid töltöttségét mutatja a Windows 10 és 11 tálcáján.
+A Microsoft widgetje
+A Microsoft 2026 októberében mutatta be a Windows 11 egy tesztváltozatában, a 26340.9616 buildben. Leírása szerint egy helyen mutatja a PC és a perifériák töltöttségét. A widgettáblán lehet hozzáadni. Forrás: [a Microsoft kiadási megjegyzései].
+Ezek nem írják, mely eszközöket tudja olvasni, és mikor kapja meg mindenki. Utoljára 2026. december 27-én néztük meg.
+Mit tud a BatteryHub
+*Mindig szem előtt:* a szint az óra mellett vagy egy asztali widgetben van.
+*Bluetooth és USB-vevők:* {{SUP}} modellt ismer név szerint.
+*Több mint egy szám:* hátralévő idő, előrejelzés és 30 napnyi előzmény.
+*Nincs benne:* magának a laptopnak az akkumulátora. A BatteryHub vezeték nélküli eszközöket mutat.
+Más programok
+Még nyolc ingyenes alkalmazást hasonlítottunk össze, forrásokkal: [BatteryHub és más appok].

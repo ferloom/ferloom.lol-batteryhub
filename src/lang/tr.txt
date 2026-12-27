@@ -189,3 +189,16 @@ gfix = Düzeltildi
 gdev = Yeni cihazlar
 gchg = Değişti
 pvd = batteryhub.dev ve ferloom.lol aynı kişiye aittir ve tek günlüğü olan tek bir sunucuda çalışır. Günlük hangi siteden geldiğini de yazar, yani birinden diğerine geçtiğin görülür. Aralarındaki bağlantı yalnızca sayfanın dilini taşır. Başka hiçbir şey paylaşılmaz: her site dil seçimini ayrı saklar.
+faqh = Sorular ve yanıtlar
+q1 = BatteryHub ücretsiz mi?
+a1 = Evet. Ücretsiz ve açık kaynaklıdır (GPL-3.0); reklam ve hesap yoktur. Onun için birine para ödediysen paranı geri iste.
+q2 = Güvenli mi ve ne gönderir?
+a2 = BatteryHub'da telemetri yoktur: pil düzeyleri, geçmiş ve ayarlar bilgisayarında kalır. Sürümler, güncellemeler ve eklentiler için GitHub'a bağlanır ve her site gibi GitHub da IP adresini görür. İsteğe bağlı eklentiler de çevrimiçi olabilir: Müzik, şarkı sözlerini ve kapakları yalnızca sen açarsan arar; Ping ise listesindeki sunuculara ulaşır. Kurulum dijital olarak imzalıdır ve yönetici izni gerektirmez.
+q3 = Ne kadar bellek kullanır?
+a3 = 3.1 sürümünü Görev Yöneticisi'nde ölçtük: eklentisiz 2,18 MB, dört eklenti açık ve müzik çalarken 4,70 MB. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Nasıl ölçtük</a>.
+q4 = Hangi cihazlar çalışır?
+a4 = {L}; fare, klavye, kulaklık, oyun kumandası ve başka türden {n} cihazı adıyla tanır: bkz. <a href="devices-list.html">cihaz listesi</a>. Birçoğu diğer açık kaynaklı projelerin anlattığı gibi okunur ve henüz gerçek cihazda denenmedi.
+q5 = Cihazım listede yoksa ne olur?
+a5 = Windows pilini Bluetooth ayarlarında gösteriyorsa BatteryHub da gösterir. Göstermiyorsa sağ tık menüsünden bir istek hazırla ve {D} üzerinde paylaş. Bazı cihazlar düzeyini vermez, bu yüzden her istek karşılanamaz.
+q6 = Diğer uygulamalardan farkı ne?
+a6 = Görev çubuğu etrafında kuruludur ve her marka için ayrı program yerine birçok üreticinin cihazını tek widget'ta gösterir. Onu 8 ücretsiz uygulamayla kaynaklarıyla karşılaştırdık: <a href="compare.html">BatteryHub ve diğer uygulamalar</a>.

@@ -189,3 +189,16 @@ gfix = Corrigido
 gdev = Novos dispositivos
 gchg = Alterado
 pvd = batteryhub.dev e ferloom.lol são da mesma pessoa e rodam em um só servidor, com um só registro. Ele também anota de qual site você veio, então mostra quando você passa de um para o outro. Um link entre eles leva apenas o idioma da página. Nada mais é compartilhado: cada site salva o idioma escolhido separadamente.
+faqh = Perguntas e respostas
+q1 = O BatteryHub é gratuito?
+a1 = Sim. É gratuito e de código aberto (GPL-3.0), sem anúncios e sem contas. Se você pagou a alguém por ele, peça o dinheiro de volta.
+q2 = É seguro, e o que ele envia?
+a2 = O BatteryHub não tem telemetria: níveis de bateria, histórico e configurações ficam no seu PC. Ele se conecta ao GitHub para versões, atualizações e complementos e, como qualquer site, o GitHub vê seu endereço IP. Os complementos opcionais também podem se conectar: Música só procura letras e capas se você ativar isso, e Ping contata os servidores da lista dele. O instalador é assinado digitalmente e não precisa de direitos de administrador.
+q3 = Quanta memória ele usa?
+a3 = Medimos a versão 3.1 no Gerenciador de Tarefas: 2,18 MB sem complementos e 4,70 MB com quatro complementos e música tocando. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Como medimos</a>.
+q4 = Quais dispositivos funcionam?
+a4 = {L} conhece {n} mouses, teclados, headsets, controles e outros dispositivos pelo nome: veja a <a href="devices-list.html">lista de dispositivos</a>. Muitos são lidos como outros projetos de código aberto documentam e ainda não foram testados no dispositivo real.
+q5 = E se meu dispositivo não estiver na lista?
+a5 = Se o Windows mostra a bateria dele nas configurações de Bluetooth, o BatteryHub também mostra. Se não, prepare um pedido no menu do botão direito e publique no {D}. Alguns dispositivos não informam o nível, então nem todo pedido pode ser atendido.
+q6 = Qual a diferença para outros apps?
+a6 = Ele é feito em torno da barra de tarefas e mostra dispositivos de muitos fabricantes em um só widget, em vez de um programa por marca. Comparamos com outros 8 apps gratuitos, com fontes: <a href="compare.html">BatteryHub e outros apps</a>.

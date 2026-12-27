@@ -189,3 +189,16 @@ gfix = Opgelost
 gdev = Nieuwe apparaten
 gchg = Gewijzigd
 pvd = batteryhub.dev en ferloom.lol zijn van dezelfde persoon en draaien op één server met één logboek. Daarin staat ook van welke site je komt, dus ook wanneer je van de ene naar de andere gaat. Een link ertussen geeft alleen de taal van de pagina door. Verder wordt er niets gedeeld: elke site bewaart je taalkeuze apart.
+faqh = Vragen en antwoorden
+q1 = Is BatteryHub gratis?
+a1 = Ja. Het is gratis en opensource (GPL-3.0), zonder advertenties en zonder accounts. Heb je er iemand voor betaald, vraag dan je geld terug.
+q2 = Is het veilig, en wat verstuurt het?
+a2 = BatteryHub heeft geen telemetrie: batterijniveaus, geschiedenis en instellingen blijven op je pc. Het maakt verbinding met GitHub voor versies, updates en add-ons, en zoals elke site ziet GitHub je IP-adres. Ook optionele add-ons kunnen online gaan: Muziek zoekt songteksten en hoezen alleen als je dat aanzet, en Ping benadert de servers op zijn lijst. Het installatieprogramma is digitaal ondertekend en heeft geen beheerdersrechten nodig.
+q3 = Hoeveel geheugen gebruikt het?
+a3 = We maten versie 3.1 in Taakbeheer: 2,18 MB zonder add-ons, en 4,70 MB met vier add-ons en spelende muziek. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Hoe we hebben gemeten</a>.
+q4 = Welke apparaten werken?
+a4 = {L} kent {n} muizen, toetsenborden, headsets, controllers en andere apparaten bij naam: zie de <a href="devices-list.html">apparatenlijst</a>. Veel ervan worden gelezen zoals andere opensourceprojecten het beschrijven en zijn nog niet op het echte apparaat geprobeerd.
+q5 = En als mijn apparaat ontbreekt?
+a5 = Toont Windows de batterij in de Bluetooth-instellingen, dan toont BatteryHub die ook. Zo niet, maak dan een verzoek vanuit het rechtsklikmenu en plaats het op {D}. Sommige apparaten geven hun niveau niet door, dus niet elk verzoek kan worden ingewilligd.
+q6 = Wat is het verschil met andere apps?
+a6 = Het is om de taakbalk heen gebouwd en toont apparaten van veel makers in één widget, in plaats van één programma per merk. We vergeleken het met 8 andere gratis apps, met bronnen: <a href="compare.html">BatteryHub en andere apps</a>.

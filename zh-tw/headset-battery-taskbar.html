@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="icon" href="../img/batteryhub.ico">
+<title>在 Windows 工作列顯示耳機電量百分比：BatteryHub</title>
+<meta name="description" content="如何讓無線耳機的電量百分比一直顯示在 Windows 工作列上，以及為什麼數字有時會跳動或只是估算。">
+<link rel="canonical" href="https://batteryhub.dev/zh-tw/headset-battery-taskbar">
+<link rel="alternate" hreflang="bn" href="https://batteryhub.dev/bn/headset-battery-taskbar">
+<link rel="alternate" hreflang="cs" href="https://batteryhub.dev/cs/headset-battery-taskbar">
+<link rel="alternate" hreflang="de" href="https://batteryhub.dev/de/headset-battery-taskbar">
+<link rel="alternate" hreflang="en" href="https://batteryhub.dev/headset-battery-taskbar">
+<link rel="alternate" hreflang="es" href="https://batteryhub.dev/es/headset-battery-taskbar">
+<link rel="alternate" hreflang="fr" href="https://batteryhub.dev/fr/headset-battery-taskbar">
+<link rel="alternate" hreflang="hu" href="https://batteryhub.dev/hu/headset-battery-taskbar">
+<link rel="alternate" hreflang="id" href="https://batteryhub.dev/id/headset-battery-taskbar">
+<link rel="alternate" hreflang="it" href="https://batteryhub.dev/it/headset-battery-taskbar">
+<link rel="alternate" hreflang="ja" href="https://batteryhub.dev/ja/headset-battery-taskbar">
+<link rel="alternate" hreflang="ko" href="https://batteryhub.dev/ko/headset-battery-taskbar">
+<link rel="alternate" hreflang="nl" href="https://batteryhub.dev/nl/headset-battery-taskbar">
+<link rel="alternate" hreflang="pl" href="https://batteryhub.dev/pl/headset-battery-taskbar">
+<link rel="alternate" hreflang="pt-BR" href="https://batteryhub.dev/pt-br/headset-battery-taskbar">
+<link rel="alternate" hreflang="ro" href="https://batteryhub.dev/ro/headset-battery-taskbar">
+<link rel="alternate" hreflang="ru" href="https://batteryhub.dev/ru/headset-battery-taskbar">
+<link rel="alternate" hreflang="sv" href="https://batteryhub.dev/sv/headset-battery-taskbar">
+<link rel="alternate" hreflang="th" href="https://batteryhub.dev/th/headset-battery-taskbar">
+<link rel="alternate" hreflang="tr" href="https://batteryhub.dev/tr/headset-battery-taskbar">
+<link rel="alternate" hreflang="uk" href="https://batteryhub.dev/uk/headset-battery-taskbar">
+<link rel="alternate" hreflang="vi" href="https://batteryhub.dev/vi/headset-battery-taskbar">
+<link rel="alternate" hreflang="zh-CN" href="https://batteryhub.dev/zh-cn/headset-battery-taskbar">
+<link rel="alternate" hreflang="zh-TW" href="https://batteryhub.dev/zh-tw/headset-battery-taskbar">
+<link rel="alternate" hreflang="x-default" href="https://batteryhub.dev/headset-battery-taskbar">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BatteryHub">
+<meta property="og:url" content="https://batteryhub.dev/zh-tw/headset-battery-taskbar">
+<meta property="og:title" content="在 Windows 工作列顯示耳機電量百分比：BatteryHub">
+<meta property="og:description" content="如何讓無線耳機的電量百分比一直顯示在 Windows 工作列上，以及為什麼數字有時會跳動或只是估算。">
+<meta property="og:image" content="https://batteryhub.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BatteryHub">
+<meta name="twitter:card" content="summary_large_image">
+<script>const LANG = 'zh-TW', UP = '../', V = '?v=91a2de94', T = {"recharge": "0%。點擊充電。", "mouse": "滑鼠", "headset": "耳機", "keyboard": "鍵盤", "controller": "控制器", "earbuds": "入耳式耳機", "now": "現在", "ago": "{time}前", "in": "{t}後", "fam": "沒有項目寫明這個確切型號。一筆項目往往涵蓋整個系列，因此這裡列出「{q}」的全部內容。", "sup": "支援", "uns": "不支援"};</script>
+<link rel="stylesheet" href="../style.css?v=91a2de94">
+
+</head>
+<body class="devices">
+<nav class="nav">
+<a class="brand" href="index.html"><span class="cellicon" aria-hidden="true"><i></i></span>BatteryHub</a>
+<div class="links"><a href="index.html" data-t="home">首頁</a><a href="devices-list.html" data-t="devices">裝置</a><a href="changelog.html" data-t="chh">更新紀錄</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor">GitHub</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a class="btn small" href="https://ferloom.lol/zh-tw/donate/" data-t="donate">贊助</a><button type="button" class="pick" popovertarget="langs" data-ta="aria-label=language" aria-label="語言"><i class="flag" style="--f:22"></i></button></div>
+<div popover id="langs" class="langs"><a href="../headset-battery-taskbar.html" lang="en" hreflang="en" data-offer="Your browser is set to English. Show this page in English?|Yes, in English|No, keep it"><i class="flag" style="--f:3"></i>English</a><a href="../bn/headset-battery-taskbar.html" lang="bn" hreflang="bn" data-offer="আপনার ব্রাউজারের ভাষা বাংলা। পৃষ্ঠাটি বাংলায় দেখাব?|বাংলায় দেখান|না, থাক"><i class="flag" style="--f:0"></i>বাংলা</a><a href="../cs/headset-battery-taskbar.html" lang="cs" hreflang="cs" data-offer="Zjistili jsme, že váš prohlížeč je v češtině. Zobrazit stránku česky?|Ano, česky|Ne, nechat"><i class="flag" style="--f:1"></i>Čeština</a><a href="../de/headset-battery-taskbar.html" lang="de" hreflang="de" data-offer="Dein Browser ist auf Deutsch eingestellt. Seite auf Deutsch anzeigen?|Ja, auf Deutsch|Nein, so lassen"><i class="flag" style="--f:2"></i>Deutsch</a><a href="../es/headset-battery-taskbar.html" lang="es" hreflang="es" data-offer="Tu navegador está en español. ¿Mostrar la página en español?|Sí, en español|No, dejarla así"><i class="flag" style="--f:4"></i>Español</a><a href="../fr/headset-battery-taskbar.html" lang="fr" hreflang="fr" data-offer="Votre navigateur est en français. Afficher la page en français ?|Oui, en français|Non, laisser ainsi"><i class="flag" style="--f:5"></i>Français</a><a href="../hu/headset-battery-taskbar.html" lang="hu" hreflang="hu" data-offer="A böngésződ nyelve magyar. Megjelenítsük az oldalt magyarul?|Igen, magyarul|Nem, maradjon így"><i class="flag" style="--f:6"></i>Magyar</a><a href="../id/headset-battery-taskbar.html" lang="id" hreflang="id" data-offer="Bahasa browser Anda Indonesia. Tampilkan halaman ini dalam bahasa Indonesia?|Ya, tampilkan|Tidak, biarkan"><i class="flag" style="--f:7"></i>Bahasa Indonesia</a><a href="../it/headset-battery-taskbar.html" lang="it" hreflang="it" data-offer="Il tuo browser è in italiano. Mostrare la pagina in italiano?|Sì, in italiano|No, lascia così"><i class="flag" style="--f:8"></i>Italiano</a><a href="../ja/headset-battery-taskbar.html" lang="ja" hreflang="ja" data-offer="ブラウザーの言語は日本語です。このページを日本語で表示しますか?|日本語で表示|このまま"><i class="flag" style="--f:9"></i>日本語</a><a href="../ko/headset-battery-taskbar.html" lang="ko" hreflang="ko" data-offer="브라우저 언어가 한국어입니다. 이 페이지를 한국어로 볼까요?|한국어로 보기|그대로 두기"><i class="flag" style="--f:10"></i>한국어</a><a href="../nl/headset-battery-taskbar.html" lang="nl" hreflang="nl" data-offer="Je browser staat op Nederlands. Deze pagina in het Nederlands tonen?|Ja, in het Nederlands|Nee, laat zo"><i class="flag" style="--f:11"></i>Nederlands</a><a href="../pl/headset-battery-taskbar.html" lang="pl" hreflang="pl" data-offer="Wykryliśmy, że Twoja przeglądarka jest po polsku. Pokazać stronę po polsku?|Tak, po polsku|Nie, zostaw"><i class="flag" style="--f:12"></i>Polski</a><a href="../pt-br/headset-battery-taskbar.html" lang="pt-BR" hreflang="pt-BR" data-offer="Seu navegador está em português. Mostrar a página em português?|Sim, em português|Não, deixar assim"><i class="flag" style="--f:13"></i>Português (Brasil)</a><a href="../ro/headset-battery-taskbar.html" lang="ro" hreflang="ro" data-offer="Browserul tău este în română. Afișăm pagina în română?|Da, în română|Nu, las-o așa"><i class="flag" style="--f:14"></i>Română</a><a href="../ru/headset-battery-taskbar.html" lang="ru" hreflang="ru" data-offer="Язык вашего браузера: русский. Показать страницу на русском?|Да, на русском|Нет, оставить"><i class="flag" style="--f:15"></i>Русский</a><a href="../sv/headset-battery-taskbar.html" lang="sv" hreflang="sv" data-offer="Din webbläsare är på svenska. Visa sidan på svenska?|Ja, på svenska|Nej, låt vara"><i class="flag" style="--f:16"></i>Svenska</a><a href="../th/headset-battery-taskbar.html" lang="th" hreflang="th" data-offer="เบราว์เซอร์ของคุณเป็นภาษาไทย แสดงหน้านี้เป็นภาษาไทยไหม|แสดงภาษาไทย|ไม่ ใช้แบบเดิม"><i class="flag" style="--f:17"></i>ไทย</a><a href="../tr/headset-battery-taskbar.html" lang="tr" hreflang="tr" data-offer="Tarayıcının dili Türkçe. Sayfayı Türkçe gösterelim mi?|Evet, Türkçe|Hayır, kalsın"><i class="flag" style="--f:18"></i>Türkçe</a><a href="../uk/headset-battery-taskbar.html" lang="uk" hreflang="uk" data-offer="Мова вашого браузера: українська. Показати сторінку українською?|Так, українською|Ні, залишити"><i class="flag" style="--f:19"></i>Українська</a><a href="../vi/headset-battery-taskbar.html" lang="vi" hreflang="vi" data-offer="Trình duyệt của bạn dùng tiếng Việt. Hiển thị trang này bằng tiếng Việt?|Có, tiếng Việt|Không, giữ nguyên"><i class="flag" style="--f:20"></i>Tiếng Việt</a><a href="../zh-cn/headset-battery-taskbar.html" lang="zh-CN" hreflang="zh-CN" data-offer="你的浏览器语言是简体中文。要用简体中文显示此页面吗？|用简体中文显示|保持不变"><i class="flag" style="--f:21"></i>简体中文</a><a href="../zh-tw/headset-battery-taskbar.html" lang="zh-TW" hreflang="zh-TW" data-offer="你的瀏覽器語言是繁體中文。要用繁體中文顯示此頁面嗎？|用繁體中文顯示|維持不變" aria-current=true><i class="flag" style="--f:22"></i>繁體中文</a></div>
+</nav>
+<main class="narrow prose">
+<header class="dhead"><h1>在工作列上顯示耳機電量</h1>
+<p class="sub">BatteryHub 在 Windows 工作列上顯示許多無線耳機的電量百分比，透過藍牙或耳機專屬的 USB 接收器讀取。Windows 本身會在藍牙設定裡顯示，前提是耳機會回報電量。</p></header>
+<h2>如何設定</h2>
+<ul class="facts">
+<li><b>下載安裝程式：</b>從<a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest">最新版本</a>取得，然後按一下「安裝」。不需要系統管理員權限。</li>
+<li><b>看時鐘旁邊。</b>只要裝置受支援，就會自動出現在那裡：請看<a href="devices-list.html">裝置清單</a>。</li>
+<li><b>把游標移到上面</b>，即可看到剩餘時間和最近 12 小時的圖表。</li>
+</ul>
+<h2>數字的意思</h2>
+<ul class="facts">
+<li><b>大幅跳動：</b>有些耳機只回報 25、50、75 或 100 %。這是耳機傳送的數值，不是應用程式的錯誤。</li>
+<li><b>估算：</b>有些只傳送電壓，由 BatteryHub 換算成百分比。</li>
+<li><b>充電：</b>並非每款耳機都會說明自己在充電，有些在充電時不提供電量。</li>
+<li><b>入耳式耳機：</b>左右可以分開顯示，例如 AirPods 和 GameBuds。</li>
+</ul>
+<h2>型號和已知限制</h2>
+<p>依品牌：<a href="logitech.html">Logitech</a>、<a href="razer.html">Razer</a>、<a href="steelseries.html">SteelSeries</a>。其他型號都在<a href="devices-list.html">裝置清單</a>裡。</p>
+<h2>如果沒有顯示電量</h2>
+<ul class="facts">
+<li><b>裝置可能在休眠或已關機。</b>先喚醒它，再在右鍵選單裡重新整理裝置。</li>
+<li><b>可能還不受支援。</b>你可以從選單送出請求。有些裝置完全不提供電量。</li>
+</ul>
+
+<div class="actions"><a class="btn" href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest" data-t="dl">下載 <span data-stat="version">v3.1</span></a><a class="btn ghost" href="devices-list.html" data-t="all">查看全部 1027 款支援的裝置</a><a class="btn discord" href="https://discord.gg/aVp2E7a9tb" data-t="wrong">有問題？在 Discord 上回報</a></div>
+</main>
+<footer class="foot">
+<p><strong data-t="free">BatteryHub 是免費的。切勿為它付費。</strong></p>
+<p><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor" data-t="src">原始碼</a><a href="https://github.com/ferloom" data-t="by">作者：ferloom</a><a href="https://discord.gg/aVp2E7a9tb">Discord</a><a href="https://ferloom.lol/zh-tw/donate/" data-t="donate">贊助</a><a href="changelog.html" data-t="chh">更新紀錄</a><a href="privacy.html" data-t="pvh">隱私權</a><a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/LICENSE">GPL-3.0</a></p>
+<p><a href="compare.html">BatteryHub 與其他應用程式</a><a href="logitech.html">Logitech</a><a href="razer.html">Razer</a><a href="steelseries.html">SteelSeries</a><a href="attack-shark.html">Attack Shark</a></p>
+<p><a href="mouse-battery-windows-11.html">在 Windows 11 上查看滑鼠電量</a><a href="headset-battery-taskbar.html">在工作列上顯示耳機電量</a><a href="battery-without-g-hub-synapse.html">不用 G HUB 或 Synapse 看電量</a><a href="windows-11-battery-widget.html">Windows 11 電池小工具</a></p>
+<p class="dim" data-t="dim">用 Rust 重寫的原版 <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub (krisgfx9)</a>。產品名稱歸其所有者所有。</p>
+</footer>
+<svg id="juice" aria-hidden="true" hidden><path/><text x="50%" y="50%"/></svg>
+<div id="cell" aria-hidden="true"><i></i><b></b></div>
+<script src="../app.js?v=91a2de94"></script>
+
+</body></html>

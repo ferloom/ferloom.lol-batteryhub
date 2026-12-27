@@ -189,3 +189,16 @@ gfix = Corretto
 gdev = Nuovi dispositivi
 gchg = Modificato
 pvd = batteryhub.dev e ferloom.lol appartengono alla stessa persona e girano su un solo server con un solo registro. Il registro annota anche da quale sito arrivi, quindi mostra quando passi dall’uno all’altro. Un link tra i due porta con sé solo la lingua della pagina. Non viene condiviso altro: ogni sito salva per conto suo la lingua scelta.
+faqh = Domande e risposte
+q1 = BatteryHub è gratuita?
+a1 = Sì. È gratuita e open source (GPL-3.0), senza pubblicità e senza account. Se l'hai pagata a qualcuno, chiedi il rimborso.
+q2 = È sicura, e che cosa invia?
+a2 = BatteryHub non ha telemetria: livelli di batteria, cronologia e impostazioni restano sul tuo PC. Si collega a GitHub per versioni, aggiornamenti e componenti aggiuntivi e, come ogni sito, GitHub vede il tuo indirizzo IP. Anche i componenti aggiuntivi facoltativi possono andare online: Musica cerca testi e copertine solo se lo attivi, e Ping contatta i server del suo elenco. Il programma di installazione è firmato digitalmente e non richiede diritti di amministratore.
+q3 = Quanta memoria usa?
+a3 = Abbiamo misurato la versione 3.1 in Gestione attività: 2,18 MB senza componenti aggiuntivi e 4,70 MB con quattro componenti aggiuntivi e la musica in riproduzione. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Come abbiamo misurato</a>.
+q4 = Quali dispositivi funzionano?
+a4 = {L} conosce per nome {n} mouse, tastiere, cuffie, controller e altri dispositivi: vedi la <a href="devices-list.html">lista dei dispositivi</a>. Molti sono letti come documentato da altri progetti open source e non sono ancora stati provati sul dispositivo reale.
+q5 = E se manca il mio dispositivo?
+a5 = Se Windows mostra la sua batteria nelle impostazioni Bluetooth, la mostra anche BatteryHub. Altrimenti prepara una richiesta dal menu del clic destro e pubblicala su {D}. Alcuni dispositivi non comunicano il livello, quindi non tutte le richieste si possono esaudire.
+q6 = In che cosa è diversa dalle altre app?
+a6 = È costruita attorno alla barra delle applicazioni e mostra dispositivi di molti produttori in un solo widget, invece di un programma per marca. L'abbiamo confrontata con altre 8 app gratuite, con le fonti: <a href="compare.html">BatteryHub e altre app</a>.

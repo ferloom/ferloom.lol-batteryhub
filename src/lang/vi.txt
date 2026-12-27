@@ -189,3 +189,16 @@ gfix = Đã sửa
 gdev = Thiết bị mới
 gchg = Thay đổi
 pvd = batteryhub.dev và ferloom.lol thuộc về cùng một người và chạy trên một máy chủ với một nhật ký chung. Nhật ký cũng ghi bạn đến từ trang nào, nên có thể thấy khi bạn chuyển từ trang này sang trang kia. Liên kết giữa hai trang chỉ mang theo ngôn ngữ của trang. Không có gì khác được chia sẻ: mỗi trang tự lưu ngôn ngữ bạn chọn.
+faqh = Hỏi và đáp
+q1 = BatteryHub có miễn phí không?
+a1 = Có. Ứng dụng miễn phí và mã nguồn mở (GPL-3.0), không quảng cáo, không tài khoản. Nếu bạn đã trả tiền cho ai đó để có nó, hãy đòi lại tiền.
+q2 = Nó có an toàn không, và gửi đi những gì?
+a2 = BatteryHub không thu thập dữ liệu: mức pin, lịch sử và cài đặt ở lại trên PC của bạn. Nó kết nối GitHub để lấy danh sách phiên bản, bản cập nhật và tiện ích, và như mọi trang web, GitHub thấy địa chỉ IP của bạn. Các tiện ích tùy chọn cũng có thể lên mạng: Nhạc chỉ tìm lời bài hát và ảnh bìa khi bạn bật, còn Ping liên hệ các máy chủ trong danh sách của nó. Bộ cài đã được ký số và không cần quyền quản trị.
+q3 = Nó dùng bao nhiêu bộ nhớ?
+a3 = Chúng tôi đo phiên bản 3.1 trong Trình quản lý Tác vụ: 2,18 MB khi không có tiện ích, và 4,70 MB với bốn tiện ích và nhạc đang phát. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Cách chúng tôi đo</a>.
+q4 = Những thiết bị nào dùng được?
+a4 = {L} biết tên {n} chuột, bàn phím, tai nghe, tay cầm và thiết bị khác: xem <a href="devices-list.html">danh sách thiết bị</a>. Nhiều thiết bị được đọc theo cách các dự án mã nguồn mở khác mô tả và chưa được thử trên máy thật.
+q5 = Nếu thiết bị của tôi không có thì sao?
+a5 = Nếu Windows hiện pin của nó trong cài đặt Bluetooth, BatteryHub cũng hiện. Nếu không, hãy tạo yêu cầu từ menu chuột phải rồi đăng lên {D}. Một số thiết bị không cho biết mức pin, nên không phải yêu cầu nào cũng đáp ứng được.
+q6 = Nó khác các ứng dụng khác ở điểm nào?
+a6 = Nó được làm xoay quanh thanh tác vụ và hiện thiết bị của nhiều hãng trong một widget, thay vì mỗi hãng một chương trình. Chúng tôi đã so sánh nó với 8 ứng dụng miễn phí khác, có dẫn nguồn: <a href="compare.html">BatteryHub và các ứng dụng khác</a>.

@@ -83,3 +83,57 @@ Chcete-li vidět svůj, otevřete ve Windows Správce zařízení, najděte při
 *G3 Pro na kabelu:* vidíte, že se nabíjí, ale ne úroveň. Zapojená myš posílá stále stejné číslo, proto ho BatteryHub neukazuje.
 *X2 Pro a X98:* čtou se tak, jak to popisují jiné projekty s otevřeným kódem, s BatteryHub zatím nevyzkoušeno na samotných zařízeních.
 L80 Pro sdílí USB ID s několika dalšími sluchátky, která odpovídají jinak, takže by se mohla ukázat špatná úroveň.
+Jak zjistit baterii myši ve Windows 11: BatteryHub
+Kde Windows 11 ukazují baterii Bluetooth myši, co s myší na USB přijímači a jak mít stav stále na hlavním panelu.
+Baterie myši ve Windows 11
+U Bluetooth myši otevřete Nastavení a pak Bluetooth a zařízení: Windows tam ukážou stav, pokud ho myš hlásí. U myši s vlastním USB přijímačem použijte program výrobce nebo BatteryHub, který dá stav na hlavní panel.
+Přímo ve Windows
+Otevřete *Nastavení* pomocí Windows + I.
+Zvolte *Bluetooth a zařízení*, pak *Zařízení*.
+Najděte procenta vedle myši. Pokud tam nejsou, myš svůj stav Windows nejspíš nehlásí.
+Stejné kroky popisuje [Pureinfotech].
+Na hlavním panelu, stále na očích
+BatteryHub drží stav vedle hodin, u Bluetooth myší i u mnoha myší na 2,4GHz přijímači. Je zdarma a ptá se přímo přijímače.
+*Stáhněte instalátor* z [nejnovější verze] a klikněte na Instalovat. Práva správce nejsou potřeba.
+*Podívejte se vedle hodin.* Zařízení se tam objeví samo, pokud je podporované: viz [seznam zařízení].
+*Najeďte na něj* a uvidíte zbývající čas a graf posledních 12 hodin.
+Když se stav neobjeví
+*Zařízení možná spí nebo je vypnuté.* Probuďte ho a pak obnovte zařízení v nabídce pravého tlačítka.
+*Možná ještě není podporované.* Žádost můžete poslat z nabídky. Některá zařízení svůj stav vůbec nesdělují.
+Procenta baterie sluchátek na hlavním panelu Windows: BatteryHub
+Jak mít procenta baterie bezdrátových sluchátek na hlavním panelu Windows a proč číslo někdy skáče nebo je jen odhad.
+Baterie sluchátek na hlavním panelu
+BatteryHub ukazuje na hlavním panelu Windows procenta baterie mnoha bezdrátových sluchátek, přes Bluetooth nebo jejich vlastní USB přijímač. Samotné Windows je ukazují v nastavení Bluetooth, u sluchátek, která je hlásí.
+Jak to nastavit
+Co číslo znamená
+*Velké skoky:* některá sluchátka hlásí jen 25, 50, 75 nebo 100 %. To posílají sluchátka, není to chyba aplikace.
+*Odhady:* některá posílají jen napětí, které BatteryHub převádí na procenta.
+*Nabíjení:* ne všechna sluchátka řeknou, že se nabíjejí, a některá při nabíjení stav nedávají.
+*Špunty:* levé a pravé lze ukázat zvlášť, například u AirPods a GameBuds.
+Modely a známá omezení
+Podle značky: [Logitech], [Razer], [SteelSeries]. Všechny ostatní jsou v [seznamu zařízení].
+Baterie Logitech bez G HUB, baterie Razer bez Synapse: BatteryHub
+Baterie myši, klávesnice nebo sluchátek Logitech či Razer bez G HUB a Synapse a k čemu tyto programy stále potřebujete.
+Baterie bez G HUB a Synapse
+Abyste viděli baterii, G HUB ani Synapse nepotřebujete: BatteryHub se ptá přímo přijímače Logitech nebo Razer a ukazuje stav na hlavním panelu Windows. Funguje to u podporovaných modelů.
+Logitech bez G HUB
+Většina bezdrátových myší a klávesnic Logitech mluví HID++. BatteryHub ho čte přes přijímač, Bluetooth nebo kabel. Sluchátka G a ASTRO jsou podporovaná model po modelu: [modely Logitech a omezení].
+Razer bez Synapse
+Bezdrátové myši a klávesnice Razer sdílejí jeden druh dotazu a sluchátka jsou podporovaná jednotlivě: [modely Razer a omezení].
+*Kraken V3 Pro:* jeho stav lze číst, jen když Synapse neběží, protože Synapse drží port, ze kterého se čte.
+K čemu je stále potřebujete
+BatteryHub nenahrazuje G HUB ani Synapse. Podsvícení, makra, nastavení zvuku a aktualizace firmwaru zařízení Logitech a Razer zůstávají v programech výrobců. BatteryHub nevyrábí Logitech ani Razer.
+Widget baterie pro Windows 11: ten od Microsoftu a alternativa
+Microsoft testuje widget Battery Status s účastníky Windows Insider. Co o něm říká a bezplatná alternativa, která už dnes ukazuje baterie zařízení na hlavním panelu.
+Widget baterie pro Windows 11
+Microsoft testuje vlastní widget Battery Status s účastníky Windows Insider. BatteryHub je bezplatná alternativa už dnes: ukazuje baterii bezdrátových zařízení na hlavním panelu Windows 10 a 11.
+Widget od Microsoftu
+Microsoft ho představil v říjnu 2026 v testovací verzi Windows 11, sestavení 26340.9616. Popisuje ho jako jeden přehled stavu baterií počítače a jeho periferních zařízení. Přidává se na panelu widgetů. Zdroj: [poznámky k verzi od Microsoftu].
+Neříkají, která zařízení umí číst ani kdy ho dostanou všichni. Naposledy jsme se dívali 27. prosince 2026.
+Co dělá BatteryHub
+*Stále na očích:* stav je vedle hodin nebo ve widgetu na ploše.
+*Bluetooth a USB přijímače:* zná jménem modely v počtu {{SUP}}.
+*Víc než číslo:* zbývající čas, předpověď a historie za 30 dní.
+*Co chybí:* baterie samotného notebooku. BatteryHub ukazuje bezdrátová zařízení.
+Další programy
+Porovnali jsme dalších osm bezplatných aplikací, se zdroji: [BatteryHub a další aplikace].

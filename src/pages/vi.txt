@@ -83,3 +83,57 @@ Attack Shark làm chuột trên nền tảng của nhiều nhà sản xuất, n�
 *G3 Pro khi cắm cáp:* bạn thấy nó đang sạc nhưng không thấy mức pin. Khi cắm, chuột cứ gửi mãi một con số, nên BatteryHub không hiện nó.
 *X2 Pro và X98:* được đọc theo cách các dự án mã nguồn mở khác mô tả, chưa thử bằng BatteryHub trên chính thiết bị.
 L80 Pro dùng chung USB ID với vài tai nghe khác trả lời theo kiểu khác, nên có thể hiện sai mức pin.
+Cách xem pin chuột trên Windows 11: BatteryHub
+Windows 11 hiện pin của chuột Bluetooth ở đâu, làm gì với chuột dùng đầu thu USB, và cách giữ mức pin trên thanh tác vụ.
+Pin chuột trên Windows 11
+Với chuột Bluetooth, mở Cài đặt rồi Bluetooth và thiết bị: Windows hiện mức pin ở đó nếu chuột có báo. Với chuột dùng đầu thu USB riêng, hãy dùng chương trình của hãng hoặc BatteryHub, ứng dụng đưa mức pin lên thanh tác vụ.
+Trong chính Windows
+Mở *Cài đặt* bằng Windows + I.
+Chọn *Bluetooth và thiết bị*, rồi *Thiết bị*.
+Tìm số phần trăm bên cạnh chuột. Nếu không có, nhiều khả năng chuột không báo mức pin cho Windows.
+Các bước này cũng được mô tả bởi [Pureinfotech].
+Trên thanh tác vụ, luôn trong tầm mắt
+BatteryHub giữ mức pin cạnh đồng hồ, cho chuột Bluetooth và nhiều chuột dùng đầu thu 2,4 GHz. Ứng dụng miễn phí và hỏi thẳng đầu thu.
+*Tải bộ cài* từ [bản mới nhất] rồi bấm Cài đặt. Không cần quyền quản trị.
+*Nhìn cạnh đồng hồ.* Thiết bị tự xuất hiện ở đó nếu được hỗ trợ: xem [danh sách thiết bị].
+*Trỏ vào nó* để xem thời gian còn lại và biểu đồ 12 giờ qua.
+Nếu không hiện mức pin
+*Thiết bị có thể đang ngủ hoặc đã tắt.* Hãy đánh thức nó, rồi làm mới thiết bị trong menu chuột phải.
+*Có thể nó chưa được hỗ trợ.* Bạn có thể gửi yêu cầu từ menu. Một số thiết bị hoàn toàn không cho biết mức pin.
+Phần trăm pin tai nghe trên thanh tác vụ Windows: BatteryHub
+Cách giữ phần trăm pin của tai nghe không dây trên thanh tác vụ Windows, và vì sao con số đôi khi nhảy hoặc chỉ là ước tính.
+Pin tai nghe trên thanh tác vụ
+BatteryHub hiện phần trăm pin của nhiều tai nghe không dây trên thanh tác vụ Windows, qua Bluetooth hoặc đầu thu USB riêng của tai nghe. Bản thân Windows hiện nó trong cài đặt Bluetooth, với tai nghe có báo.
+Cách thiết lập
+Con số có nghĩa gì
+*Nhảy bậc lớn:* một số tai nghe chỉ báo 25, 50, 75 hoặc 100 %. Đó là điều tai nghe gửi, không phải lỗi của ứng dụng.
+*Ước tính:* một số chỉ gửi điện áp, BatteryHub đổi nó thành phần trăm.
+*Sạc:* không phải tai nghe nào cũng báo đang sạc, và một số không cho mức pin khi sạc.
+*Tai nghe nhét tai:* bên trái và bên phải có thể hiện riêng, ví dụ với AirPods và GameBuds.
+Mẫu máy và giới hạn đã biết
+Theo hãng: [Logitech], [Razer], [SteelSeries]. Tất cả các mẫu khác có trong [danh sách thiết bị].
+Pin Logitech không cần G HUB, pin Razer không cần Synapse: BatteryHub
+Xem pin chuột, bàn phím hoặc tai nghe Logitech hay Razer mà không cần G HUB hoặc Synapse, và bạn vẫn cần các chương trình đó để làm gì.
+Xem pin không cần G HUB hoặc Synapse
+Bạn không cần G HUB hoặc Synapse để xem pin: BatteryHub hỏi thẳng đầu thu Logitech hoặc Razer và hiện mức pin trên thanh tác vụ Windows. Cách này dùng được với các mẫu được hỗ trợ.
+Logitech không cần G HUB
+Hầu hết chuột và bàn phím không dây Logitech dùng HID++. BatteryHub đọc nó qua đầu thu, Bluetooth hoặc cáp. Tai nghe G và ASTRO được hỗ trợ theo từng mẫu: [các mẫu Logitech và giới hạn].
+Razer không cần Synapse
+Chuột và bàn phím không dây Razer dùng chung một kiểu yêu cầu, còn tai nghe được hỗ trợ từng mẫu một: [các mẫu Razer và giới hạn].
+*Kraken V3 Pro:* chỉ đọc được mức pin khi Synapse không chạy, vì Synapse giữ cổng dùng để đọc.
+Bạn vẫn cần chúng để làm gì
+BatteryHub không thay thế G HUB hoặc Synapse. Đèn, macro, cài đặt âm thanh và cập nhật firmware của thiết bị Logitech và Razer vẫn nằm trong chương trình của hãng. BatteryHub không phải do Logitech hoặc Razer làm.
+Widget pin cho Windows 11: của Microsoft và một lựa chọn khác
+Microsoft đang thử widget Battery Status với Windows Insider. Họ nói gì về nó, và một lựa chọn miễn phí đã hiện pin thiết bị trên thanh tác vụ ngay hôm nay.
+Widget pin cho Windows 11
+Microsoft đang thử widget Battery Status của riêng mình với Windows Insider. BatteryHub là lựa chọn miễn phí dùng được ngay hôm nay: hiện pin của các thiết bị không dây trên thanh tác vụ Windows 10 và 11.
+Widget của Microsoft
+Microsoft giới thiệu nó vào tháng 10 năm 2026 trong một bản thử của Windows 11, bản dựng 26340.9616. Họ mô tả nó là một chỗ xem chung mức pin của PC và các thiết bị ngoại vi. Nó được thêm trong bảng widget. Nguồn: [ghi chú phát hành của Microsoft].
+Ghi chú này không nói nó đọc được thiết bị nào hay khi nào mọi người sẽ có. Lần cuối chúng tôi xem là ngày 27 tháng 12 năm 2026.
+BatteryHub làm gì
+*Luôn trong tầm mắt:* mức pin nằm cạnh đồng hồ, hoặc trong một widget trên màn hình nền.
+*Bluetooth và đầu thu USB:* biết tên {{SUP}} mẫu máy.
+*Hơn cả một con số:* thời gian còn lại, dự báo và lịch sử 30 ngày.
+*Không bao gồm:* pin của chính laptop. BatteryHub hiện các thiết bị không dây.
+Các chương trình khác
+Chúng tôi đã so sánh thêm tám ứng dụng miễn phí, có dẫn nguồn: [BatteryHub và các ứng dụng khác].

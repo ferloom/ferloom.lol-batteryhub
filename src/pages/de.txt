@@ -83,3 +83,57 @@ Um deinen zu sehen, öffne in Windows den Geräte-Manager, such den Empfänger u
 *G3 Pro am Kabel:* Du siehst, dass sie lädt, aber keinen Stand. Eingesteckt sendet die Maus immer dieselbe Zahl, deshalb zeigt BatteryHub sie nicht.
 *X2 Pro und X98:* werden so ausgelesen, wie andere Open-Source-Projekte es dokumentieren, mit BatteryHub an den Geräten selbst noch nicht ausprobiert.
 Das L80 Pro teilt sich die USB-ID mit mehreren anderen Headsets, die anders antworten, es könnte also ein falscher Stand erscheinen.
+Maus-Akku in Windows 11 anzeigen, so geht es: BatteryHub
+Wo Windows 11 den Akku einer Bluetooth-Maus zeigt, was bei einer Maus mit USB-Empfänger hilft und wie der Stand in der Taskleiste bleibt.
+Maus-Akku in Windows 11
+Bei einer Bluetooth-Maus öffne Einstellungen und dann Bluetooth und Geräte: Dort zeigt Windows den Stand, wenn die Maus ihn meldet. Bei einer Maus mit eigenem USB-Empfänger nimm das Programm des Herstellers oder BatteryHub, das den Stand in die Taskleiste bringt.
+In Windows selbst
+Öffne *Einstellungen* mit Windows + I.
+Wähle *Bluetooth und Geräte*, dann *Geräte*.
+Such die Prozentzahl neben der Maus. Fehlt sie, meldet die Maus ihren Stand wahrscheinlich nicht an Windows.
+Dieselben Schritte beschreibt [Pureinfotech].
+In der Taskleiste, immer im Blick
+BatteryHub zeigt den Stand dauerhaft neben der Uhr, für Bluetooth-Mäuse und für viele Mäuse am 2,4-GHz-Empfänger. Es ist kostenlos und fragt den Empfänger selbst.
+*Lade das Setup* aus der [neuesten Version] und klicke auf Installieren. Adminrechte sind nicht nötig.
+*Schau neben die Uhr.* Dein Gerät erscheint dort von selbst, wenn es unterstützt wird: siehe [Geräteliste].
+*Zeig darauf*, um die Restzeit und ein Diagramm der letzten 12 Stunden zu sehen.
+Wenn kein Stand erscheint
+*Das Gerät schläft vielleicht oder ist aus.* Weck es auf und aktualisiere dann die Geräte im Rechtsklickmenü.
+*Es wird vielleicht noch nicht unterstützt.* Du kannst aus dem Menü eine Anfrage senden. Manche Geräte geben ihren Stand gar nicht heraus.
+Headset-Akku in Prozent in der Windows-Taskleiste: BatteryHub
+So bleibt der Akkustand eines kabellosen Headsets in der Windows-Taskleiste, und darum springt die Zahl manchmal oder ist geschätzt.
+Headset-Akku in der Taskleiste
+BatteryHub zeigt den Akkustand vieler kabelloser Headsets in Prozent in der Windows-Taskleiste, über Bluetooth oder den eigenen USB-Dongle des Headsets. Windows selbst zeigt ihn in den Bluetooth-Einstellungen, bei Headsets, die ihn melden.
+So richtest du es ein
+Was die Zahl bedeutet
+*Große Sprünge:* Manche Headsets melden nur 25, 50, 75 oder 100 %. Das sendet das Headset so, es ist kein Fehler der App.
+*Schätzungen:* Manche senden nur eine Spannung, die BatteryHub in Prozent umrechnet.
+*Laden:* Nicht jedes Headset sagt, dass es lädt, und manche melden beim Laden keinen Stand.
+*Ohrhörer:* Links und rechts lassen sich getrennt zeigen, zum Beispiel bei AirPods und GameBuds.
+Modelle und bekannte Grenzen
+Nach Marke: [Logitech], [Razer], [SteelSeries]. Alle anderen stehen in der [Geräteliste].
+Logitech-Akku ohne G HUB, Razer-Akku ohne Synapse: BatteryHub
+Sieh den Akku von Maus, Tastatur oder Headset von Logitech oder Razer ohne G HUB oder Synapse, und wofür du diese Programme weiter brauchst.
+Akkustand ohne G HUB oder Synapse
+Du brauchst weder G HUB noch Synapse, um den Akku zu sehen: BatteryHub fragt den Empfänger von Logitech oder Razer selbst und zeigt den Stand in der Windows-Taskleiste. Das geht bei den unterstützten Modellen.
+Logitech ohne G HUB
+Die meisten kabellosen Mäuse und Tastaturen von Logitech sprechen HID++. BatteryHub liest es über Empfänger, Bluetooth oder Kabel. Headsets von G und ASTRO werden Modell für Modell unterstützt: [Logitech-Modelle und Grenzen].
+Razer ohne Synapse
+Kabellose Mäuse und Tastaturen von Razer teilen sich eine Art der Anfrage, Headsets werden einzeln unterstützt: [Razer-Modelle und Grenzen].
+*Kraken V3 Pro:* Sein Stand lässt sich nur lesen, solange Synapse nicht läuft, weil Synapse den Anschluss belegt, über den er gelesen wird.
+Wofür du sie weiter brauchst
+BatteryHub ersetzt weder G HUB noch Synapse. Beleuchtung, Makros, Klangeinstellungen und Firmware-Updates von Logitech- und Razer-Geräten bleiben in den Programmen der Hersteller. BatteryHub stammt nicht von Logitech oder Razer.
+Akku-Widget für Windows 11: das von Microsoft und eine Alternative
+Microsoft testet ein Widget namens Battery Status mit Windows-Insidern. Was Microsoft dazu sagt und eine kostenlose Alternative, die Geräteakkus schon heute in der Taskleiste zeigt.
+Akku-Widget für Windows 11
+Microsoft testet ein eigenes Widget namens Battery Status mit Windows-Insidern. BatteryHub ist eine kostenlose Alternative für heute: Es zeigt den Akku deiner kabellosen Geräte in der Taskleiste von Windows 10 und 11.
+Das Widget von Microsoft
+Microsoft hat es im Oktober 2026 in einer Testversion von Windows 11 vorgestellt, Build 26340.9616. Es wird als eine gemeinsame Ansicht der Akkustände des PCs und seiner Peripheriegeräte beschrieben. Hinzugefügt wird es im Widgets-Board. Quelle: [Versionshinweise von Microsoft].
+Dort steht nicht, welche Geräte es lesen kann oder wann es alle bekommen. Zuletzt nachgesehen haben wir am 27. Dezember 2026.
+Was BatteryHub macht
+*Immer im Blick:* Der Stand steht neben der Uhr oder als Widget auf dem Desktop.
+*Bluetooth und USB-Empfänger:* {{SUP}} Modelle sind namentlich bekannt.
+*Mehr als eine Zahl:* Restzeit, Prognose und 30 Tage Verlauf.
+*Nicht dabei:* der Akku des Laptops selbst. BatteryHub zeigt kabellose Geräte.
+Andere Programme
+Wir haben acht weitere kostenlose Apps verglichen, mit Quellen: [BatteryHub und andere Apps].

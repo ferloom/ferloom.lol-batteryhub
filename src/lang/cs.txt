@@ -189,3 +189,16 @@ gfix = Opraveno
 gdev = Nová zařízení
 gchg = Změněno
 pvd = batteryhub.dev a ferloom.lol patří stejné osobě a běží na jednom serveru s jedním protokolem. Ten zaznamenává i to, z jakého webu přicházíte, takže je v něm vidět přechod z jednoho na druhý. Odkaz mezi nimi přenáší jen jazyk stránky. Nic dalšího se nesdílí: zvolený jazyk si každý web ukládá zvlášť.
+faqh = Otázky a odpovědi
+q1 = Je BatteryHub zdarma?
+a1 = Ano. Je zdarma a má otevřený kód (GPL-3.0), bez reklam a bez účtů. Pokud jste za něj někomu zaplatili, chtějte peníze zpět.
+q2 = Je bezpečný a co odesílá?
+a2 = BatteryHub nemá telemetrii: stavy baterií, historie a nastavení zůstávají ve vašem počítači. Připojuje se ke GitHubu kvůli verzím, aktualizacím a doplňkům a GitHub, jako každý web, vidí vaši IP adresu. K internetu se mohou připojit i volitelné doplňky: Hudba hledá texty a obaly, jen když to zapnete, a Ping se obrací na servery ze svého seznamu. Instalátor je digitálně podepsaný a nevyžaduje práva správce.
+q3 = Kolik paměti zabírá?
+a3 = Verzi 3.1 jsme změřili ve Správci úloh: 2,18 MB bez doplňků a 4,70 MB se čtyřmi doplňky a hrající hudbou. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Jak jsme měřili</a>.
+q4 = Která zařízení fungují?
+a4 = {L} zná jménem {n} myší, klávesnic, sluchátek, ovladačů a dalších zařízení: viz <a href="devices-list.html">seznam zařízení</a>. Mnohá čteme tak, jak je popisují jiné projekty s otevřeným kódem, a na skutečném zařízení ještě vyzkoušená nebyla.
+q5 = A když moje zařízení chybí?
+a5 = Pokud Windows ukazují jeho baterii v nastavení Bluetooth, ukáže ji i BatteryHub. Pokud ne, připravte žádost v nabídce pravého tlačítka a vložte ji na {D}. Některá zařízení svůj stav nesdělují, takže ne každé žádosti lze vyhovět.
+q6 = Čím se liší od jiných aplikací?
+a6 = Je postavený kolem hlavního panelu a ukazuje zařízení mnoha výrobců v jednom widgetu místo zvláštního programu pro každou značku. Porovnali jsme ho s 8 dalšími bezplatnými aplikacemi, se zdroji: <a href="compare.html">BatteryHub a další aplikace</a>.

@@ -189,3 +189,16 @@ gfix = Fixed
 gdev = New devices
 gchg = Changed
 pvd = batteryhub.dev and ferloom.lol belong to the same person and run on one server with one log. The log also notes which site you came from, so it shows when you go from one to the other. A link between them carries only the language of the page. Nothing else is shared: each site saves your choice of language on its own.
+faqh = Questions and answers
+q1 = Is BatteryHub free?
+a1 = Yes. It is free and open source (GPL-3.0), with no ads and no accounts. If you paid someone for it, ask for a refund.
+q2 = Is it safe, and what does it send?
+a2 = BatteryHub has no telemetry: battery levels, history and settings stay on your PC. It connects to GitHub for versions, updates and add-ons, and like any site GitHub sees your IP address. Optional add-ons can go online too: Music looks up lyrics and covers only if you turn that on, and Ping contacts the servers on its list. The setup is digitally signed and needs no admin rights.
+q3 = How much memory does it use?
+a3 = We measured version 3.1 at 2.18 MB in Task Manager without add-ons, and at 4.70 MB with four add-ons and music playing. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">How we measured</a>.
+q4 = Which devices work?
+a4 = {L} knows {n} mice, keyboards, headsets, controllers and other devices by name: see the <a href="devices-list.html">device list</a>. Many are read the way other open-source projects document them and have not been tried on the real device yet.
+q5 = What if my device is missing?
+a5 = If Windows shows its battery in the Bluetooth settings, BatteryHub shows it too. If not, send a request from the right-click menu and post it on {D}. Some devices do not give out their level, so not every request can be met.
+q6 = How is it different from other apps?
+a6 = It is built around the taskbar and shows devices from many makers in one widget, instead of one program per brand. We compared it with 8 other free apps, with sources: <a href="compare.html">BatteryHub and other apps</a>.

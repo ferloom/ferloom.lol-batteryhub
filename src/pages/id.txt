@@ -83,3 +83,57 @@ Untuk melihat milikmu, buka Pengelola Perangkat di Windows, cari penerimanya, da
 *G3 Pro dengan kabel:* kamu melihat bahwa dayanya terisi, tapi tidak ada level. Saat tersambung, mouse terus mengirim angka yang sama, jadi BatteryHub tidak menampilkannya.
 *X2 Pro dan X98:* dibaca seperti yang didokumentasikan proyek sumber terbuka lain, belum dicoba dengan BatteryHub pada perangkatnya sendiri.
 L80 Pro memakai USB ID yang sama dengan beberapa headset lain yang menjawab berbeda, jadi level yang salah bisa saja tampil.
+Cara melihat baterai mouse di Windows 11: BatteryHub
+Di mana Windows 11 menampilkan baterai mouse Bluetooth, apa yang dilakukan dengan mouse berpenerima USB, dan cara menjaga levelnya tetap di bilah tugas.
+Baterai mouse di Windows 11
+Untuk mouse Bluetooth, buka Pengaturan lalu Bluetooth & perangkat: Windows menampilkan levelnya di sana jika mouse melaporkannya. Untuk mouse dengan penerima USB sendiri, gunakan program pembuatnya atau BatteryHub, yang menaruh levelnya di bilah tugas.
+Di Windows sendiri
+Buka *Pengaturan* dengan Windows + I.
+Pilih *Bluetooth & perangkat*, lalu *Perangkat*.
+Cari persentase di samping mouse. Jika tidak ada, kemungkinan mouse tidak melaporkan levelnya ke Windows.
+Langkah yang sama dijelaskan oleh [Pureinfotech].
+Di bilah tugas, selalu terlihat
+BatteryHub menaruh level di samping jam, untuk mouse Bluetooth dan banyak mouse dengan penerima 2,4 GHz. Aplikasi ini gratis dan bertanya langsung ke penerimanya.
+*Unduh penginstal* dari [rilis terbaru] dan klik Instal. Hak administrator tidak diperlukan.
+*Lihat di samping jam.* Perangkat Anda muncul sendiri di sana jika didukung: lihat [daftar perangkat].
+*Arahkan kursor ke sana* untuk melihat sisa waktu dan grafik 12 jam terakhir.
+Jika tidak ada level yang muncul
+*Perangkat mungkin tidur atau mati.* Bangunkan, lalu segarkan perangkat di menu klik kanan.
+*Mungkin belum didukung.* Anda bisa mengirim permintaan dari menu. Beberapa perangkat sama sekali tidak memberikan levelnya.
+Persentase baterai headset di bilah tugas Windows: BatteryHub
+Cara menjaga persentase baterai headset nirkabel tetap di bilah tugas Windows, dan mengapa angkanya kadang melompat atau hanya perkiraan.
+Baterai headset di bilah tugas
+BatteryHub menampilkan persentase baterai banyak headset nirkabel di bilah tugas Windows, lewat Bluetooth atau dongle USB milik headset. Windows sendiri menampilkannya di setelan Bluetooth, untuk headset yang melaporkannya.
+Cara menyiapkannya
+Arti angkanya
+*Lompatan besar:* beberapa headset hanya melaporkan 25, 50, 75, atau 100 %. Itulah yang dikirim headset, bukan kesalahan aplikasi.
+*Perkiraan:* beberapa hanya mengirim tegangan, yang diubah BatteryHub menjadi persentase.
+*Pengisian:* tidak semua headset memberi tahu bahwa ia sedang diisi, dan beberapa tidak memberikan level saat diisi.
+*Earbud:* kiri dan kanan bisa ditampilkan terpisah, misalnya pada AirPods dan GameBuds.
+Model dan batasan yang diketahui
+Menurut merek: [Logitech], [Razer], [SteelSeries]. Semua yang lain ada di [daftar perangkat].
+Baterai Logitech tanpa G HUB, baterai Razer tanpa Synapse: BatteryHub
+Lihat baterai mouse, keyboard, atau headset Logitech atau Razer tanpa G HUB atau Synapse, dan untuk apa program itu masih Anda perlukan.
+Baterai tanpa G HUB atau Synapse
+Anda tidak perlu G HUB atau Synapse untuk melihat baterai: BatteryHub bertanya langsung ke penerima Logitech atau Razer dan menampilkan levelnya di bilah tugas Windows. Ini berlaku untuk model yang didukung.
+Logitech tanpa G HUB
+Sebagian besar mouse dan keyboard nirkabel Logitech memakai HID++. BatteryHub membacanya lewat penerima, Bluetooth, atau kabel. Headset G dan ASTRO didukung model demi model: [model Logitech dan batasannya].
+Razer tanpa Synapse
+Mouse dan keyboard nirkabel Razer memakai satu jenis permintaan yang sama, dan headset didukung satu per satu: [model Razer dan batasannya].
+*Kraken V3 Pro:* levelnya hanya bisa dibaca saat Synapse tidak berjalan, karena Synapse memegang port tempat level itu dibaca.
+Untuk apa Anda masih memerlukannya
+BatteryHub tidak menggantikan G HUB atau Synapse. Lampu, makro, setelan suara, dan pembaruan firmware perangkat Logitech dan Razer tetap ada di program pembuatnya. BatteryHub tidak dibuat oleh Logitech atau Razer.
+Widget baterai untuk Windows 11: milik Microsoft dan sebuah alternatif
+Microsoft sedang menguji widget Battery Status dengan Windows Insider. Apa yang mereka katakan, dan alternatif gratis yang sudah menampilkan baterai perangkat di bilah tugas hari ini.
+Widget baterai untuk Windows 11
+Microsoft sedang menguji widget Battery Status miliknya dengan Windows Insider. BatteryHub adalah alternatif gratis yang bisa dipakai hari ini: menampilkan baterai perangkat nirkabel Anda di bilah tugas Windows 10 dan 11.
+Widget Microsoft
+Microsoft memperkenalkannya pada Oktober 2026 dalam versi uji Windows 11, build 26340.9616. Mereka menggambarkannya sebagai satu tampilan level baterai PC dan periferalnya. Widget ini ditambahkan di papan widget. Sumber: [catatan rilis Microsoft].
+Catatan itu tidak menyebutkan perangkat mana yang bisa dibaca atau kapan semua orang mendapatkannya. Terakhir kami lihat pada 27 Desember 2026.
+Yang dilakukan BatteryHub
+*Selalu terlihat:* levelnya ada di samping jam, atau dalam widget di desktop.
+*Bluetooth dan penerima USB:* {{SUP}} model dikenal dengan namanya.
+*Lebih dari sekadar angka:* sisa waktu, prakiraan, dan riwayat 30 hari.
+*Tidak termasuk:* baterai laptop itu sendiri. BatteryHub menampilkan perangkat nirkabel.
+Program lain
+Kami membandingkan delapan aplikasi gratis lain, dengan sumber: [BatteryHub dan aplikasi lain].

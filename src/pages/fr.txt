@@ -83,3 +83,57 @@ Pour voir le vôtre, ouvrez le Gestionnaire de périphériques de Windows, trouv
 *G3 Pro sur son câble :* vous voyez qu'elle charge, mais pas de niveau. Branchée, la souris envoie toujours le même chiffre, BatteryHub ne l'affiche donc pas.
 *X2 Pro et X98 :* lus comme le documentent d'autres projets open source, pas encore essayés avec BatteryHub sur les appareils eux-mêmes.
 Le L80 Pro partage son ID USB avec plusieurs autres casques qui répondent autrement, un mauvais niveau pourrait donc s'afficher.
+Voir la batterie de la souris sous Windows 11 : BatteryHub
+Où Windows 11 affiche la batterie d'une souris Bluetooth, que faire avec une souris sur récepteur USB, et comment garder le niveau dans la barre des tâches.
+Batterie de la souris sous Windows 11
+Pour une souris Bluetooth, ouvrez Paramètres puis Bluetooth et appareils : Windows y affiche le niveau si la souris le communique. Pour une souris avec son propre récepteur USB, utilisez le programme du fabricant ou BatteryHub, qui affiche le niveau dans la barre des tâches.
+Dans Windows même
+Ouvrez *Paramètres* avec Windows + I.
+Choisissez *Bluetooth et appareils*, puis *Appareils*.
+Cherchez le pourcentage à côté de la souris. S'il n'y en a pas, la souris ne communique sans doute pas son niveau à Windows.
+Les mêmes étapes sont décrites par [Pureinfotech].
+Dans la barre des tâches, toujours visible
+BatteryHub garde le niveau à côté de l'horloge, pour les souris Bluetooth et pour de nombreuses souris sur récepteur 2,4 GHz. Il est gratuit et interroge directement le récepteur.
+*Téléchargez le programme d'installation* de la [dernière version] et cliquez sur Installer. Aucun droit d'administrateur n'est requis.
+*Regardez à côté de l'horloge.* Votre appareil y apparaît tout seul s'il est pris en charge : voir la [liste des appareils].
+*Survolez-le* pour voir le temps restant et un graphique des 12 dernières heures.
+Si aucun niveau n'apparaît
+*L'appareil est peut-être en veille ou éteint.* Réveillez-le, puis actualisez les appareils dans le menu du clic droit.
+*Il n'est peut-être pas encore pris en charge.* Vous pouvez envoyer une demande depuis le menu. Certains appareils ne donnent pas du tout leur niveau.
+Pourcentage de batterie du casque dans la barre des tâches Windows : BatteryHub
+Comment garder le pourcentage de batterie d'un casque sans fil dans la barre des tâches Windows, et pourquoi le chiffre saute parfois ou n'est qu'une estimation.
+Batterie du casque dans la barre des tâches
+BatteryHub affiche le pourcentage de batterie de nombreux casques sans fil dans la barre des tâches Windows, par Bluetooth ou par le dongle USB du casque. Windows lui-même l'affiche dans ses paramètres Bluetooth, pour les casques qui le communiquent.
+Comment l'installer
+Ce que le chiffre veut dire
+*Grands sauts :* certains casques n'annoncent que 25, 50, 75 ou 100 %. C'est ce qu'envoie le casque, pas un défaut de l'appli.
+*Estimations :* certains n'envoient qu'une tension, que BatteryHub convertit en pourcentage.
+*Charge :* tous les casques ne disent pas qu'ils chargent, et certains ne donnent aucun niveau pendant la charge.
+*Écouteurs :* la gauche et la droite peuvent s'afficher séparément, par exemple sur les AirPods et les GameBuds.
+Modèles et limites connues
+Par marque : [Logitech], [Razer], [SteelSeries]. Tous les autres sont dans la [liste des appareils].
+Batterie Logitech sans G HUB, batterie Razer sans Synapse : BatteryHub
+Voyez la batterie d'une souris, d'un clavier ou d'un casque Logitech ou Razer sans G HUB ni Synapse, et ce pour quoi ces programmes restent nécessaires.
+La batterie sans G HUB ni Synapse
+Vous n'avez pas besoin de G HUB ni de Synapse pour voir la batterie : BatteryHub interroge directement le récepteur Logitech ou Razer et affiche le niveau dans la barre des tâches Windows. Cela marche avec les modèles pris en charge.
+Logitech sans G HUB
+La plupart des souris et claviers sans fil Logitech parlent HID++. BatteryHub le lit par le récepteur, le Bluetooth ou le câble. Les casques G et ASTRO sont pris en charge modèle par modèle : [modèles Logitech et limites].
+Razer sans Synapse
+Les souris et claviers sans fil Razer partagent un même type de requête, et les casques sont pris en charge un par un : [modèles Razer et limites].
+*Kraken V3 Pro :* son niveau ne peut être lu que si Synapse n'est pas ouvert, car Synapse occupe le port par lequel on le lit.
+Ce pour quoi ils restent nécessaires
+BatteryHub ne remplace ni G HUB ni Synapse. L'éclairage, les macros, les réglages du son et les mises à jour du micrologiciel des appareils Logitech et Razer restent dans les programmes des fabricants. BatteryHub n'est pas fait par Logitech ni par Razer.
+Widget de batterie pour Windows 11 : celui de Microsoft et une alternative
+Microsoft teste un widget Battery Status avec les Windows Insiders. Ce qu'il en dit, et une alternative gratuite qui affiche dès aujourd'hui la batterie des appareils dans la barre des tâches.
+Widget de batterie pour Windows 11
+Microsoft teste son propre widget Battery Status avec les Windows Insiders. BatteryHub est une alternative gratuite à utiliser dès aujourd'hui : il affiche la batterie de vos appareils sans fil dans la barre des tâches de Windows 10 et 11.
+Le widget de Microsoft
+Microsoft l'a présenté en octobre 2026 dans une version de test de Windows 11, build 26340.9616. Il le décrit comme une vue unique des niveaux de batterie du PC et de ses périphériques. On l'ajoute dans le panneau des widgets. Source : [notes de version de Microsoft].
+Ces notes ne disent pas quels appareils il peut lire ni quand tout le monde l'aura. Dernière vérification le 27 décembre 2026.
+Ce que fait BatteryHub
+*Toujours visible :* le niveau se trouve à côté de l'horloge, ou dans un widget sur le bureau.
+*Bluetooth et récepteurs USB :* {{SUP}} modèles sont connus par leur nom.
+*Plus qu'un chiffre :* temps restant, prévision et 30 jours d'historique.
+*Non inclus :* la batterie de l'ordinateur portable lui-même. BatteryHub affiche les appareils sans fil.
+Autres programmes
+Nous avons comparé huit autres applis gratuites, avec les sources : [BatteryHub et les autres applis].

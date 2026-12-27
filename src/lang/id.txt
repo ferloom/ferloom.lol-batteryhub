@@ -189,3 +189,16 @@ gfix = Diperbaiki
 gdev = Perangkat baru
 gchg = Diubah
 pvd = batteryhub.dev dan ferloom.lol dimiliki orang yang sama dan berjalan di satu server dengan satu log. Log juga mencatat dari situs mana Anda datang, sehingga terlihat saat Anda berpindah dari satu situs ke situs lainnya. Tautan di antara keduanya hanya membawa bahasa halaman. Tidak ada hal lain yang dibagikan: tiap situs menyimpan pilihan bahasa Anda sendiri-sendiri.
+faqh = Tanya jawab
+q1 = Apakah BatteryHub gratis?
+a1 = Ya. Gratis dan sumber terbuka (GPL-3.0), tanpa iklan dan tanpa akun. Jika Anda membayar seseorang untuk mendapatkannya, mintalah uang Anda kembali.
+q2 = Apakah aman, dan apa yang dikirimnya?
+a2 = BatteryHub tidak punya telemetri: level baterai, riwayat, dan setelan tetap di PC Anda. Aplikasi ini terhubung ke GitHub untuk versi, pembaruan, dan add-on, dan seperti situs mana pun, GitHub melihat alamat IP Anda. Add-on opsional juga bisa online: Musik mencari lirik dan sampul hanya jika Anda menyalakannya, dan Ping menghubungi server dalam daftarnya. Penginstal ditandatangani secara digital dan tidak memerlukan hak administrator.
+q3 = Berapa memori yang dipakai?
+a3 = Kami mengukur versi 3.1 di Pengelola Tugas: 2,18 MB tanpa add-on, dan 4,70 MB dengan empat add-on dan musik diputar. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Cara kami mengukur</a>.
+q4 = Perangkat mana yang bisa dipakai?
+a4 = {L} mengenal {n} mouse, keyboard, headset, kontroler, dan perangkat lain dengan namanya: lihat <a href="devices-list.html">daftar perangkat</a>. Banyak yang dibaca seperti yang didokumentasikan proyek sumber terbuka lain dan belum dicoba pada perangkat aslinya.
+q5 = Bagaimana jika perangkat saya tidak ada?
+a5 = Jika Windows menampilkan baterainya di setelan Bluetooth, BatteryHub juga menampilkannya. Jika tidak, buat permintaan dari menu klik kanan dan kirim di {D}. Beberapa perangkat tidak memberikan levelnya, jadi tidak semua permintaan bisa dipenuhi.
+q6 = Apa bedanya dengan aplikasi lain?
+a6 = Aplikasi ini dibangun di seputar bilah tugas dan menampilkan perangkat dari banyak pembuat dalam satu widget, bukan satu program per merek. Kami membandingkannya dengan 8 aplikasi gratis lain, dengan sumber: <a href="compare.html">BatteryHub dan aplikasi lain</a>.

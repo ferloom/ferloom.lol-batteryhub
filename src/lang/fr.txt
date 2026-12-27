@@ -189,3 +189,16 @@ gfix = Corrections
 gdev = Nouveaux appareils
 gchg = Modifications
 pvd = batteryhub.dev et ferloom.lol appartiennent à la même personne et fonctionnent sur un seul serveur, avec un seul journal. Celui-ci note aussi de quel site vous venez, donc le passage de l’un à l’autre y apparaît. Un lien entre eux ne transmet que la langue de la page. Rien d’autre n’est partagé : chaque site enregistre votre choix de langue de son côté.
+faqh = Questions et réponses
+q1 = BatteryHub est-il gratuit ?
+a1 = Oui. Il est gratuit et open source (GPL-3.0), sans publicité et sans compte. Si vous l'avez payé à quelqu'un, demandez un remboursement.
+q2 = Est-il sûr, et qu'envoie-t-il ?
+a2 = BatteryHub n'a pas de télémétrie : niveaux de batterie, historique et réglages restent sur votre PC. Il se connecte à GitHub pour les versions, les mises à jour et les modules, et comme tout site, GitHub voit votre adresse IP. Les modules facultatifs peuvent aussi aller en ligne : Musique ne cherche paroles et pochettes que si vous l'activez, et Ping contacte les serveurs de sa liste. Le programme d'installation est signé numériquement et ne demande aucun droit d'administrateur.
+q3 = Combien de mémoire utilise-t-il ?
+a3 = Nous avons mesuré la version 3.1 dans le Gestionnaire des tâches : 2,18 Mo sans module, et 4,70 Mo avec quatre modules et de la musique en lecture. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Comment nous avons mesuré</a>.
+q4 = Quels appareils fonctionnent ?
+a4 = {L} connaît {n} souris, claviers, casques, manettes et autres appareils par leur nom : voir la <a href="devices-list.html">liste des appareils</a>. Beaucoup sont lus comme le documentent d'autres projets open source et n'ont pas encore été essayés sur l'appareil réel.
+q5 = Et si mon appareil n'y est pas ?
+a5 = Si Windows affiche sa batterie dans les paramètres Bluetooth, BatteryHub l'affiche aussi. Sinon, préparez une demande depuis le menu du clic droit et publiez-la sur {D}. Certains appareils ne donnent pas leur niveau, toutes les demandes ne peuvent donc pas aboutir.
+q6 = En quoi est-il différent des autres applis ?
+a6 = Il est fait pour la barre des tâches et montre les appareils de nombreuses marques dans un seul widget, au lieu d'un programme par marque. Nous l'avons comparé à 8 autres applis gratuites, avec les sources : <a href="compare.html">BatteryHub et les autres applis</a>.

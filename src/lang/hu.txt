@@ -189,3 +189,16 @@ gfix = Javítva
 gdev = Új eszközök
 gchg = Módosítva
 pvd = A batteryhub.dev és a ferloom.lol ugyanazé a személyé, és egy szerveren futnak, egy közös naplóval. A napló azt is rögzíti, melyik oldalról érkezel, így látszik benne, ha egyikről a másikra lépsz. A köztük lévő link csak az oldal nyelvét viszi át. Mást nem osztanak meg: a választott nyelvet mindkét oldal külön tárolja.
+faqh = Kérdések és válaszok
+q1 = Ingyenes a BatteryHub?
+a1 = Igen. Ingyenes és nyílt forráskódú (GPL-3.0), reklám és fiók nélkül. Ha valakinek fizettél érte, kérd vissza a pénzed.
+q2 = Biztonságos, és mit küld el?
+a2 = A BatteryHubban nincs telemetria: a töltöttségek, az előzmények és a beállítások a gépeden maradnak. A verziók, a frissítések és a bővítmények miatt a GitHubhoz csatlakozik, és mint minden oldal, a GitHub látja az IP-címedet. A választható bővítmények is mehetnek a netre: a Zene csak akkor keres dalszöveget és borítót, ha bekapcsolod, a Ping pedig a listáján lévő szervereket éri el. A telepítő digitálisan alá van írva, és nem kér rendszergazdai jogot.
+q3 = Mennyi memóriát használ?
+a3 = A 3.1-es verziót a Feladatkezelőben mértük: 2,18 MB bővítmények nélkül, és 4,70 MB négy bővítménnyel, zene közben. <a href="https://github.com/ferloom/Wireless-Device-Battery-Monitor/blob/main/bench/RESULTS.md">Hogyan mértünk</a>.
+q4 = Mely eszközök működnek?
+a4 = A {L} név szerint ismer {n} egeret, billentyűzetet, headsetet, kontrollert és más eszközt: lásd az <a href="devices-list.html">eszközlistát</a>. Sokat úgy olvasunk, ahogy más nyílt forráskódú projektek leírják, és igazi eszközön még nem próbáltuk ki.
+q5 = És ha az én eszközöm hiányzik?
+a5 = Ha a Windows mutatja a töltöttségét a Bluetooth-beállításokban, a BatteryHub is mutatja. Ha nem, készíts kérést a jobb gombos menüből, és tedd közzé itt: {D}. Néhány eszköz nem adja ki a szintjét, ezért nem minden kérés teljesíthető.
+q6 = Miben más, mint a többi alkalmazás?
+a6 = A tálcára épül, és sok gyártó eszközeit egyetlen widgetben mutatja, márkánként külön program helyett. 8 másik ingyenes alkalmazással hasonlítottuk össze, forrásokkal: <a href="compare.html">BatteryHub és más appok</a>.

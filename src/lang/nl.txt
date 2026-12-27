@@ -202,3 +202,4 @@ q5 = En als mijn apparaat ontbreekt?
 a5 = Toont Windows de batterij in de Bluetooth-instellingen, dan toont BatteryHub die ook. Zo niet, maak dan een verzoek vanuit het rechtsklikmenu en plaats het op {D}. Sommige apparaten geven hun niveau niet door, dus niet elk verzoek kan worden ingewilligd.
 q6 = Wat is het verschil met andere apps?
 a6 = Het is om de taakbalk heen gebouwd en toont apparaten van veel makers in één widget, in plaats van één programma per merk. We vergeleken het met 8 andere gratis apps, met bronnen: <a href="compare.html">BatteryHub en andere apps</a>.
+soon = Binnenkort

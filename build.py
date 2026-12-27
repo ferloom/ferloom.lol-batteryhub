@@ -21,6 +21,7 @@ except Exception: doc=gh(f"repos/{REPO}/readme?ref={LISTED}")
 README=base64.b64decode(json.loads(doc)['content']).decode('utf-8')
 if len(sys.argv)>1: README,LISTED=pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'),sys.argv[2]
 else: assert f'BatteryHub-Taskbar-Setup-{LISTED}.exe' in [a['name'] for a in latest['assets']], 'the setup has another name now, see WITH'
+X64,ARM=[next(a['browser_download_url'] for a in latest['assets'] if re.fullmatch(p,a['name'])) for p in (r'BatteryHub-Taskbar-Setup-v[\d.]+\.exe',r'BatteryHub-.*arm64\.exe')]
 S=dict(stars=repo['stargazers_count'],forks=repo['forks_count'],downloads=sum(r['d'] or 0 for r in rel),releases=len(rel),version=LISTED)
 
 def md(s):
@@ -66,7 +67,7 @@ BRANDS='Logitech Razer SteelSeries Corsair HyperX ASUS Sony Xbox Apple Samsung K
 names=' '.join(r[0]+' '+r[1] for r in supported)
 assert all(b in names for b in BRANDS), [b for b in BRANDS if b not in names]
 
-fill=dict(GH=GH,DC=DC,DONATE=DONATE,AUTHOR=AUTHOR,VERSION=S['version'],
+fill=dict(GH=GH,X64=X64,ARM=ARM,DC=DC,DONATE=DONATE,AUTHOR=AUTHOR,VERSION=S['version'],
     **{k.upper():f'{v:,}' for k,v in S.items() if k!='version'})
 half=len(BRANDS)//2
 fill['BRANDS_A']=''.join(f'<li>{b}</li>' for b in BRANDS[:half]); fill['BRANDS_B']=''.join(f'<li>{b}</li>' for b in BRANDS[half:])

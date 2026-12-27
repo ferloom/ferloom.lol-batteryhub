@@ -202,3 +202,4 @@ q5 = A jeśli mojego urządzenia nie ma?
 a5 = Jeśli Windows pokazuje jego baterię w ustawieniach Bluetooth, BatteryHub też ją pokaże. Jeśli nie, wyślij prośbę z menu pod prawym przyciskiem i wklej ją na {D}. Niektóre urządzenia nie podają poziomu, więc nie każdą prośbę da się spełnić.
 q6 = Czym różni się od innych apek?
 a6 = Jest zbudowany wokół paska zadań i pokazuje urządzenia wielu producentów w jednym widżecie, zamiast osobnego programu dla każdej marki. Porównaliśmy go z 8 innymi darmowymi apkami, ze źródłami: <a href="compare.html">BatteryHub i inne apki</a>.
+soon = Wkrótce

@@ -202,3 +202,4 @@ q5 = A když moje zařízení chybí?
 a5 = Pokud Windows ukazují jeho baterii v nastavení Bluetooth, ukáže ji i BatteryHub. Pokud ne, připravte žádost v nabídce pravého tlačítka a vložte ji na {D}. Některá zařízení svůj stav nesdělují, takže ne každé žádosti lze vyhovět.
 q6 = Čím se liší od jiných aplikací?
 a6 = Je postavený kolem hlavního panelu a ukazuje zařízení mnoha výrobců v jednom widgetu místo zvláštního programu pro každou značku. Porovnali jsme ho s 8 dalšími bezplatnými aplikacemi, se zdroji: <a href="compare.html">BatteryHub a další aplikace</a>.
+soon = Již brzy

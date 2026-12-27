@@ -41,6 +41,13 @@ for (const d of dirs) {
   assert.equal(data.length, 12); assert.deepEqual([...h.slice(h.indexOf('id="faq"')).matchAll(/data-t="[qa]\d">(.*?)<\/(?:h3|p)>/g)].map(m => bare(m[1])), data, d);
 }
 
+// The downloads: two files for Windows, nothing to click for the systems that are not out.
+for (const d of dirs) {
+  const os = fs.readFileSync(d + 'index.html', 'utf8').match(/<div class="os"[\s\S]+?<ol>/)[0], [win, mac, lin] = os.split('<article').slice(1);
+  assert.match(win, /releases\/download\/(v[\d.]+)\/BatteryHub-Taskbar-Setup-\1\.exe"[^>]*>x64<.+\/\1\/BatteryHub-[\w-]*\1-arm64\.exe"[^>]*>ARM64</, d);
+  for (const s of [mac, lin]) assert(!s.includes('<a ') && s.includes('<span>x64</span><span>ARM64</span>'), d);
+}
+
 // The change log: every release once, the newest open, every group with something in it.
 const log = fs.readFileSync('changelog.html', 'utf8'), versions = [...log.matchAll(/<details class="dev ver[^>]* id="(v[\d.]+)"/g)].map(m => m[1]);
 assert(versions.length >= 42 && new Set(versions).size === versions.length && versions.at(-1) === 'v1.0', versions.join());

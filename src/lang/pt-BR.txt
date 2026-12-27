@@ -202,3 +202,4 @@ q5 = E se meu dispositivo não estiver na lista?
 a5 = Se o Windows mostra a bateria dele nas configurações de Bluetooth, o BatteryHub também mostra. Se não, prepare um pedido no menu do botão direito e publique no {D}. Alguns dispositivos não informam o nível, então nem todo pedido pode ser atendido.
 q6 = Qual a diferença para outros apps?
 a6 = Ele é feito em torno da barra de tarefas e mostra dispositivos de muitos fabricantes em um só widget, em vez de um programa por marca. Comparamos com outros 8 apps gratuitos, com fontes: <a href="compare.html">BatteryHub e outros apps</a>.
+soon = Em breve

@@ -202,3 +202,4 @@ q5 = E se manca il mio dispositivo?
 a5 = Se Windows mostra la sua batteria nelle impostazioni Bluetooth, la mostra anche BatteryHub. Altrimenti prepara una richiesta dal menu del clic destro e pubblicala su {D}. Alcuni dispositivi non comunicano il livello, quindi non tutte le richieste si possono esaudire.
 q6 = In che cosa è diversa dalle altre app?
 a6 = È costruita attorno alla barra delle applicazioni e mostra dispositivi di molti produttori in un solo widget, invece di un programma per marca. L'abbiamo confrontata con altre 8 app gratuite, con le fonti: <a href="compare.html">BatteryHub e altre app</a>.
+soon = Prossimamente

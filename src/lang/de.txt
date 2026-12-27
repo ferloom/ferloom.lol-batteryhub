@@ -202,3 +202,4 @@ q5 = Und wenn mein Gerät fehlt?
 a5 = Zeigt Windows seinen Akku in den Bluetooth-Einstellungen, zeigt ihn auch BatteryHub. Wenn nicht, erstelle im Rechtsklickmenü eine Anfrage und poste sie auf {D}. Manche Geräte geben ihren Stand nicht heraus, deshalb lässt sich nicht jede Anfrage erfüllen.
 q6 = Was ist anders als bei anderen Apps?
 a6 = Es ist um die Taskleiste herum gebaut und zeigt Geräte vieler Hersteller in einem Widget, statt ein Programm pro Marke. Wir haben es mit 8 anderen kostenlosen Apps verglichen, mit Quellen: <a href="compare.html">BatteryHub und andere Apps</a>.
+soon = Demnächst

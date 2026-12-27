@@ -202,3 +202,4 @@ q5 = Bagaimana jika perangkat saya tidak ada?
 a5 = Jika Windows menampilkan baterainya di setelan Bluetooth, BatteryHub juga menampilkannya. Jika tidak, buat permintaan dari menu klik kanan dan kirim di {D}. Beberapa perangkat tidak memberikan levelnya, jadi tidak semua permintaan bisa dipenuhi.
 q6 = Apa bedanya dengan aplikasi lain?
 a6 = Aplikasi ini dibangun di seputar bilah tugas dan menampilkan perangkat dari banyak pembuat dalam satu widget, bukan satu program per merek. Kami membandingkannya dengan 8 aplikasi gratis lain, dengan sumber: <a href="compare.html">BatteryHub dan aplikasi lain</a>.
+soon = Segera hadir

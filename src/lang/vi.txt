@@ -202,3 +202,4 @@ q5 = Nếu thiết bị của tôi không có thì sao?
 a5 = Nếu Windows hiện pin của nó trong cài đặt Bluetooth, BatteryHub cũng hiện. Nếu không, hãy tạo yêu cầu từ menu chuột phải rồi đăng lên {D}. Một số thiết bị không cho biết mức pin, nên không phải yêu cầu nào cũng đáp ứng được.
 q6 = Nó khác các ứng dụng khác ở điểm nào?
 a6 = Nó được làm xoay quanh thanh tác vụ và hiện thiết bị của nhiều hãng trong một widget, thay vì mỗi hãng một chương trình. Chúng tôi đã so sánh nó với 8 ứng dụng miễn phí khác, có dẫn nguồn: <a href="compare.html">BatteryHub và các ứng dụng khác</a>.
+soon = Sắp ra mắt

@@ -202,3 +202,4 @@ q5 = Cihazım listede yoksa ne olur?
 a5 = Windows pilini Bluetooth ayarlarında gösteriyorsa BatteryHub da gösterir. Göstermiyorsa sağ tık menüsünden bir istek hazırla ve {D} üzerinde paylaş. Bazı cihazlar düzeyini vermez, bu yüzden her istek karşılanamaz.
 q6 = Diğer uygulamalardan farkı ne?
 a6 = Görev çubuğu etrafında kuruludur ve her marka için ayrı program yerine birçok üreticinin cihazını tek widget'ta gösterir. Onu 8 ücretsiz uygulamayla kaynaklarıyla karşılaştırdık: <a href="compare.html">BatteryHub ve diğer uygulamalar</a>.
+soon = Yakında

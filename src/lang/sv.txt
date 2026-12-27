@@ -202,3 +202,4 @@ q5 = Och om min enhet saknas?
 a5 = Om Windows visar dess batteri i Bluetooth-inställningarna visar BatteryHub det också. Om inte, gör en förfrågan i högerklicksmenyn och lägg upp den på {D}. Vissa enheter lämnar inte ut sin nivå, så alla önskemål går inte att uppfylla.
 q6 = Hur skiljer det sig från andra appar?
 a6 = Det är byggt kring aktivitetsfältet och visar enheter från många tillverkare i en enda widget, i stället för ett program per märke. Vi jämförde det med 8 andra gratisappar, med källor: <a href="compare.html">BatteryHub och andra appar</a>.
+soon = Kommer snart

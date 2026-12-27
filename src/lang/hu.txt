@@ -202,3 +202,4 @@ q5 = És ha az én eszközöm hiányzik?
 a5 = Ha a Windows mutatja a töltöttségét a Bluetooth-beállításokban, a BatteryHub is mutatja. Ha nem, készíts kérést a jobb gombos menüből, és tedd közzé itt: {D}. Néhány eszköz nem adja ki a szintjét, ezért nem minden kérés teljesíthető.
 q6 = Miben más, mint a többi alkalmazás?
 a6 = A tálcára épül, és sok gyártó eszközeit egyetlen widgetben mutatja, márkánként külön program helyett. 8 másik ingyenes alkalmazással hasonlítottuk össze, forrásokkal: <a href="compare.html">BatteryHub és más appok</a>.
+soon = Hamarosan
